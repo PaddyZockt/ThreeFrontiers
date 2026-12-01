@@ -1,0 +1,7 @@
+﻿on_yearly_pulse_country = {
+	on_actions = { pf_development_yearly }
+}
+
+pf_development_yearly = {
+	effect = { pf_dev_step = yes }
+}

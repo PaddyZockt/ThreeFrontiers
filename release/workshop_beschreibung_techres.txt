@@ -1,0 +1,31 @@
+[h1]Three Frontiers - Tech & Res[/h1]
+Add-on for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809][1.15] Three Frontiers[/url]. It brings [b]all Tech & Res technologies[/b] into the side slots.
+
+[h2]Requirements and load order[/h2]
+[olist]
+[*]Community Mod Framework
+[*]Tech & Res
+[*]Three Frontiers
+[*]Three Frontiers - Tech & Res (this add-on, below all three)
+[/olist]
+Made for Victoria 3 1.15. All features are described on the main mod's page.
+
+The technology list is generated from Tech & Res. After larger Tech & Res updates this add-on needs an update.
+
+[hr][/hr]
+
+[h1]Three Frontiers - Tech & Res (Deutsch)[/h1]
+Zusatz zu [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809][1.15] Three Frontiers[/url]. Er bringt [b]alle Technologien aus Tech & Res[/b] in die Nebenslots.
+
+[h2]Voraussetzungen und Ladereihenfolge[/h2]
+[olist]
+[*]Community Mod Framework
+[*]Tech & Res
+[*]Three Frontiers
+[*]Three Frontiers - Tech & Res (dieser Zusatz, unter allen dreien)
+[/olist]
+Für Victoria 3 1.15. Alle Funktionen stehen auf der Seite der Hauptmod.
+
+Die Technologieliste wird aus Tech & Res erzeugt. Nach größeren Updates von Tech & Res braucht dieser Zusatz ein Update.
+
+[url=https://github.com/PaddyZockt/ThreeFrontiers]GitHub[/url] · [url=https://www.twitch.tv/paddygametv]Twitch[/url] · [url=https://www.youtube.com/c/PaddyGameTV]YouTube[/url]

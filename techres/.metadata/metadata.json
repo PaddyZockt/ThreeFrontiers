@@ -1,0 +1,39 @@
+{
+  "name": "[1.15] Three Frontiers - Tech & Res",
+  "id": "three_frontiers_techres",
+  "version": "1.1.0",
+  "picture": "thumbnail.png",
+  "game_id": "victoria3",
+  "supported_game_version": "1.15.*",
+  "short_description": "Adds all Tech & Res technologies to the side slots.",
+  "tags": [
+    "Technologies",
+    "Gameplay"
+  ],
+  "relationships": [
+    {
+      "rel_type": "dependency",
+      "id": "com.github.Victoria-3-Modding-Co-op.Community-Mod-Framework",
+      "display_name": "Community Mod Framework",
+      "resource_type": "mod",
+      "version": "1.*"
+    },
+    {
+      "rel_type": "dependency",
+      "id": "tech.res",
+      "display_name": "[1.15] Tech & Res",
+      "resource_type": "mod",
+      "version": "1.*"
+    },
+    {
+      "rel_type": "dependency",
+      "id": "three_frontiers",
+      "display_name": "[1.15] Three Frontiers",
+      "resource_type": "mod",
+      "version": "1.*"
+    }
+  ],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

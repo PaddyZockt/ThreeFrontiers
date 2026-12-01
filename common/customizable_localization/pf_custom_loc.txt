@@ -7,50 +7,6 @@ pf_slot_production_line = {
 		localization_key = PF_EMPTY
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:acquafarm_systems }
-		localization_key = pf_line_acquafarm_systems
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:additive_manufacturing }
-		localization_key = pf_line_additive_manufacturing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:advanced_alloys }
-		localization_key = pf_line_advanced_alloys
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:advanced_electric_arc_processes }
-		localization_key = pf_line_advanced_electric_arc_processes
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:advanced_personal_computer }
-		localization_key = pf_line_advanced_personal_computer
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:advanced_solar_panels }
-		localization_key = pf_line_advanced_solar_panels
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:advanced_water_filtration }
-		localization_key = pf_line_advanced_water_filtration
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:advanced_wire }
-		localization_key = pf_line_advanced_wire
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:agassiz_geology_tech }
-		localization_key = pf_line_agassiz_geology_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:alkaline_battery }
-		localization_key = pf_line_alkaline_battery
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:alloysworking }
-		localization_key = pf_line_alloysworking
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:aniline }
 		localization_key = pf_line_aniline
 	}
@@ -67,84 +23,24 @@ pf_slot_production_line = {
 		localization_key = pf_line_atmospheric_engine
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:automated_industrial_robots }
-		localization_key = pf_line_automated_industrial_robots
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:automatic_bottle_blowers }
 		localization_key = pf_line_automatic_bottle_blowers
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:autonomous_and_remote_ops_mining }
-		localization_key = pf_line_autonomous_and_remote_ops_mining
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:autonomous_road_vehicles }
-		localization_key = pf_line_autonomous_road_vehicles
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:baking_powder }
 		localization_key = pf_line_baking_powder
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:basic_home_appliances }
-		localization_key = pf_line_basic_home_appliances
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:bauxite_processing }
-		localization_key = pf_line_bauxite_processing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:bayer_process }
-		localization_key = pf_line_bayer_process
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:bessemer_process }
 		localization_key = pf_line_bessemer_process
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:biorefining }
-		localization_key = pf_line_biorefining
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:bullet_train_tech }
-		localization_key = pf_line_bullet_train_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:cabled_wire }
-		localization_key = pf_line_cabled_wire
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:canneries }
 		localization_key = pf_line_canneries
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:carbon_capture_storage }
-		localization_key = pf_line_carbon_capture_storage
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:cathode_tube }
-		localization_key = pf_line_cathode_tube
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:chemical_bleaching }
 		localization_key = pf_line_chemical_bleaching
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:civil_drones }
-		localization_key = pf_line_civil_drones
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:cnc_control }
-		localization_key = pf_line_cnc_control
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:coal_gasification }
-		localization_key = pf_line_coal_gasification
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:cobots }
-		localization_key = pf_line_cobots
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:combustion_engine }
@@ -153,18 +49,6 @@ pf_slot_production_line = {
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:compression_ignition }
 		localization_key = pf_line_compression_ignition
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:computer }
-		localization_key = pf_line_computer
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:continuous_casting }
-		localization_key = pf_line_continuous_casting
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:controlled_environment_agriculture }
-		localization_key = pf_line_controlled_environment_agriculture
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:conveyors }
@@ -179,10 +63,6 @@ pf_slot_production_line = {
 		localization_key = pf_line_crystal_glass
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:direct_reduced_iron }
-		localization_key = pf_line_direct_reduced_iron
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:distillation }
 		localization_key = pf_line_distillation
 	}
@@ -195,20 +75,12 @@ pf_slot_production_line = {
 		localization_key = pf_line_dynamite
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:elastomers }
-		localization_key = pf_line_elastomers
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:electric_arc_process }
 		localization_key = pf_line_electric_arc_process
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:electric_railway }
 		localization_key = pf_line_electric_railway
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:electric_vehicles }
-		localization_key = pf_line_electric_vehicles
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:electrical_capacitors }
@@ -219,28 +91,8 @@ pf_slot_production_line = {
 		localization_key = pf_line_electrical_generation
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:embedded_control_systems }
-		localization_key = pf_line_embedded_control_systems
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:enclosure }
 		localization_key = pf_line_enclosure
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:enhanced_cracking_distillation }
-		localization_key = pf_line_enhanced_cracking_distillation
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:euv_photolithography }
-		localization_key = pf_line_euv_photolithography
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:fast_food }
-		localization_key = pf_line_fast_food
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:fast_modular_furniture }
-		localization_key = pf_line_fast_modular_furniture
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:flash_freezing }
@@ -251,116 +103,20 @@ pf_slot_production_line = {
 		localization_key = pf_line_fractional_distillation
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:fuel_cell_tech }
-		localization_key = pf_line_fuel_cell_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:gas_liquefaction }
-		localization_key = pf_line_gas_liquefaction
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:gas_turbine }
-		localization_key = pf_line_gas_turbine
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:geothermal_energy }
-		localization_key = pf_line_geothermal_energy
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:green_hydrogen_steelmaking }
-		localization_key = pf_line_green_hydrogen_steelmaking
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:green_revolution }
-		localization_key = pf_line_green_revolution
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:hdpe }
-		localization_key = pf_line_hdpe
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:heavy_machinery }
-		localization_key = pf_line_heavy_machinery
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:high_definition_television }
-		localization_key = pf_line_high_definition_television
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:high_pressure_grinding_rolls }
-		localization_key = pf_line_high_pressure_grinding_rolls
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:high_voltage_transmission }
-		localization_key = pf_line_high_voltage_transmission
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:home_delivery_networks }
-		localization_key = pf_line_home_delivery_networks
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:horizontal_drilling }
-		localization_key = pf_line_horizontal_drilling
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:hybrid_vehicles }
-		localization_key = pf_line_hybrid_vehicles
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:hydraulic_fracturing }
-		localization_key = pf_line_hydraulic_fracturing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:hydroponic_farming }
-		localization_key = pf_line_hydroponic_farming
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:improved_fertilizer }
 		localization_key = pf_line_improved_fertilizer
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:integrated_circuits }
-		localization_key = pf_line_integrated_circuits
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:intensive_agriculture }
 		localization_key = pf_line_intensive_agriculture
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:iot_driven_manufacturing }
-		localization_key = pf_line_iot_driven_manufacturing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:kraft_recovery_process }
-		localization_key = pf_line_kraft_recovery_process
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:laser }
-		localization_key = pf_line_laser
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:lathe }
 		localization_key = pf_line_lathe
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:lithium_battery }
-		localization_key = pf_line_lithium_battery
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:manufacturies }
 		localization_key = pf_line_manufacturies
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:manzoni_linotype_tech }
-		localization_key = pf_line_manzoni_linotype_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:manzoni_rotary_press_tech }
-		localization_key = pf_line_manzoni_rotary_press_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mechanical_arms }
-		localization_key = pf_line_mechanical_arms
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mechanical_tools }
@@ -375,54 +131,6 @@ pf_slot_production_line = {
 		localization_key = pf_line_mechanized_workshops
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mechatronics }
-		localization_key = pf_line_mechatronics
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mendelejew_synthetic_fuel_tech }
-		localization_key = pf_line_mendelejew_synthetic_fuel_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mendelejew_synthetic_rubber_tech }
-		localization_key = pf_line_mendelejew_synthetic_rubber_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:micro_processors }
-		localization_key = pf_line_micro_processors
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mine_precision_blasting }
-		localization_key = pf_line_mine_precision_blasting
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mobile_devices }
-		localization_key = pf_line_mobile_devices
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:mobile_phone }
-		localization_key = pf_line_mobile_phone
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:modern_cosmetics }
-		localization_key = pf_line_modern_cosmetics
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:modern_tools }
-		localization_key = pf_line_modern_tools
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:modern_transport }
-		localization_key = pf_line_modern_transport
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:national_power_grid }
-		localization_key = pf_line_national_power_grid
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:natural_gas_extraction }
-		localization_key = pf_line_natural_gas_extraction
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:nitrogen_fixation }
 		localization_key = pf_line_nitrogen_fixation
 	}
@@ -431,56 +139,16 @@ pf_slot_production_line = {
 		localization_key = pf_line_nitroglycerin
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:offset_printing }
-		localization_key = pf_line_offset_printing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:oil_distillation }
-		localization_key = pf_line_oil_distillation
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:oil_turbine }
 		localization_key = pf_line_oil_turbine
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:on_demand_delivery }
-		localization_key = pf_line_on_demand_delivery
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:open_hearth_process }
 		localization_key = pf_line_open_hearth_process
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:optic_fibers }
-		localization_key = pf_line_optic_fibers
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:oxygen_steelmaking_process }
-		localization_key = pf_line_oxygen_steelmaking_process
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:paper_recycling }
-		localization_key = pf_line_paper_recycling
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:parallel_computing_architecture }
-		localization_key = pf_line_parallel_computing_architecture
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:pasteurization }
 		localization_key = pf_line_pasteurization
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:personal_computer }
-		localization_key = pf_line_personal_computer
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:photovoltaic_effect }
-		localization_key = pf_line_photovoltaic_effect
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:plastic_recovery }
-		localization_key = pf_line_plastic_recovery
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:plastics }
@@ -491,32 +159,12 @@ pf_slot_production_line = {
 		localization_key = pf_line_pneumatic_tools
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:polyester_synthesis }
-		localization_key = pf_line_polyester_synthesis
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:polyethylene }
-		localization_key = pf_line_polyethylene
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:precision_agriculture }
-		localization_key = pf_line_precision_agriculture
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:prospecting }
 		localization_key = pf_line_prospecting
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:proto_digital_devices }
-		localization_key = pf_line_proto_digital_devices
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:pumpjacks }
 		localization_key = pf_line_pumpjacks
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:quartz_glass }
-		localization_key = pf_line_quartz_glass
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:radio }
@@ -525,14 +173,6 @@ pf_slot_production_line = {
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:railways }
 		localization_key = pf_line_railways
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:rare_earths }
-		localization_key = pf_line_rare_earths
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:rare_earths_advanced_purification }
-		localization_key = pf_line_rare_earths_advanced_purification
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:reinforced_concrete }
@@ -547,52 +187,12 @@ pf_slot_production_line = {
 		localization_key = pf_line_rubber_mastication
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:rudimental_home_appliances }
-		localization_key = pf_line_rudimental_home_appliances
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:sea_water_desalination }
-		localization_key = pf_line_sea_water_desalination
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:second_nuclear_reactor }
-		localization_key = pf_line_second_nuclear_reactor
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:selective_mineral_extraction }
-		localization_key = pf_line_selective_mineral_extraction
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:semiconductor }
-		localization_key = pf_line_semiconductor
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:shaft_mining }
 		localization_key = pf_line_shaft_mining
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:shift_work }
 		localization_key = pf_line_shift_work
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:silicon }
-		localization_key = pf_line_silicon
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:smart_appliances }
-		localization_key = pf_line_smart_appliances
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:smart_energy_grid }
-		localization_key = pf_line_smart_energy_grid
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:smart_vehicles }
-		localization_key = pf_line_smart_vehicles
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:smartphones }
-		localization_key = pf_line_smartphones
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:steam_donkey }
@@ -611,88 +211,16 @@ pf_slot_production_line = {
 		localization_key = pf_line_steelworking
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:supermarket }
-		localization_key = pf_line_supermarket
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:synthetic_cosmetics }
-		localization_key = pf_line_synthetic_cosmetics
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:synthetic_fibres }
-		localization_key = pf_line_synthetic_fibres
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:synthetic_pesticides }
-		localization_key = pf_line_synthetic_pesticides
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:telephone }
 		localization_key = pf_line_telephone
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:thermal_cracking }
-		localization_key = pf_line_thermal_cracking
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:third_nuclear_reactor }
-		localization_key = pf_line_third_nuclear_reactor
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:threshing_machine }
 		localization_key = pf_line_threshing_machine
 	}
 	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:tv_color }
-		localization_key = pf_line_tv_color
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:user_interface }
-		localization_key = pf_line_user_interface
-	}
-	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:vacuum_canning }
 		localization_key = pf_line_vacuum_canning
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:vacuum_distillation }
-		localization_key = pf_line_vacuum_distillation
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:verrier_astro_physics_tech }
-		localization_key = pf_line_verrier_astro_physics_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:verrier_astronomy_tech }
-		localization_key = pf_line_verrier_astronomy_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:verrier_chemistry_tech }
-		localization_key = pf_line_verrier_chemistry_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:verrier_electromagnetism_tech }
-		localization_key = pf_line_verrier_electromagnetism_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:verrier_modern_physics_tech }
-		localization_key = pf_line_verrier_modern_physics_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:verrier_nuclear_physics_tech }
-		localization_key = pf_line_verrier_nuclear_physics_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:verrier_physics_tech }
-		localization_key = pf_line_verrier_physics_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:vertical_farming }
-		localization_key = pf_line_vertical_farming
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:vikelas_streamliners_tech }
-		localization_key = pf_line_vikelas_streamliners_tech
 	}
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:vulcanization }
@@ -701,14 +229,6 @@ pf_slot_production_line = {
 	text = {
 		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:watertube_boiler }
 		localization_key = pf_line_watertube_boiler
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:wind_turbines }
-		localization_key = pf_line_wind_turbines
-	}
-	text = {
-		trigger = { has_variable = pf_slot_production var:pf_slot_production = flag:wireless_broadband_networks }
-		localization_key = pf_line_wireless_broadband_networks
 	}
 }
 
@@ -755,30 +275,6 @@ pf_slot_military_line = {
 		localization_key = pf_line_admiralty
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:advanced_harbor_facilities }
-		localization_key = pf_line_advanced_harbor_facilities
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:agassiz_sounding_tech }
-		localization_key = pf_line_agassiz_sounding_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:ai_warfare }
-		localization_key = pf_line_ai_warfare
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:air_support }
-		localization_key = pf_line_air_support
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:amphibious_warfare }
-		localization_key = pf_line_amphibious_warfare
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:anti_satellite_weapons }
-		localization_key = pf_line_anti_satellite_weapons
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:army_reserves }
 		localization_key = pf_line_army_reserves
 	}
@@ -787,24 +283,8 @@ pf_slot_military_line = {
 		localization_key = pf_line_artillery
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:assault_rifles }
-		localization_key = pf_line_assault_rifles
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:astronautics }
-		localization_key = pf_line_astronautics
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:atomic_bomb }
-		localization_key = pf_line_atomic_bomb
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:automatic_machine_guns }
 		localization_key = pf_line_automatic_machine_guns
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:awacs }
-		localization_key = pf_line_awacs
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:battlefleet_tactics }
@@ -815,24 +295,12 @@ pf_slot_military_line = {
 		localization_key = pf_line_battleship_tech
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:blitzkrieg }
-		localization_key = pf_line_blitzkrieg
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:bolt_action_rifles }
 		localization_key = pf_line_bolt_action_rifles
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:bombing }
-		localization_key = pf_line_bombing
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:breech_loading_artillery }
 		localization_key = pf_line_breech_loading_artillery
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:cannon_launched_guided_projectiles }
-		localization_key = pf_line_cannon_launched_guided_projectiles
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:carrier_tech }
@@ -843,10 +311,6 @@ pf_slot_military_line = {
 		localization_key = pf_line_chemical_warfare
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:composite_armor }
-		localization_key = pf_line_composite_armor
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:concrete_dockyards }
 		localization_key = pf_line_concrete_dockyards
 	}
@@ -855,44 +319,12 @@ pf_slot_military_line = {
 		localization_key = pf_line_concrete_fortifications
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:curtiss_early_aviation_tech }
-		localization_key = pf_line_curtiss_early_aviation_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:curtiss_messenger_pidgeons_tech }
-		localization_key = pf_line_curtiss_messenger_pidgeons_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:curtiss_modern_aviation_tech }
-		localization_key = pf_line_curtiss_modern_aviation_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:curtiss_montgolfier_balloon_tech }
-		localization_key = pf_line_curtiss_montgolfier_balloon_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:curtiss_reconnaissance_balloon_tech }
-		localization_key = pf_line_curtiss_reconnaissance_balloon_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:curtiss_seaplanes_tech }
-		localization_key = pf_line_curtiss_seaplanes_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:cyber_warfare }
-		localization_key = pf_line_cyber_warfare
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:defense_in_depth }
 		localization_key = pf_line_defense_in_depth
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:destroyer }
 		localization_key = pf_line_destroyer
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:directed_energy_weapons }
-		localization_key = pf_line_directed_energy_weapons
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:dreadnought_tech }
@@ -907,20 +339,8 @@ pf_slot_military_line = {
 		localization_key = pf_line_electric_telegraph
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:electronic_countermeasures }
-		localization_key = pf_line_electronic_countermeasures
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:electronic_warfare }
-		localization_key = pf_line_electronic_warfare
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:enlistment_offices }
 		localization_key = pf_line_enlistment_offices
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:exoskeleton_warfare }
-		localization_key = pf_line_exoskeleton_warfare
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:field_works }
@@ -943,10 +363,6 @@ pf_slot_military_line = {
 		localization_key = pf_line_general_staff
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:guided_missiles }
-		localization_key = pf_line_guided_missiles
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:gunsmithing }
 		localization_key = pf_line_gunsmithing
 	}
@@ -955,32 +371,12 @@ pf_slot_military_line = {
 		localization_key = pf_line_handcranked_machine_gun
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:helicopters }
-		localization_key = pf_line_helicopters
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:high_performance_apparel }
-		localization_key = pf_line_high_performance_apparel
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:hydraulic_cranes }
 		localization_key = pf_line_hydraulic_cranes
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:icbms }
-		localization_key = pf_line_icbms
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:integrated_naval_air_tactics }
-		localization_key = pf_line_integrated_naval_air_tactics
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:ironclad_tech }
 		localization_key = pf_line_ironclad_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:jet_aviation }
-		localization_key = pf_line_jet_aviation
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:jeune_ecole }
@@ -991,10 +387,6 @@ pf_slot_military_line = {
 		localization_key = pf_line_landing_craft
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:laser_guided_weapons }
-		localization_key = pf_line_laser_guided_weapons
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:line_infantry }
 		localization_key = pf_line_line_infantry
 	}
@@ -1003,20 +395,8 @@ pf_slot_military_line = {
 		localization_key = pf_line_logistics
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:main_battle_tank }
-		localization_key = pf_line_main_battle_tank
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:mandatory_service }
 		localization_key = pf_line_mandatory_service
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:mecha_engineering }
-		localization_key = pf_line_mecha_engineering
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:mechanized_infantry }
-		localization_key = pf_line_mechanized_infantry
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:military_aviation }
@@ -1027,44 +407,16 @@ pf_slot_military_line = {
 		localization_key = pf_line_military_drill
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:military_encryption }
-		localization_key = pf_line_military_encryption
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:military_statistics }
 		localization_key = pf_line_military_statistics
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:military_uav }
-		localization_key = pf_line_military_uav
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:military_ugv }
-		localization_key = pf_line_military_ugv
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:mobile_armor }
 		localization_key = pf_line_mobile_armor
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:modern_battleships }
-		localization_key = pf_line_modern_battleships
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:modern_naval_doctrine }
-		localization_key = pf_line_modern_naval_doctrine
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:modern_nursing }
 		localization_key = pf_line_modern_nursing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:modern_warplanes }
-		localization_key = pf_line_modern_warplanes
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:modular_shipbuilding }
-		localization_key = pf_line_modular_shipbuilding
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:monitor_tech }
@@ -1075,14 +427,6 @@ pf_slot_military_line = {
 		localization_key = pf_line_napoleonic_warfare
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:naval_logistic_automation }
-		localization_key = pf_line_naval_logistic_automation
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:naval_oil_propulsion }
-		localization_key = pf_line_naval_oil_propulsion
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:navigation }
 		localization_key = pf_line_navigation
 	}
@@ -1091,24 +435,8 @@ pf_slot_military_line = {
 		localization_key = pf_line_nco_training
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:network_centric_warfare }
-		localization_key = pf_line_network_centric_warfare
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:nuclear_submarine }
-		localization_key = pf_line_nuclear_submarine
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:orbital_kinetic_weapons }
-		localization_key = pf_line_orbital_kinetic_weapons
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:paddle_steamer }
 		localization_key = pf_line_paddle_steamer
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:paratroopers }
-		localization_key = pf_line_paratroopers
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:percussion_cap }
@@ -1123,36 +451,12 @@ pf_slot_military_line = {
 		localization_key = pf_line_pre_dreadnought_tech
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:precision_ammunition }
-		localization_key = pf_line_precision_ammunition
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:precision_strike_doctrine }
-		localization_key = pf_line_precision_strike_doctrine
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:radar }
-		localization_key = pf_line_radar
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:repeaters }
 		localization_key = pf_line_repeaters
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:rifling }
 		localization_key = pf_line_rifling
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:rocket_artillery }
-		localization_key = pf_line_rocket_artillery
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:rocketery }
-		localization_key = pf_line_rocketery
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:satellites }
-		localization_key = pf_line_satellites
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:screw_frigate }
@@ -1167,24 +471,12 @@ pf_slot_military_line = {
 		localization_key = pf_line_self_propelled_torpedoes
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:semi_automatic_rifle }
-		localization_key = pf_line_semi_automatic_rifle
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:shell_gun }
 		localization_key = pf_line_shell_gun
 	}
 	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:space_rocketery }
-		localization_key = pf_line_space_rocketery
-	}
-	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:standing_army }
 		localization_key = pf_line_standing_army
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:stealth_technology }
-		localization_key = pf_line_stealth_technology
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:stormtroopers }
@@ -1193,10 +485,6 @@ pf_slot_military_line = {
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:submarine }
 		localization_key = pf_line_submarine
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:supersonic_aviation }
-		localization_key = pf_line_supersonic_aviation
 	}
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:trench_works }
@@ -1213,14 +501,6 @@ pf_slot_military_line = {
 	text = {
 		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:wargaming }
 		localization_key = pf_line_wargaming
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:wide_body_airliners }
-		localization_key = pf_line_wide_body_airliners
-	}
-	text = {
-		trigger = { has_variable = pf_slot_military var:pf_slot_military = flag:zeppelins }
-		localization_key = pf_line_zeppelins
 	}
 }
 
@@ -1267,22 +547,6 @@ pf_slot_society_line = {
 		localization_key = pf_line_academia
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:advanced_medical_imaging }
-		localization_key = pf_line_advanced_medical_imaging
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:agentic_ai }
-		localization_key = pf_line_agentic_ai
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:algorithmic_dispatch }
-		localization_key = pf_line_algorithmic_dispatch
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:ambientalism }
-		localization_key = pf_line_ambientalism
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:analytical_philosophy }
 		localization_key = pf_line_analytical_philosophy
 	}
@@ -1295,28 +559,12 @@ pf_slot_society_line = {
 		localization_key = pf_line_antibiotics
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:app_economy }
-		localization_key = pf_line_app_economy
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:artificial_general_intelligence }
-		localization_key = pf_line_artificial_general_intelligence
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:artificial_intelligence }
-		localization_key = pf_line_artificial_intelligence
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:banking }
 		localization_key = pf_line_banking
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:behaviorism }
 		localization_key = pf_line_behaviorism
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:big_data_analytics }
-		localization_key = pf_line_big_data_analytics
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:camera }
@@ -1339,28 +587,12 @@ pf_slot_society_line = {
 		localization_key = pf_line_centralization
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:circular_economy }
-		localization_key = pf_line_circular_economy
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:civilizing_mission }
 		localization_key = pf_line_civilizing_mission
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:cloud_computing }
-		localization_key = pf_line_cloud_computing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:cognitive_sciences }
-		localization_key = pf_line_cognitive_sciences
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:colonization }
 		localization_key = pf_line_colonization
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:computability_theory }
-		localization_key = pf_line_computability_theory
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:corporate_charters }
@@ -1375,28 +607,8 @@ pf_slot_society_line = {
 		localization_key = pf_line_corporatism
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:counterculture }
-		localization_key = pf_line_counterculture
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:crispr_gene_editing }
-		localization_key = pf_line_crispr_gene_editing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:cryptographic_communication }
-		localization_key = pf_line_cryptographic_communication
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:currency_standards }
 		localization_key = pf_line_currency_standards
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:data_processing }
-		localization_key = pf_line_data_processing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:decolonization }
-		localization_key = pf_line_decolonization
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:democracy }
@@ -1407,60 +619,12 @@ pf_slot_society_line = {
 		localization_key = pf_line_dialectics
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:digital_governance }
-		localization_key = pf_line_digital_governance
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:digital_infrastructure }
-		localization_key = pf_line_digital_infrastructure
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:dubois_genetics_tech }
-		localization_key = pf_line_dubois_genetics_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:dubois_nature_protection_tech }
-		localization_key = pf_line_dubois_nature_protection_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:dubois_theory_of_evolution_tech }
-		localization_key = pf_line_dubois_theory_of_evolution_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:e_commerce }
-		localization_key = pf_line_e_commerce
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:e_government }
-		localization_key = pf_line_e_government
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:egalitarianism }
 		localization_key = pf_line_egalitarianism
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:electronic_payment_systems }
-		localization_key = pf_line_electronic_payment_systems
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:elevator }
 		localization_key = pf_line_elevator
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:elgar_classicism_tech }
-		localization_key = pf_line_elgar_classicism_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:elgar_irrationalism_tech }
-		localization_key = pf_line_elgar_irrationalism_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:elgar_mass_culture_tech }
-		localization_key = pf_line_elgar_mass_culture_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:elgar_modern_art_tech }
-		localization_key = pf_line_elgar_modern_art_tech
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:empiricism }
@@ -1475,46 +639,6 @@ pf_slot_society_line = {
 		localization_key = pf_line_film
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:freight_village }
-		localization_key = pf_line_freight_village
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:funded_research_projects }
-		localization_key = pf_line_funded_research_projects
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:genetic_disease_screening }
-		localization_key = pf_line_genetic_disease_screening
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:genetic_engineering }
-		localization_key = pf_line_genetic_engineering
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:genomic_sequencing }
-		localization_key = pf_line_genomic_sequencing
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:global_music }
-		localization_key = pf_line_global_music
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:global_stock_market }
-		localization_key = pf_line_global_stock_market
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:globalization }
-		localization_key = pf_line_globalization
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:government_broadcasting }
-		localization_key = pf_line_government_broadcasting
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:highway_systems }
-		localization_key = pf_line_highway_systems
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:human_rights }
 		localization_key = pf_line_human_rights
 	}
@@ -1523,16 +647,8 @@ pf_slot_society_line = {
 		localization_key = pf_line_identification_documents
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:interactive_media }
-		localization_key = pf_line_interactive_media
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:international_exchange_standards }
 		localization_key = pf_line_international_exchange_standards
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:international_organizations }
-		localization_key = pf_line_international_organizations
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:international_relations }
@@ -1543,28 +659,12 @@ pf_slot_society_line = {
 		localization_key = pf_line_international_trade
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:international_travel }
-		localization_key = pf_line_international_travel
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:internet }
-		localization_key = pf_line_internet
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:investment_banks }
 		localization_key = pf_line_investment_banks
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:jazz_blues }
-		localization_key = pf_line_jazz_blues
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:joint_stock_companies }
 		localization_key = pf_line_joint_stock_companies
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:keynesian_economics }
-		localization_key = pf_line_keynesian_economics
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:labor_movement }
@@ -1575,10 +675,6 @@ pf_slot_society_line = {
 		localization_key = pf_line_law_enforcement
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:machine_learning }
-		localization_key = pf_line_machine_learning
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:macroeconomics }
 		localization_key = pf_line_macroeconomics
 	}
@@ -1587,16 +683,8 @@ pf_slot_society_line = {
 		localization_key = pf_line_malaria_prevention
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:market_studies }
-		localization_key = pf_line_market_studies
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:mass_communication }
 		localization_key = pf_line_mass_communication
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:mass_entertainment }
-		localization_key = pf_line_mass_entertainment
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:mass_propaganda }
@@ -1607,16 +695,8 @@ pf_slot_society_line = {
 		localization_key = pf_line_mass_surveillance
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:math_finance }
-		localization_key = pf_line_math_finance
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:medical_degrees }
 		localization_key = pf_line_medical_degrees
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:modern_city_transport }
-		localization_key = pf_line_modern_city_transport
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:modern_financial_instruments }
@@ -1627,28 +707,8 @@ pf_slot_society_line = {
 		localization_key = pf_line_modern_sewerage
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:modern_statistics }
-		localization_key = pf_line_modern_statistics
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:modern_urban_planning }
-		localization_key = pf_line_modern_urban_planning
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:molecular_biology }
-		localization_key = pf_line_molecular_biology
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:mri_development }
-		localization_key = pf_line_mri_development
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:multilateral_alliances }
 		localization_key = pf_line_multilateral_alliances
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:multinational_corporations }
-		localization_key = pf_line_multinational_corporations
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:mutual_funds }
@@ -1659,30 +719,6 @@ pf_slot_society_line = {
 		localization_key = pf_line_nationalism
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:neo_feminism }
-		localization_key = pf_line_neo_feminism
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:neoimperialism }
-		localization_key = pf_line_neoimperialism
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:neoliberism }
-		localization_key = pf_line_neoliberism
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:networking_protocols }
-		localization_key = pf_line_networking_protocols
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:neuroscience }
-		localization_key = pf_line_neuroscience
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:operating_systems }
-		localization_key = pf_line_operating_systems
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:organized_sports }
 		localization_key = pf_line_organized_sports
 	}
@@ -1691,20 +727,8 @@ pf_slot_society_line = {
 		localization_key = pf_line_pan-nationalism
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:panum_antitoxins_tech }
-		localization_key = pf_line_panum_antitoxins_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:panum_vaccination_tech }
-		localization_key = pf_line_panum_vaccination_tech
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:paved_roads }
 		localization_key = pf_line_paved_roads
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:penicillin }
-		localization_key = pf_line_penicillin
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pharmaceuticals }
@@ -1719,16 +743,8 @@ pf_slot_society_line = {
 		localization_key = pf_line_political_agitation
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pop_art }
-		localization_key = pf_line_pop_art
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:postal_savings }
 		localization_key = pf_line_postal_savings
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:prefabricated_concrete_buildings }
-		localization_key = pf_line_prefabricated_concrete_buildings
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:psychiatry }
@@ -1751,44 +767,12 @@ pf_slot_society_line = {
 		localization_key = pf_line_realism
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:right_wing_populism }
-		localization_key = pf_line_right_wing_populism
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:rock_and_roll }
-		localization_key = pf_line_rock_and_roll
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:romanticism }
 		localization_key = pf_line_romanticism
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:secure_market_transactions }
-		localization_key = pf_line_secure_market_transactions
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:silent_cinema }
-		localization_key = pf_line_silent_cinema
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:social_media }
-		localization_key = pf_line_social_media
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:socialdemocracy }
-		localization_key = pf_line_socialdemocracy
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:socialism }
 		localization_key = pf_line_socialism
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:software_development_paradigms }
-		localization_key = pf_line_software_development_paradigms
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:software_tech }
-		localization_key = pf_line_software_tech
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:steel_frame_buildings }
@@ -1799,52 +783,20 @@ pf_slot_society_line = {
 		localization_key = pf_line_stock_exchange
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:targeted_immunotherapy }
-		localization_key = pf_line_targeted_immunotherapy
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:tech_bureaucracy }
 		localization_key = pf_line_tech_bureaucracy
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:telecommunications }
-		localization_key = pf_line_telecommunications
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:theiler_microbiology_tech }
-		localization_key = pf_line_theiler_microbiology_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:transnational_activism }
-		localization_key = pf_line_transnational_activism
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:urban_planning }
 		localization_key = pf_line_urban_planning
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:urban_sustainability }
-		localization_key = pf_line_urban_sustainability
-	}
-	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:urbanization }
 		localization_key = pf_line_urbanization
 	}
 	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:vaccination_campaigns }
-		localization_key = pf_line_vaccination_campaigns
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:videogames }
-		localization_key = pf_line_videogames
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:vikelas_international_sports_tech }
-		localization_key = pf_line_vikelas_international_sports_tech
-	}
-	text = {
-		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:virtual_reality }
-		localization_key = pf_line_virtual_reality
+		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:zeppelins }
+		localization_key = pf_line_zeppelins
 	}
 }
 

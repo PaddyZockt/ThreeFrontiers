@@ -1,0 +1,5 @@
+[b]1.1.0[/b]
+First release of the add-on. It contains the Tech & Res part that used to be built into Three Frontiers.
+
+[b]1.1.0 (Deutsch)[/b]
+Erste Veröffentlichung des Zusatzes. Er enthält den Tech-&-Res-Teil, der bisher in Three Frontiers steckte.

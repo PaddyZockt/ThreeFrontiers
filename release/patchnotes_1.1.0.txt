@@ -1,0 +1,17 @@
+[b]1.1.0[/b]
+[list]
+[*][b]Tech & Res is no longer required.[/b] The mod now works with the base game and Community Mod Framework.
+[*][b]If you play with Tech & Res, subscribe to the new add-on "[1.15] Three Frontiers - Tech & Res"[/b] and load it below Three Frontiers. Without it, Tech & Res technologies are missing from the side slots.
+[*]The development bonus is now calculated by Three Frontiers itself from GDP per capita, with or without Tech & Res. It uses the same thresholds (0.6 to 29) and moves at most one level per year. It appears as its own modifier.
+[*]Event costs are much lower for large economies: 3, 6 or 12 weeks of the highest research budget instead of 0.2%, 0.5% or 1% of yearly GDP.
+[*]New event icon.
+[/list]
+
+[b]1.1.0 (Deutsch)[/b]
+[list]
+[*][b]Tech & Res wird nicht mehr benötigt.[/b] Die Mod läuft jetzt mit dem Grundspiel und Community Mod Framework.
+[*][b]Wer mit Tech & Res spielt, abonniert den neuen Zusatz „[1.15] Three Frontiers - Tech & Res“[/b] und lädt ihn unter Three Frontiers. Ohne ihn fehlen die Technologien aus Tech & Res in den Nebenslots.
+[*]Den Entwicklungsbonus berechnet Three Frontiers jetzt selbst aus dem BIP pro Kopf, mit und ohne Tech & Res. Die Schwellen sind dieselben (0,6 bis 29), höchstens eine Stufe pro Jahr. Er erscheint als eigener Modifikator.
+[*]Die Kosten der Ereignisse sind bei großen Volkswirtschaften deutlich niedriger: 3, 6 oder 12 Wochen des höchsten Etats statt 0,2 %, 0,5 % oder 1 % des Jahres-BIP.
+[*]Neues Symbol für die Ereignisse.
+[/list]

@@ -4,18 +4,21 @@
 
 A Victoria 3 mod: research on more than one front. While your main research runs, the other two tech categories make progress on side slots, with a research budget, bonuses and events.
 
-**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809)**
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809)**  
+**[Add-on for Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867)** (needed only if you play with Tech & Res)
 
-Made for Victoria 3 1.15. Requires [Community Mod Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128) and [Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460), both above this mod in the load order. Multiplayer testing is still ongoing.
+Made for Victoria 3 1.15. Requires [Community Mod Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128). [Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460) is optional and supported by the add-on "Three Frontiers - Tech & Res" (load order: CMF, Tech & Res, Three Frontiers, add-on). Multiplayer testing is still ongoing.
 
 ## Repository layout
 
 | Path | Content |
 |---|---|
-| `.metadata`, `common`, `events`, `gui`, `localization` | The mod as it is uploaded. **Generated, do not edit by hand.** |
+| `.metadata`, `common`, `events`, `gui`, `localization` | The main mod as it is uploaded. **Generated, do not edit by hand.** |
+| `techres/` | The Tech & Res add-on as it is uploaded (generated) |
 | `tools/build_mod.py` | Generator for all mod files |
 | `tools/texts.py` | Final English and German texts |
-| `tools/check_mod.py` | Static check of the generated files |
+| `tools/build_variants.py` | Builds and checks main mod and add-on |
+| `tools/check_mod.py` | Static check of the development version |
 | `tools/make_*.py` | Thumbnail and Workshop preview images (need Pillow and your own logo) |
 | `release/` | Workshop description and patch notes |
 
@@ -24,8 +27,9 @@ Made for Victoria 3 1.15. Requires [Community Mod Framework](https://steamcommun
 Requires Python 3, Victoria 3, and subscriptions to Community Mod Framework, Tech & Res and Kuromi's AI (the generator reads their files). Adjust `GAME` and `WORKSHOP` at the top of `tools/build_mod.py`.
 
 ```
-python -B tools/build_mod.py --release   # upload version -> .../Victoria 3/mod/ThreeFrontiers
-python -B tools/build_mod.py             # development version -> .../Victoria 3/mod/Parallelforschung
+python -B tools/build_variants.py --release   # upload folders -> .../mod/ThreeFrontiers and ThreeFrontiersTechRes
+python -B tools/build_variants.py             # test folders -> .../mod/TF_Test_Basis and TF_Test_TechRes
+python -B tools/build_mod.py                  # development version -> .../mod/Parallelforschung
 ```
 
 Code comments are in German.

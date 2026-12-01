@@ -5,182 +5,62 @@ pf_slot_production_free = {
 	NOT = { pf_main_is_production = yes }
 	NOT = { has_variable = pf_auto_production }
 	OR = {
-		AND = { NOT = { has_technology_researched = acquafarm_systems } has_technology_researched = hydroponic_farming }
-		AND = { NOT = { has_technology_researched = additive_manufacturing } has_technology_researched = iot_driven_manufacturing }
-		AND = { NOT = { has_technology_researched = advanced_alloys } has_technology_researched = rare_earths_advanced_purification has_technology_researched = continuous_casting }
-		AND = { NOT = { has_technology_researched = advanced_electric_arc_processes } has_technology_researched = oxygen_steelmaking_process has_technology_researched = gas_liquefaction }
-		AND = { NOT = { has_technology_researched = advanced_personal_computer } has_technology_researched = parallel_computing_architecture has_technology_researched = high_definition_television }
-		AND = { NOT = { has_technology_researched = advanced_solar_panels } has_technology_researched = lithium_battery }
-		AND = { NOT = { has_technology_researched = advanced_water_filtration } has_technology_researched = embedded_control_systems has_technology_researched = sea_water_desalination }
-		AND = { NOT = { has_technology_researched = advanced_wire } has_technology_researched = alkaline_battery }
-		AND = { NOT = { has_technology_researched = agassiz_geology_tech } has_technology_researched = shaft_mining }
-		AND = { NOT = { has_technology_researched = alkaline_battery } has_technology_researched = selective_mineral_extraction }
-		AND = { NOT = { has_technology_researched = alloysworking } has_technology_researched = shaft_mining }
 		AND = { NOT = { has_technology_researched = aniline } has_technology_researched = rubber_mastication }
 		AND = { NOT = { has_technology_researched = arc_welding } has_technology_researched = electric_arc_process has_technology_researched = pneumatic_tools }
 		AND = { NOT = { has_technology_researched = art_silk } has_technology_researched = aniline }
-		AND = { NOT = { has_technology_researched = atmospheric_engine } has_technology_researched = shaft_mining has_technology_researched = verrier_physics_tech }
-		AND = { NOT = { has_technology_researched = automated_industrial_robots } has_technology_researched = cnc_control has_technology_researched = micro_processors }
+		AND = { NOT = { has_technology_researched = atmospheric_engine } has_technology_researched = shaft_mining }
 		AND = { NOT = { has_technology_researched = automatic_bottle_blowers } has_technology_researched = vulcanization }
-		AND = { NOT = { has_technology_researched = autonomous_and_remote_ops_mining } has_technology_researched = mine_precision_blasting has_technology_researched = rare_earths_advanced_purification }
-		AND = { NOT = { has_technology_researched = autonomous_road_vehicles } has_technology_researched = electric_vehicles has_technology_researched = iot_driven_manufacturing }
 		AND = { NOT = { has_technology_researched = baking_powder } has_technology_researched = fractional_distillation }
-		AND = { NOT = { has_technology_researched = basic_home_appliances } has_technology_researched = advanced_wire has_technology_researched = mechanical_arms }
-		AND = { NOT = { has_technology_researched = bauxite_processing } has_technology_researched = electrical_capacitors }
-		AND = { NOT = { has_technology_researched = bayer_process } has_technology_researched = bauxite_processing }
 		AND = { NOT = { has_technology_researched = bessemer_process } has_technology_researched = steelworking }
-		AND = { NOT = { has_technology_researched = biorefining } has_technology_researched = plastic_recovery has_technology_researched = urban_sustainability }
-		AND = { NOT = { has_technology_researched = bullet_train_tech } has_technology_researched = vikelas_streamliners_tech has_technology_researched = modern_transport }
-		AND = { NOT = { has_technology_researched = cabled_wire } has_technology_researched = vulcanization }
 		AND = { NOT = { has_technology_researched = canneries } has_technology_researched = lathe }
-		AND = { NOT = { has_technology_researched = carbon_capture_storage } has_technology_researched = hydraulic_fracturing has_technology_researched = advanced_water_filtration }
-		AND = { NOT = { has_technology_researched = cathode_tube } has_technology_researched = rudimental_home_appliances }
-		AND = { NOT = { has_technology_researched = chemical_bleaching } has_technology_researched = crystal_glass has_technology_researched = verrier_chemistry_tech }
-		AND = { NOT = { has_technology_researched = civil_drones } has_technology_researched = cobots has_technology_researched = mobile_devices }
-		AND = { NOT = { has_technology_researched = cnc_control } has_technology_researched = mechatronics has_technology_researched = computer }
-		AND = { NOT = { has_technology_researched = coal_gasification } has_technology_researched = shaft_mining }
-		AND = { NOT = { has_technology_researched = cobots } has_technology_researched = automated_industrial_robots has_technology_researched = wireless_broadband_networks }
-		AND = { NOT = { has_technology_researched = combustion_engine } has_technology_researched = electrical_capacitors has_technology_researched = oil_distillation has_technology_researched = rotary_valve_engine }
+		AND = { NOT = { has_technology_researched = chemical_bleaching } has_technology_researched = crystal_glass }
+		AND = { NOT = { has_technology_researched = combustion_engine } has_technology_researched = rotary_valve_engine }
 		AND = { NOT = { has_technology_researched = compression_ignition } has_technology_researched = combustion_engine }
-		AND = { NOT = { has_technology_researched = computer } has_technology_researched = integrated_circuits }
-		AND = { NOT = { has_technology_researched = continuous_casting } has_technology_researched = advanced_electric_arc_processes }
-		AND = { NOT = { has_technology_researched = controlled_environment_agriculture } has_technology_researched = micro_processors has_technology_researched = acquafarm_systems }
-		AND = { NOT = { has_technology_researched = conveyors } has_technology_researched = vulcanization has_technology_researched = shift_work has_technology_researched = oil_distillation }
+		AND = { NOT = { has_technology_researched = conveyors } has_technology_researched = vulcanization has_technology_researched = shift_work has_technology_researched = electrical_generation }
 		AND = { NOT = { has_technology_researched = cotton_gin } has_technology_researched = manufacturies }
 		AND = { NOT = { has_technology_researched = crystal_glass } has_technology_researched = lathe }
-		AND = { NOT = { has_technology_researched = direct_reduced_iron } has_technology_researched = natural_gas_extraction }
 		AND = { NOT = { has_technology_researched = distillation } has_technology_researched = manufacturies }
 		AND = { NOT = { has_technology_researched = dough_rollers } has_technology_researched = conveyors }
 		AND = { NOT = { has_technology_researched = dynamite } has_technology_researched = nitroglycerin }
-		AND = { NOT = { has_technology_researched = elastomers } has_technology_researched = synthetic_fibres }
 		AND = { NOT = { has_technology_researched = electric_arc_process } has_technology_researched = open_hearth_process }
 		AND = { NOT = { has_technology_researched = electric_railway } has_technology_researched = electrical_capacitors has_technology_researched = steel_railway_cars }
-		AND = { NOT = { has_technology_researched = electric_vehicles } has_technology_researched = lithium_battery has_technology_researched = smart_vehicles }
 		AND = { NOT = { has_technology_researched = electrical_capacitors } has_technology_researched = electrical_generation }
-		AND = { NOT = { has_technology_researched = electrical_generation } has_technology_researched = rotary_valve_engine has_technology_researched = verrier_electromagnetism_tech }
-		AND = { NOT = { has_technology_researched = embedded_control_systems } has_technology_researched = micro_processors }
+		AND = { NOT = { has_technology_researched = electrical_generation } has_technology_researched = rotary_valve_engine }
 		NOT = { has_technology_researched = enclosure }
-		AND = { NOT = { has_technology_researched = enhanced_cracking_distillation } has_technology_researched = thermal_cracking }
-		AND = { NOT = { has_technology_researched = euv_photolithography } has_technology_researched = advanced_personal_computer }
-		AND = { NOT = { has_technology_researched = fast_food } has_technology_researched = supermarket }
-		AND = { NOT = { has_technology_researched = fast_modular_furniture } has_technology_researched = supermarket }
 		AND = { NOT = { has_technology_researched = flash_freezing } has_technology_researched = pasteurization }
 		AND = { NOT = { has_technology_researched = fractional_distillation } has_technology_researched = distillation }
-		AND = { NOT = { has_technology_researched = fuel_cell_tech } has_technology_researched = photovoltaic_effect }
-		AND = { NOT = { has_technology_researched = gas_liquefaction } has_technology_researched = gas_turbine }
-		AND = { NOT = { has_technology_researched = gas_turbine } has_technology_researched = natural_gas_extraction }
-		AND = { NOT = { has_technology_researched = geothermal_energy } has_technology_researched = steam_turbine }
-		AND = { NOT = { has_technology_researched = green_hydrogen_steelmaking } has_technology_researched = advanced_alloys }
-		AND = { NOT = { has_technology_researched = green_revolution } has_technology_researched = synthetic_pesticides has_technology_researched = compression_ignition }
-		AND = { NOT = { has_technology_researched = hdpe } has_technology_researched = elastomers }
-		AND = { NOT = { has_technology_researched = heavy_machinery } has_technology_researched = modern_transport }
-		AND = { NOT = { has_technology_researched = high_definition_television } has_technology_researched = user_interface }
-		AND = { NOT = { has_technology_researched = high_pressure_grinding_rolls } has_technology_researched = heavy_machinery has_technology_researched = rare_earths }
-		AND = { NOT = { has_technology_researched = high_voltage_transmission } has_technology_researched = national_power_grid }
-		AND = { NOT = { has_technology_researched = home_delivery_networks } has_technology_researched = fast_food has_technology_researched = modern_transport }
-		AND = { NOT = { has_technology_researched = horizontal_drilling } has_technology_researched = hdpe }
-		AND = { NOT = { has_technology_researched = hybrid_vehicles } has_technology_researched = bullet_train_tech }
-		AND = { NOT = { has_technology_researched = hydraulic_fracturing } has_technology_researched = horizontal_drilling }
-		AND = { NOT = { has_technology_researched = hydroponic_farming } has_technology_researched = green_revolution has_technology_researched = modern_tools }
-		AND = { NOT = { has_technology_researched = improved_fertilizer } has_technology_researched = intensive_agriculture has_technology_researched = verrier_chemistry_tech }
-		AND = { NOT = { has_technology_researched = integrated_circuits } has_technology_researched = semiconductor }
+		AND = { NOT = { has_technology_researched = improved_fertilizer } has_technology_researched = intensive_agriculture }
 		AND = { NOT = { has_technology_researched = intensive_agriculture } has_technology_researched = enclosure }
-		AND = { NOT = { has_technology_researched = iot_driven_manufacturing } has_technology_researched = advanced_personal_computer has_technology_researched = cobots has_technology_researched = smartphones }
-		AND = { NOT = { has_technology_researched = kraft_recovery_process } has_technology_researched = mendelejew_synthetic_fuel_tech has_technology_researched = offset_printing }
-		AND = { NOT = { has_technology_researched = laser } has_technology_researched = cathode_tube }
 		AND = { NOT = { has_technology_researched = lathe } has_technology_researched = cotton_gin }
-		AND = { NOT = { has_technology_researched = lithium_battery } has_technology_researched = rare_earths_advanced_purification }
 		NOT = { has_technology_researched = manufacturies }
-		AND = { NOT = { has_technology_researched = manzoni_linotype_tech } has_technology_researched = manzoni_rotary_press_tech }
-		AND = { NOT = { has_technology_researched = manzoni_rotary_press_tech } has_technology_researched = lathe }
-		AND = { NOT = { has_technology_researched = mechanical_arms } has_technology_researched = modern_tools has_technology_researched = vacuum_distillation }
 		AND = { NOT = { has_technology_researched = mechanical_tools } has_technology_researched = lathe has_technology_researched = steelworking }
 		AND = { NOT = { has_technology_researched = mechanized_farming } has_technology_researched = threshing_machine }
 		AND = { NOT = { has_technology_researched = mechanized_workshops } has_technology_researched = canneries has_technology_researched = mechanical_tools }
-		AND = { NOT = { has_technology_researched = mechatronics } has_technology_researched = integrated_circuits has_technology_researched = laser }
-		AND = { NOT = { has_technology_researched = mendelejew_synthetic_fuel_tech } has_technology_researched = selective_mineral_extraction }
-		AND = { NOT = { has_technology_researched = mendelejew_synthetic_rubber_tech } has_technology_researched = oil_distillation }
-		AND = { NOT = { has_technology_researched = micro_processors } has_technology_researched = mechatronics }
-		AND = { NOT = { has_technology_researched = mine_precision_blasting } has_technology_researched = high_pressure_grinding_rolls has_technology_researched = optic_fibers }
-		AND = { NOT = { has_technology_researched = mobile_devices } has_technology_researched = personal_computer has_technology_researched = wireless_broadband_networks has_technology_researched = mobile_phone }
-		AND = { NOT = { has_technology_researched = mobile_phone } has_technology_researched = proto_digital_devices has_technology_researched = user_interface }
-		AND = { NOT = { has_technology_researched = modern_cosmetics } has_technology_researched = supermarket has_technology_researched = elastomers }
-		AND = { NOT = { has_technology_researched = modern_tools } has_technology_researched = polyethylene }
-		AND = { NOT = { has_technology_researched = modern_transport } has_technology_researched = enhanced_cracking_distillation has_technology_researched = mechanical_arms }
-		AND = { NOT = { has_technology_researched = national_power_grid } has_technology_researched = cabled_wire }
-		AND = { NOT = { has_technology_researched = natural_gas_extraction } has_technology_researched = compression_ignition has_technology_researched = geothermal_energy }
 		AND = { NOT = { has_technology_researched = nitrogen_fixation } has_technology_researched = improved_fertilizer }
 		AND = { NOT = { has_technology_researched = nitroglycerin } has_technology_researched = intensive_agriculture has_technology_researched = prospecting }
-		AND = { NOT = { has_technology_researched = offset_printing } has_technology_researched = manzoni_linotype_tech has_technology_researched = art_silk }
-		AND = { NOT = { has_technology_researched = oil_distillation } has_technology_researched = pumpjacks }
 		AND = { NOT = { has_technology_researched = oil_turbine } has_technology_researched = steam_turbine }
-		AND = { NOT = { has_technology_researched = on_demand_delivery } has_technology_researched = home_delivery_networks has_technology_researched = automated_industrial_robots }
 		AND = { NOT = { has_technology_researched = open_hearth_process } has_technology_researched = bessemer_process }
-		AND = { NOT = { has_technology_researched = optic_fibers } has_technology_researched = laser }
-		AND = { NOT = { has_technology_researched = oxygen_steelmaking_process } has_technology_researched = direct_reduced_iron }
-		AND = { NOT = { has_technology_researched = paper_recycling } has_technology_researched = home_delivery_networks has_technology_researched = sea_water_desalination }
-		AND = { NOT = { has_technology_researched = parallel_computing_architecture } has_technology_researched = micro_processors }
 		AND = { NOT = { has_technology_researched = pasteurization } has_technology_researched = vacuum_canning has_technology_researched = electrical_capacitors }
-		AND = { NOT = { has_technology_researched = personal_computer } has_technology_researched = user_interface has_technology_researched = micro_processors }
-		AND = { NOT = { has_technology_researched = photovoltaic_effect } has_technology_researched = verrier_astro_physics_tech }
-		AND = { NOT = { has_technology_researched = plastic_recovery } has_technology_researched = paper_recycling }
 		AND = { NOT = { has_technology_researched = plastics } has_technology_researched = reinforced_concrete }
 		AND = { NOT = { has_technology_researched = pneumatic_tools } has_technology_researched = rotary_valve_engine has_technology_researched = reinforced_concrete }
-		AND = { NOT = { has_technology_researched = polyester_synthesis } has_technology_researched = hdpe has_technology_researched = fast_food }
-		AND = { NOT = { has_technology_researched = polyethylene } has_technology_researched = oil_distillation has_technology_researched = plastics }
-		AND = { NOT = { has_technology_researched = precision_agriculture } has_technology_researched = autonomous_and_remote_ops_mining }
 		AND = { NOT = { has_technology_researched = prospecting } has_technology_researched = shaft_mining }
-		AND = { NOT = { has_technology_researched = proto_digital_devices } has_technology_researched = semiconductor has_technology_researched = basic_home_appliances }
 		AND = { NOT = { has_technology_researched = pumpjacks } has_technology_researched = steam_donkey has_technology_researched = dynamite }
-		AND = { NOT = { has_technology_researched = quartz_glass } has_technology_researched = verrier_modern_physics_tech }
 		AND = { NOT = { has_technology_researched = radio } has_technology_researched = telephone }
 		AND = { NOT = { has_technology_researched = railways } has_technology_researched = mechanical_tools has_technology_researched = atmospheric_engine }
-		AND = { NOT = { has_technology_researched = rare_earths } has_technology_researched = oxygen_steelmaking_process }
-		AND = { NOT = { has_technology_researched = rare_earths_advanced_purification } has_technology_researched = high_pressure_grinding_rolls }
 		AND = { NOT = { has_technology_researched = reinforced_concrete } has_technology_researched = bessemer_process }
 		AND = { NOT = { has_technology_researched = rotary_valve_engine } has_technology_researched = watertube_boiler }
 		AND = { NOT = { has_technology_researched = rubber_mastication } has_technology_researched = fractional_distillation has_technology_researched = chemical_bleaching }
-		AND = { NOT = { has_technology_researched = rudimental_home_appliances } has_technology_researched = bayer_process has_technology_researched = flash_freezing }
-		AND = { NOT = { has_technology_researched = sea_water_desalination } has_technology_researched = hdpe }
-		AND = { NOT = { has_technology_researched = second_nuclear_reactor } has_technology_researched = integrated_circuits }
-		AND = { NOT = { has_technology_researched = selective_mineral_extraction } has_technology_researched = quartz_glass has_technology_researched = arc_welding }
-		AND = { NOT = { has_technology_researched = semiconductor } has_technology_researched = silicon }
 		AND = { NOT = { has_technology_researched = shaft_mining } has_technology_researched = enclosure has_technology_researched = manufacturies }
 		AND = { NOT = { has_technology_researched = shift_work } has_technology_researched = mechanized_workshops }
-		AND = { NOT = { has_technology_researched = silicon } has_technology_researched = selective_mineral_extraction }
-		AND = { NOT = { has_technology_researched = smart_appliances } has_technology_researched = high_definition_television }
-		AND = { NOT = { has_technology_researched = smart_energy_grid } has_technology_researched = advanced_solar_panels }
-		AND = { NOT = { has_technology_researched = smart_vehicles } has_technology_researched = hybrid_vehicles has_technology_researched = embedded_control_systems }
-		AND = { NOT = { has_technology_researched = smartphones } has_technology_researched = mobile_devices has_technology_researched = lithium_battery }
 		AND = { NOT = { has_technology_researched = steam_donkey } has_technology_researched = intensive_agriculture }
 		AND = { NOT = { has_technology_researched = steam_turbine } has_technology_researched = electrical_generation }
 		AND = { NOT = { has_technology_researched = steel_railway_cars } has_technology_researched = railways }
 		AND = { NOT = { has_technology_researched = steelworking } has_technology_researched = shaft_mining }
-		AND = { NOT = { has_technology_researched = supermarket } has_technology_researched = flash_freezing has_technology_researched = dough_rollers }
-		AND = { NOT = { has_technology_researched = synthetic_cosmetics } has_technology_researched = automatic_bottle_blowers }
-		AND = { NOT = { has_technology_researched = synthetic_fibres } has_technology_researched = polyethylene has_technology_researched = synthetic_cosmetics }
-		AND = { NOT = { has_technology_researched = synthetic_pesticides } has_technology_researched = nitrogen_fixation }
-		AND = { NOT = { has_technology_researched = telephone } has_technology_researched = electrical_generation has_technology_researched = shift_work }
-		AND = { NOT = { has_technology_researched = thermal_cracking } has_technology_researched = compression_ignition }
-		AND = { NOT = { has_technology_researched = third_nuclear_reactor } has_technology_researched = embedded_control_systems }
+		AND = { NOT = { has_technology_researched = telephone } has_technology_researched = shift_work has_technology_researched = electrical_generation }
 		AND = { NOT = { has_technology_researched = threshing_machine } has_technology_researched = steam_donkey }
-		AND = { NOT = { has_technology_researched = tv_color } has_technology_researched = cathode_tube }
-		AND = { NOT = { has_technology_researched = user_interface } has_technology_researched = computer has_technology_researched = tv_color }
 		AND = { NOT = { has_technology_researched = vacuum_canning } has_technology_researched = mechanized_workshops }
-		AND = { NOT = { has_technology_researched = vacuum_distillation } has_technology_researched = oil_turbine }
-		AND = { NOT = { has_technology_researched = verrier_astro_physics_tech } has_technology_researched = verrier_nuclear_physics_tech }
-		AND = { NOT = { has_technology_researched = verrier_astronomy_tech } has_technology_researched = verrier_physics_tech has_technology_researched = mechanical_tools }
-		AND = { NOT = { has_technology_researched = verrier_chemistry_tech } has_technology_researched = verrier_physics_tech has_technology_researched = distillation }
-		AND = { NOT = { has_technology_researched = verrier_electromagnetism_tech } has_technology_researched = verrier_astronomy_tech }
-		AND = { NOT = { has_technology_researched = verrier_modern_physics_tech } has_technology_researched = verrier_electromagnetism_tech }
-		AND = { NOT = { has_technology_researched = verrier_nuclear_physics_tech } has_technology_researched = verrier_modern_physics_tech }
-		NOT = { has_technology_researched = verrier_physics_tech }
-		AND = { NOT = { has_technology_researched = vertical_farming } has_technology_researched = controlled_environment_agriculture }
-		AND = { NOT = { has_technology_researched = vikelas_streamliners_tech } has_technology_researched = thermal_cracking }
 		AND = { NOT = { has_technology_researched = vulcanization } has_technology_researched = rubber_mastication }
 		AND = { NOT = { has_technology_researched = watertube_boiler } has_technology_researched = atmospheric_engine }
-		AND = { NOT = { has_technology_researched = wind_turbines } has_technology_researched = fuel_cell_tech }
-		AND = { NOT = { has_technology_researched = wireless_broadband_networks } has_technology_researched = optic_fibers }
 	}
 }
 
@@ -190,123 +70,63 @@ pf_slot_military_free = {
 	NOT = { has_variable = pf_auto_military }
 	OR = {
 		AND = { NOT = { has_technology_researched = admiralty } has_technology_researched = navigation }
-		AND = { NOT = { has_technology_researched = advanced_harbor_facilities } has_technology_researched = naval_oil_propulsion }
-		AND = { NOT = { has_technology_researched = agassiz_sounding_tech } has_technology_researched = submarine }
-		AND = { NOT = { has_technology_researched = ai_warfare } has_technology_researched = military_ugv has_technology_researched = network_centric_warfare }
-		AND = { NOT = { has_technology_researched = air_support } has_technology_researched = modern_warplanes }
-		AND = { NOT = { has_technology_researched = amphibious_warfare } has_technology_researched = stormtroopers has_technology_researched = carrier_tech }
-		AND = { NOT = { has_technology_researched = anti_satellite_weapons } has_technology_researched = satellites has_technology_researched = electronic_countermeasures }
 		AND = { NOT = { has_technology_researched = army_reserves } has_technology_researched = line_infantry }
 		AND = { NOT = { has_technology_researched = artillery } has_technology_researched = gunsmithing }
-		AND = { NOT = { has_technology_researched = assault_rifles } has_technology_researched = semi_automatic_rifle has_technology_researched = blitzkrieg }
-		AND = { NOT = { has_technology_researched = astronautics } has_technology_researched = satellites has_technology_researched = guided_missiles }
-		AND = { NOT = { has_technology_researched = atomic_bomb } has_technology_researched = bombing has_technology_researched = chemical_warfare }
 		AND = { NOT = { has_technology_researched = automatic_machine_guns } has_technology_researched = handcranked_machine_gun has_technology_researched = bolt_action_rifles }
-		AND = { NOT = { has_technology_researched = awacs } has_technology_researched = electronic_countermeasures has_technology_researched = jet_aviation }
 		AND = { NOT = { has_technology_researched = battlefleet_tactics } has_technology_researched = battleship_tech has_technology_researched = sea_lane_strategies }
 		AND = { NOT = { has_technology_researched = battleship_tech } has_technology_researched = dreadnought_tech }
-		AND = { NOT = { has_technology_researched = blitzkrieg } has_technology_researched = stormtroopers has_technology_researched = mechanized_infantry }
 		AND = { NOT = { has_technology_researched = bolt_action_rifles } has_technology_researched = repeaters }
-		AND = { NOT = { has_technology_researched = bombing } has_technology_researched = modern_warplanes }
 		AND = { NOT = { has_technology_researched = breech_loading_artillery } has_technology_researched = rifling has_technology_researched = shell_gun }
-		AND = { NOT = { has_technology_researched = cannon_launched_guided_projectiles } has_technology_researched = composite_armor has_technology_researched = high_performance_apparel }
-		AND = { NOT = { has_technology_researched = carrier_tech } has_technology_researched = curtiss_seaplanes_tech has_technology_researched = dreadnought_tech }
+		AND = { NOT = { has_technology_researched = carrier_tech } has_technology_researched = dreadnought_tech }
 		AND = { NOT = { has_technology_researched = chemical_warfare } has_technology_researched = automatic_machine_guns }
-		AND = { NOT = { has_technology_researched = composite_armor } has_technology_researched = main_battle_tank }
 		AND = { NOT = { has_technology_researched = concrete_dockyards } has_technology_researched = floating_harbor }
 		AND = { NOT = { has_technology_researched = concrete_fortifications } has_technology_researched = defense_in_depth }
-		AND = { NOT = { has_technology_researched = curtiss_early_aviation_tech } has_technology_researched = curtiss_reconnaissance_balloon_tech }
-		AND = { NOT = { has_technology_researched = curtiss_messenger_pidgeons_tech } has_technology_researched = curtiss_montgolfier_balloon_tech }
-		AND = { NOT = { has_technology_researched = curtiss_modern_aviation_tech } has_technology_researched = bombing }
-		NOT = { has_technology_researched = curtiss_montgolfier_balloon_tech }
-		AND = { NOT = { has_technology_researched = curtiss_reconnaissance_balloon_tech } has_technology_researched = curtiss_messenger_pidgeons_tech }
-		AND = { NOT = { has_technology_researched = curtiss_seaplanes_tech } has_technology_researched = military_aviation }
-		AND = { NOT = { has_technology_researched = cyber_warfare } has_technology_researched = network_centric_warfare has_technology_researched = electronic_warfare }
 		AND = { NOT = { has_technology_researched = defense_in_depth } has_technology_researched = trench_works has_technology_researched = handcranked_machine_gun }
 		AND = { NOT = { has_technology_researched = destroyer } has_technology_researched = monitor_tech }
-		AND = { NOT = { has_technology_researched = directed_energy_weapons } has_technology_researched = precision_strike_doctrine has_technology_researched = electronic_warfare }
-		AND = { NOT = { has_technology_researched = dreadnought_tech } has_technology_researched = pre_dreadnought_tech has_technology_researched = sea_lane_strategies has_technology_researched = concrete_dockyards has_technology_researched = zeppelins }
+		AND = { NOT = { has_technology_researched = dreadnought_tech } has_technology_researched = pre_dreadnought_tech has_technology_researched = sea_lane_strategies has_technology_researched = concrete_dockyards has_technology_researched = military_aviation }
 		AND = { NOT = { has_technology_researched = drydocks } has_technology_researched = navigation }
 		AND = { NOT = { has_technology_researched = electric_telegraph } has_technology_researched = logistics }
-		AND = { NOT = { has_technology_researched = electronic_countermeasures } has_technology_researched = radar }
-		AND = { NOT = { has_technology_researched = electronic_warfare } has_technology_researched = anti_satellite_weapons }
 		AND = { NOT = { has_technology_researched = enlistment_offices } has_technology_researched = logistics }
-		AND = { NOT = { has_technology_researched = exoskeleton_warfare } has_technology_researched = cyber_warfare }
 		AND = { NOT = { has_technology_researched = field_works } has_technology_researched = napoleonic_warfare }
 		AND = { NOT = { has_technology_researched = flamethrowers } has_technology_researched = trench_works has_technology_researched = automatic_machine_guns }
 		AND = { NOT = { has_technology_researched = floating_harbor } has_technology_researched = gantry_cranes }
 		AND = { NOT = { has_technology_researched = gantry_cranes } has_technology_researched = hydraulic_cranes has_technology_researched = screw_frigate }
 		AND = { NOT = { has_technology_researched = general_staff } has_technology_researched = army_reserves }
-		AND = { NOT = { has_technology_researched = guided_missiles } has_technology_researched = rocket_artillery }
 		AND = { NOT = { has_technology_researched = gunsmithing } has_technology_researched = standing_army }
 		AND = { NOT = { has_technology_researched = handcranked_machine_gun } has_technology_researched = repeaters has_technology_researched = breech_loading_artillery }
-		AND = { NOT = { has_technology_researched = helicopters } has_technology_researched = air_support has_technology_researched = paratroopers }
-		AND = { NOT = { has_technology_researched = high_performance_apparel } has_technology_researched = composite_armor has_technology_researched = assault_rifles }
 		AND = { NOT = { has_technology_researched = hydraulic_cranes } has_technology_researched = drydocks }
-		AND = { NOT = { has_technology_researched = icbms } has_technology_researched = guided_missiles }
-		AND = { NOT = { has_technology_researched = integrated_naval_air_tactics } has_technology_researched = naval_logistic_automation has_technology_researched = supersonic_aviation }
 		AND = { NOT = { has_technology_researched = ironclad_tech } has_technology_researched = screw_frigate }
-		AND = { NOT = { has_technology_researched = jet_aviation } has_technology_researched = curtiss_modern_aviation_tech }
 		AND = { NOT = { has_technology_researched = jeune_ecole } has_technology_researched = self_propelled_torpedoes }
 		AND = { NOT = { has_technology_researched = landing_craft } has_technology_researched = jeune_ecole has_technology_researched = monitor_tech }
-		AND = { NOT = { has_technology_researched = laser_guided_weapons } has_technology_researched = precision_ammunition has_technology_researched = guided_missiles }
 		AND = { NOT = { has_technology_researched = line_infantry } has_technology_researched = mandatory_service has_technology_researched = military_drill }
 		AND = { NOT = { has_technology_researched = logistics } has_technology_researched = napoleonic_warfare has_technology_researched = army_reserves }
-		AND = { NOT = { has_technology_researched = main_battle_tank } has_technology_researched = assault_rifles }
 		AND = { NOT = { has_technology_researched = mandatory_service } has_technology_researched = standing_army }
-		AND = { NOT = { has_technology_researched = mecha_engineering } has_technology_researched = ai_warfare }
-		AND = { NOT = { has_technology_researched = mechanized_infantry } has_technology_researched = mobile_armor }
-		AND = { NOT = { has_technology_researched = military_aviation } has_technology_researched = zeppelins has_technology_researched = curtiss_early_aviation_tech has_technology_researched = trench_works }
+		AND = { NOT = { has_technology_researched = military_aviation } has_technology_researched = handcranked_machine_gun }
 		AND = { NOT = { has_technology_researched = military_drill } has_technology_researched = standing_army }
-		AND = { NOT = { has_technology_researched = military_encryption } has_technology_researched = agassiz_sounding_tech }
 		AND = { NOT = { has_technology_researched = military_statistics } has_technology_researched = electric_telegraph has_technology_researched = general_staff }
-		AND = { NOT = { has_technology_researched = military_uav } has_technology_researched = laser_guided_weapons has_technology_researched = composite_armor }
-		AND = { NOT = { has_technology_researched = military_ugv } has_technology_researched = military_uav }
 		AND = { NOT = { has_technology_researched = mobile_armor } has_technology_researched = concrete_fortifications has_technology_researched = nco_training }
-		AND = { NOT = { has_technology_researched = modern_battleships } has_technology_researched = modern_naval_doctrine }
-		AND = { NOT = { has_technology_researched = modern_naval_doctrine } has_technology_researched = carrier_tech has_technology_researched = battlefleet_tactics has_technology_researched = military_encryption }
 		AND = { NOT = { has_technology_researched = modern_nursing } has_technology_researched = triage }
-		AND = { NOT = { has_technology_researched = modern_warplanes } has_technology_researched = military_aviation has_technology_researched = curtiss_seaplanes_tech }
-		AND = { NOT = { has_technology_researched = modular_shipbuilding } has_technology_researched = advanced_harbor_facilities }
 		AND = { NOT = { has_technology_researched = monitor_tech } has_technology_researched = ironclad_tech has_technology_researched = breech_loading_artillery }
 		AND = { NOT = { has_technology_researched = napoleonic_warfare } has_technology_researched = line_infantry has_technology_researched = artillery }
-		AND = { NOT = { has_technology_researched = naval_logistic_automation } has_technology_researched = modular_shipbuilding has_technology_researched = modern_battleships }
-		AND = { NOT = { has_technology_researched = naval_oil_propulsion } has_technology_researched = concrete_dockyards has_technology_researched = agassiz_sounding_tech }
 		NOT = { has_technology_researched = navigation }
 		AND = { NOT = { has_technology_researched = nco_training } has_technology_researched = wargaming has_technology_researched = trench_works }
-		AND = { NOT = { has_technology_researched = network_centric_warfare } has_technology_researched = stealth_technology has_technology_researched = integrated_naval_air_tactics }
-		AND = { NOT = { has_technology_researched = nuclear_submarine } has_technology_researched = guided_missiles has_technology_researched = radar }
-		AND = { NOT = { has_technology_researched = orbital_kinetic_weapons } has_technology_researched = directed_energy_weapons }
 		AND = { NOT = { has_technology_researched = paddle_steamer } has_technology_researched = admiralty }
-		AND = { NOT = { has_technology_researched = paratroopers } has_technology_researched = stormtroopers has_technology_researched = modern_warplanes }
 		AND = { NOT = { has_technology_researched = percussion_cap } has_technology_researched = gunsmithing }
 		AND = { NOT = { has_technology_researched = power_of_the_purse } has_technology_researched = admiralty }
 		AND = { NOT = { has_technology_researched = pre_dreadnought_tech } has_technology_researched = ironclad_tech }
-		AND = { NOT = { has_technology_researched = precision_ammunition } has_technology_researched = assault_rifles }
-		AND = { NOT = { has_technology_researched = precision_strike_doctrine } has_technology_researched = icbms has_technology_researched = stealth_technology }
-		AND = { NOT = { has_technology_researched = radar } has_technology_researched = bombing }
 		AND = { NOT = { has_technology_researched = repeaters } has_technology_researched = rifling }
 		AND = { NOT = { has_technology_researched = rifling } has_technology_researched = percussion_cap }
-		AND = { NOT = { has_technology_researched = rocket_artillery } has_technology_researched = rocketery has_technology_researched = mechanized_infantry }
-		AND = { NOT = { has_technology_researched = rocketery } has_technology_researched = flamethrowers }
-		AND = { NOT = { has_technology_researched = satellites } has_technology_researched = radar has_technology_researched = space_rocketery }
 		AND = { NOT = { has_technology_researched = screw_frigate } has_technology_researched = paddle_steamer }
 		AND = { NOT = { has_technology_researched = sea_lane_strategies } has_technology_researched = jeune_ecole }
 		AND = { NOT = { has_technology_researched = self_propelled_torpedoes } has_technology_researched = power_of_the_purse }
-		AND = { NOT = { has_technology_researched = semi_automatic_rifle } has_technology_researched = flamethrowers }
 		AND = { NOT = { has_technology_researched = shell_gun } has_technology_researched = artillery }
-		AND = { NOT = { has_technology_researched = space_rocketery } has_technology_researched = rocketery }
 		NOT = { has_technology_researched = standing_army }
-		AND = { NOT = { has_technology_researched = stealth_technology } has_technology_researched = awacs has_technology_researched = nuclear_submarine }
 		AND = { NOT = { has_technology_researched = stormtroopers } has_technology_researched = wargaming has_technology_researched = trench_works }
 		AND = { NOT = { has_technology_researched = submarine } has_technology_researched = self_propelled_torpedoes }
-		AND = { NOT = { has_technology_researched = supersonic_aviation } has_technology_researched = jet_aviation }
 		AND = { NOT = { has_technology_researched = trench_works } has_technology_researched = general_staff has_technology_researched = electric_telegraph }
 		AND = { NOT = { has_technology_researched = triage } has_technology_researched = logistics }
 		AND = { NOT = { has_technology_researched = war_propaganda } has_technology_researched = enlistment_offices }
 		AND = { NOT = { has_technology_researched = wargaming } has_technology_researched = military_statistics }
-		AND = { NOT = { has_technology_researched = wide_body_airliners } has_technology_researched = supersonic_aviation }
-		AND = { NOT = { has_technology_researched = zeppelins } has_technology_researched = curtiss_early_aviation_tech has_technology_researched = steel_frame_buildings has_technology_researched = wargaming }
 	}
 }
 
@@ -316,150 +136,68 @@ pf_slot_society_free = {
 	NOT = { has_variable = pf_auto_society }
 	OR = {
 		AND = { NOT = { has_technology_researched = academia } has_technology_researched = rationalism }
-		AND = { NOT = { has_technology_researched = advanced_medical_imaging } has_technology_researched = genetic_disease_screening has_technology_researched = cognitive_sciences }
-		AND = { NOT = { has_technology_researched = agentic_ai } has_technology_researched = artificial_intelligence has_technology_researched = algorithmic_dispatch }
-		AND = { NOT = { has_technology_researched = algorithmic_dispatch } has_technology_researched = social_media has_technology_researched = e_commerce has_technology_researched = big_data_analytics }
-		AND = { NOT = { has_technology_researched = ambientalism } has_technology_researched = transnational_activism }
 		AND = { NOT = { has_technology_researched = analytical_philosophy } has_technology_researched = psychoanalysis }
 		AND = { NOT = { has_technology_researched = anarchism } has_technology_researched = egalitarianism }
-		AND = { NOT = { has_technology_researched = antibiotics } has_technology_researched = molecular_biology has_technology_researched = penicillin }
-		AND = { NOT = { has_technology_researched = app_economy } has_technology_researched = social_media has_technology_researched = interactive_media }
-		AND = { NOT = { has_technology_researched = artificial_general_intelligence } has_technology_researched = agentic_ai }
-		AND = { NOT = { has_technology_researched = artificial_intelligence } has_technology_researched = digital_infrastructure has_technology_researched = machine_learning has_technology_researched = big_data_analytics }
+		AND = { NOT = { has_technology_researched = antibiotics } has_technology_researched = malaria_prevention }
 		AND = { NOT = { has_technology_researched = banking } has_technology_researched = currency_standards }
 		AND = { NOT = { has_technology_researched = behaviorism } has_technology_researched = psychoanalysis }
-		AND = { NOT = { has_technology_researched = big_data_analytics } has_technology_researched = cloud_computing }
 		AND = { NOT = { has_technology_researched = camera } has_technology_researched = realism }
 		AND = { NOT = { has_technology_researched = central_archives } has_technology_researched = centralization }
 		AND = { NOT = { has_technology_researched = central_banking } has_technology_researched = banking }
 		AND = { NOT = { has_technology_researched = central_planning } has_technology_researched = identification_documents }
 		AND = { NOT = { has_technology_researched = centralization } has_technology_researched = tech_bureaucracy }
-		AND = { NOT = { has_technology_researched = circular_economy } has_technology_researched = ambientalism has_technology_researched = globalization }
 		AND = { NOT = { has_technology_researched = civilizing_mission } has_technology_researched = quinine has_technology_researched = nationalism }
-		AND = { NOT = { has_technology_researched = cloud_computing } has_technology_researched = data_processing has_technology_researched = internet }
-		AND = { NOT = { has_technology_researched = cognitive_sciences } has_technology_researched = computability_theory has_technology_researched = behaviorism }
 		AND = { NOT = { has_technology_researched = colonization } has_technology_researched = international_relations }
-		AND = { NOT = { has_technology_researched = computability_theory } has_technology_researched = cryptographic_communication }
 		AND = { NOT = { has_technology_researched = corporate_charters } has_technology_researched = stock_exchange }
 		AND = { NOT = { has_technology_researched = corporate_management } has_technology_researched = investment_banks }
 		AND = { NOT = { has_technology_researched = corporatism } has_technology_researched = labor_movement has_technology_researched = pan-nationalism }
-		AND = { NOT = { has_technology_researched = counterculture } has_technology_researched = decolonization has_technology_researched = mass_propaganda }
-		AND = { NOT = { has_technology_researched = crispr_gene_editing } has_technology_researched = targeted_immunotherapy }
-		AND = { NOT = { has_technology_researched = cryptographic_communication } has_technology_researched = mass_surveillance }
 		AND = { NOT = { has_technology_researched = currency_standards } has_technology_researched = international_trade has_technology_researched = centralization }
-		AND = { NOT = { has_technology_researched = data_processing } has_technology_researched = modern_statistics has_technology_researched = networking_protocols }
-		AND = { NOT = { has_technology_researched = decolonization } has_technology_researched = international_organizations has_technology_researched = antibiotics }
 		AND = { NOT = { has_technology_researched = democracy } has_technology_researched = rationalism }
 		AND = { NOT = { has_technology_researched = dialectics } has_technology_researched = empiricism }
-		AND = { NOT = { has_technology_researched = digital_governance } has_technology_researched = e_government }
-		AND = { NOT = { has_technology_researched = digital_infrastructure } has_technology_researched = data_processing }
-		AND = { NOT = { has_technology_researched = dubois_genetics_tech } has_technology_researched = dubois_nature_protection_tech }
-		AND = { NOT = { has_technology_researched = dubois_nature_protection_tech } has_technology_researched = dubois_theory_of_evolution_tech }
-		AND = { NOT = { has_technology_researched = dubois_theory_of_evolution_tech } has_technology_researched = dialectics has_technology_researched = pharmaceuticals }
-		AND = { NOT = { has_technology_researched = e_commerce } has_technology_researched = internet has_technology_researched = freight_village }
-		AND = { NOT = { has_technology_researched = e_government } has_technology_researched = internet }
 		AND = { NOT = { has_technology_researched = egalitarianism } has_technology_researched = democracy }
-		AND = { NOT = { has_technology_researched = electronic_payment_systems } has_technology_researched = global_stock_market }
 		AND = { NOT = { has_technology_researched = elevator } has_technology_researched = steel_frame_buildings }
-		AND = { NOT = { has_technology_researched = elgar_classicism_tech } has_technology_researched = academia }
-		AND = { NOT = { has_technology_researched = elgar_irrationalism_tech } has_technology_researched = romanticism }
-		AND = { NOT = { has_technology_researched = elgar_mass_culture_tech } has_technology_researched = elgar_modern_art_tech has_technology_researched = silent_cinema }
-		AND = { NOT = { has_technology_researched = elgar_modern_art_tech } has_technology_researched = civilizing_mission }
 		AND = { NOT = { has_technology_researched = empiricism } has_technology_researched = academia }
 		AND = { NOT = { has_technology_researched = feminism } has_technology_researched = human_rights }
 		AND = { NOT = { has_technology_researched = film } has_technology_researched = camera }
-		AND = { NOT = { has_technology_researched = freight_village } has_technology_researched = modern_city_transport }
-		AND = { NOT = { has_technology_researched = funded_research_projects } has_technology_researched = analytical_philosophy has_technology_researched = socialdemocracy }
-		AND = { NOT = { has_technology_researched = genetic_disease_screening } has_technology_researched = vaccination_campaigns has_technology_researched = funded_research_projects }
-		AND = { NOT = { has_technology_researched = genetic_engineering } has_technology_researched = genetic_disease_screening }
-		AND = { NOT = { has_technology_researched = genomic_sequencing } has_technology_researched = mri_development }
-		AND = { NOT = { has_technology_researched = global_music } has_technology_researched = rock_and_roll has_technology_researched = mass_entertainment }
-		AND = { NOT = { has_technology_researched = global_stock_market } has_technology_researched = neoliberism has_technology_researched = networking_protocols }
-		AND = { NOT = { has_technology_researched = globalization } has_technology_researched = global_music has_technology_researched = global_stock_market has_technology_researched = multinational_corporations }
-		AND = { NOT = { has_technology_researched = government_broadcasting } has_technology_researched = vikelas_international_sports_tech has_technology_researched = socialdemocracy }
-		AND = { NOT = { has_technology_researched = highway_systems } has_technology_researched = modern_urban_planning }
 		AND = { NOT = { has_technology_researched = human_rights } has_technology_researched = egalitarianism }
 		AND = { NOT = { has_technology_researched = identification_documents } has_technology_researched = central_archives }
-		AND = { NOT = { has_technology_researched = interactive_media } has_technology_researched = global_music has_technology_researched = operating_systems has_technology_researched = videogames }
 		AND = { NOT = { has_technology_researched = international_exchange_standards } has_technology_researched = mutual_funds }
-		AND = { NOT = { has_technology_researched = international_organizations } has_technology_researched = feminism has_technology_researched = international_exchange_standards }
 		AND = { NOT = { has_technology_researched = international_relations } has_technology_researched = tech_bureaucracy }
 		AND = { NOT = { has_technology_researched = international_trade } has_technology_researched = tech_bureaucracy }
-		AND = { NOT = { has_technology_researched = international_travel } has_technology_researched = highway_systems has_technology_researched = elgar_mass_culture_tech }
-		AND = { NOT = { has_technology_researched = internet } has_technology_researched = electronic_payment_systems has_technology_researched = globalization has_technology_researched = operating_systems }
 		AND = { NOT = { has_technology_researched = investment_banks } has_technology_researched = joint_stock_companies has_technology_researched = mutual_funds }
-		AND = { NOT = { has_technology_researched = jazz_blues } has_technology_researched = elgar_mass_culture_tech }
 		AND = { NOT = { has_technology_researched = joint_stock_companies } has_technology_researched = banking has_technology_researched = corporate_charters }
-		AND = { NOT = { has_technology_researched = keynesian_economics } has_technology_researched = behaviorism has_technology_researched = macroeconomics }
 		AND = { NOT = { has_technology_researched = labor_movement } has_technology_researched = mass_communication has_technology_researched = egalitarianism }
 		AND = { NOT = { has_technology_researched = law_enforcement } has_technology_researched = tech_bureaucracy has_technology_researched = urban_planning }
-		AND = { NOT = { has_technology_researched = machine_learning } has_technology_researched = neuroscience has_technology_researched = digital_infrastructure has_technology_researched = software_development_paradigms }
 		AND = { NOT = { has_technology_researched = macroeconomics } has_technology_researched = international_exchange_standards has_technology_researched = corporate_management }
-		AND = { NOT = { has_technology_researched = malaria_prevention } has_technology_researched = civilizing_mission has_technology_researched = theiler_microbiology_tech }
-		AND = { NOT = { has_technology_researched = market_studies } has_technology_researched = mass_surveillance has_technology_researched = modern_financial_instruments has_technology_researched = keynesian_economics has_technology_researched = mass_propaganda }
+		AND = { NOT = { has_technology_researched = malaria_prevention } has_technology_researched = civilizing_mission }
 		AND = { NOT = { has_technology_researched = mass_communication } has_technology_researched = democracy }
-		AND = { NOT = { has_technology_researched = mass_entertainment } has_technology_researched = telecommunications has_technology_researched = counterculture }
-		AND = { NOT = { has_technology_researched = mass_propaganda } has_technology_researched = political_agitation has_technology_researched = elgar_mass_culture_tech }
+		AND = { NOT = { has_technology_researched = mass_propaganda } has_technology_researched = political_agitation has_technology_researched = film }
 		AND = { NOT = { has_technology_researched = mass_surveillance } has_technology_researched = central_planning }
-		AND = { NOT = { has_technology_researched = math_finance } has_technology_researched = computability_theory has_technology_researched = secure_market_transactions }
 		AND = { NOT = { has_technology_researched = medical_degrees } has_technology_researched = academia }
-		AND = { NOT = { has_technology_researched = modern_city_transport } has_technology_researched = prefabricated_concrete_buildings }
 		AND = { NOT = { has_technology_researched = modern_financial_instruments } has_technology_researched = international_exchange_standards }
 		AND = { NOT = { has_technology_researched = modern_sewerage } has_technology_researched = urban_planning }
-		AND = { NOT = { has_technology_researched = modern_statistics } has_technology_researched = software_tech has_technology_researched = math_finance }
-		AND = { NOT = { has_technology_researched = modern_urban_planning } has_technology_researched = paved_roads }
-		AND = { NOT = { has_technology_researched = molecular_biology } has_technology_researched = dubois_genetics_tech }
-		AND = { NOT = { has_technology_researched = mri_development } has_technology_researched = advanced_medical_imaging has_technology_researched = genetic_engineering }
 		AND = { NOT = { has_technology_researched = multilateral_alliances } has_technology_researched = pan-nationalism }
-		AND = { NOT = { has_technology_researched = multinational_corporations } has_technology_researched = neoimperialism has_technology_researched = telecommunications }
 		AND = { NOT = { has_technology_researched = mutual_funds } has_technology_researched = central_banking has_technology_researched = postal_savings }
 		AND = { NOT = { has_technology_researched = nationalism } has_technology_researched = mass_communication has_technology_researched = international_relations }
-		AND = { NOT = { has_technology_researched = neo_feminism } has_technology_researched = counterculture }
-		AND = { NOT = { has_technology_researched = neoimperialism } has_technology_researched = socialdemocracy }
-		AND = { NOT = { has_technology_researched = neoliberism } has_technology_researched = math_finance }
-		AND = { NOT = { has_technology_researched = networking_protocols } has_technology_researched = computability_theory has_technology_researched = software_tech }
-		AND = { NOT = { has_technology_researched = neuroscience } has_technology_researched = cognitive_sciences }
-		AND = { NOT = { has_technology_researched = operating_systems } has_technology_researched = software_development_paradigms }
-		AND = { NOT = { has_technology_researched = organized_sports } has_technology_researched = pan-nationalism }
+		AND = { NOT = { has_technology_researched = organized_sports } has_technology_researched = nationalism }
 		AND = { NOT = { has_technology_researched = pan-nationalism } has_technology_researched = nationalism }
-		AND = { NOT = { has_technology_researched = panum_antitoxins_tech } has_technology_researched = malaria_prevention }
-		AND = { NOT = { has_technology_researched = panum_vaccination_tech } has_technology_researched = medical_degrees }
 		AND = { NOT = { has_technology_researched = paved_roads } has_technology_researched = elevator }
-		AND = { NOT = { has_technology_researched = penicillin } has_technology_researched = panum_antitoxins_tech }
-		AND = { NOT = { has_technology_researched = pharmaceuticals } has_technology_researched = panum_vaccination_tech }
+		AND = { NOT = { has_technology_researched = pharmaceuticals } has_technology_researched = medical_degrees }
 		AND = { NOT = { has_technology_researched = philosophical_pragmatism } has_technology_researched = psychiatry }
 		AND = { NOT = { has_technology_researched = political_agitation } has_technology_researched = anarchism has_technology_researched = socialism has_technology_researched = corporatism }
-		AND = { NOT = { has_technology_researched = pop_art } has_technology_researched = telecommunications has_technology_researched = counterculture }
 		AND = { NOT = { has_technology_researched = postal_savings } has_technology_researched = stock_exchange }
-		AND = { NOT = { has_technology_researched = prefabricated_concrete_buildings } has_technology_researched = highway_systems }
 		AND = { NOT = { has_technology_researched = psychiatry } has_technology_researched = empiricism }
 		AND = { NOT = { has_technology_researched = psychoanalysis } has_technology_researched = philosophical_pragmatism }
 		AND = { NOT = { has_technology_researched = quinine } has_technology_researched = colonization has_technology_researched = pharmaceuticals }
 		NOT = { has_technology_researched = rationalism }
 		AND = { NOT = { has_technology_researched = realism } has_technology_researched = romanticism }
-		AND = { NOT = { has_technology_researched = right_wing_populism } has_technology_researched = social_media }
-		AND = { NOT = { has_technology_researched = rock_and_roll } has_technology_researched = jazz_blues has_technology_researched = counterculture }
-		AND = { NOT = { has_technology_researched = romanticism } has_technology_researched = elgar_classicism_tech }
-		AND = { NOT = { has_technology_researched = secure_market_transactions } has_technology_researched = cryptographic_communication has_technology_researched = market_studies }
-		AND = { NOT = { has_technology_researched = silent_cinema } has_technology_researched = film }
-		AND = { NOT = { has_technology_researched = social_media } has_technology_researched = internet }
-		AND = { NOT = { has_technology_researched = socialdemocracy } has_technology_researched = international_organizations has_technology_researched = keynesian_economics }
+		AND = { NOT = { has_technology_researched = romanticism } has_technology_researched = academia }
 		AND = { NOT = { has_technology_researched = socialism } has_technology_researched = labor_movement has_technology_researched = dialectics }
-		AND = { NOT = { has_technology_researched = software_development_paradigms } has_technology_researched = software_tech }
-		AND = { NOT = { has_technology_researched = software_tech } has_technology_researched = computability_theory has_technology_researched = market_studies }
 		AND = { NOT = { has_technology_researched = steel_frame_buildings } has_technology_researched = modern_sewerage }
 		AND = { NOT = { has_technology_researched = stock_exchange } has_technology_researched = international_trade }
-		AND = { NOT = { has_technology_researched = targeted_immunotherapy } has_technology_researched = genomic_sequencing has_technology_researched = machine_learning }
 		AND = { NOT = { has_technology_researched = tech_bureaucracy } has_technology_researched = urbanization }
-		AND = { NOT = { has_technology_researched = telecommunications } has_technology_researched = government_broadcasting has_technology_researched = international_travel }
-		AND = { NOT = { has_technology_researched = theiler_microbiology_tech } has_technology_researched = quinine }
-		AND = { NOT = { has_technology_researched = transnational_activism } has_technology_researched = pop_art has_technology_researched = neo_feminism }
 		AND = { NOT = { has_technology_researched = urban_planning } has_technology_researched = urbanization }
-		AND = { NOT = { has_technology_researched = urban_sustainability } has_technology_researched = circular_economy }
 		NOT = { has_technology_researched = urbanization }
-		AND = { NOT = { has_technology_researched = vaccination_campaigns } has_technology_researched = antibiotics has_technology_researched = central_planning }
-		AND = { NOT = { has_technology_researched = videogames } has_technology_researched = mass_entertainment has_technology_researched = software_tech }
-		AND = { NOT = { has_technology_researched = vikelas_international_sports_tech } has_technology_researched = organized_sports has_technology_researched = international_organizations }
-		AND = { NOT = { has_technology_researched = virtual_reality } has_technology_researched = app_economy has_technology_researched = algorithmic_dispatch }
+		AND = { NOT = { has_technology_researched = zeppelins } has_technology_researched = steel_frame_buildings }
 	}
 }

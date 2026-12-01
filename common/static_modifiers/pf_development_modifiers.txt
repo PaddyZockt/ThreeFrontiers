@@ -1,0 +1,4 @@
+﻿pf_development = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.005
+}

@@ -1,182 +1,62 @@
 ﻿pf_boost_production = {
 	if = {
 		limit = { pf_slot_production_active = yes }
-		if = { limit = { var:pf_slot_production = flag:acquafarm_systems } add_technology_progress = { progress = 750 technology = acquafarm_systems } }
-		else_if = { limit = { var:pf_slot_production = flag:additive_manufacturing } add_technology_progress = { progress = 750 technology = additive_manufacturing } }
-		else_if = { limit = { var:pf_slot_production = flag:advanced_alloys } add_technology_progress = { progress = 750 technology = advanced_alloys } }
-		else_if = { limit = { var:pf_slot_production = flag:advanced_electric_arc_processes } add_technology_progress = { progress = 750 technology = advanced_electric_arc_processes } }
-		else_if = { limit = { var:pf_slot_production = flag:advanced_personal_computer } add_technology_progress = { progress = 750 technology = advanced_personal_computer } }
-		else_if = { limit = { var:pf_slot_production = flag:advanced_solar_panels } add_technology_progress = { progress = 750 technology = advanced_solar_panels } }
-		else_if = { limit = { var:pf_slot_production = flag:advanced_water_filtration } add_technology_progress = { progress = 750 technology = advanced_water_filtration } }
-		else_if = { limit = { var:pf_slot_production = flag:advanced_wire } add_technology_progress = { progress = 750 technology = advanced_wire } }
-		else_if = { limit = { var:pf_slot_production = flag:agassiz_geology_tech } add_technology_progress = { progress = 750 technology = agassiz_geology_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:alkaline_battery } add_technology_progress = { progress = 750 technology = alkaline_battery } }
-		else_if = { limit = { var:pf_slot_production = flag:alloysworking } add_technology_progress = { progress = 750 technology = alloysworking } }
-		else_if = { limit = { var:pf_slot_production = flag:aniline } add_technology_progress = { progress = 750 technology = aniline } }
+		if = { limit = { var:pf_slot_production = flag:aniline } add_technology_progress = { progress = 750 technology = aniline } }
 		else_if = { limit = { var:pf_slot_production = flag:arc_welding } add_technology_progress = { progress = 750 technology = arc_welding } }
 		else_if = { limit = { var:pf_slot_production = flag:art_silk } add_technology_progress = { progress = 750 technology = art_silk } }
 		else_if = { limit = { var:pf_slot_production = flag:atmospheric_engine } add_technology_progress = { progress = 750 technology = atmospheric_engine } }
-		else_if = { limit = { var:pf_slot_production = flag:automated_industrial_robots } add_technology_progress = { progress = 750 technology = automated_industrial_robots } }
 		else_if = { limit = { var:pf_slot_production = flag:automatic_bottle_blowers } add_technology_progress = { progress = 750 technology = automatic_bottle_blowers } }
-		else_if = { limit = { var:pf_slot_production = flag:autonomous_and_remote_ops_mining } add_technology_progress = { progress = 750 technology = autonomous_and_remote_ops_mining } }
-		else_if = { limit = { var:pf_slot_production = flag:autonomous_road_vehicles } add_technology_progress = { progress = 750 technology = autonomous_road_vehicles } }
 		else_if = { limit = { var:pf_slot_production = flag:baking_powder } add_technology_progress = { progress = 750 technology = baking_powder } }
-		else_if = { limit = { var:pf_slot_production = flag:basic_home_appliances } add_technology_progress = { progress = 750 technology = basic_home_appliances } }
-		else_if = { limit = { var:pf_slot_production = flag:bauxite_processing } add_technology_progress = { progress = 750 technology = bauxite_processing } }
-		else_if = { limit = { var:pf_slot_production = flag:bayer_process } add_technology_progress = { progress = 750 technology = bayer_process } }
 		else_if = { limit = { var:pf_slot_production = flag:bessemer_process } add_technology_progress = { progress = 750 technology = bessemer_process } }
-		else_if = { limit = { var:pf_slot_production = flag:biorefining } add_technology_progress = { progress = 750 technology = biorefining } }
-		else_if = { limit = { var:pf_slot_production = flag:bullet_train_tech } add_technology_progress = { progress = 750 technology = bullet_train_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:cabled_wire } add_technology_progress = { progress = 750 technology = cabled_wire } }
 		else_if = { limit = { var:pf_slot_production = flag:canneries } add_technology_progress = { progress = 750 technology = canneries } }
-		else_if = { limit = { var:pf_slot_production = flag:carbon_capture_storage } add_technology_progress = { progress = 750 technology = carbon_capture_storage } }
-		else_if = { limit = { var:pf_slot_production = flag:cathode_tube } add_technology_progress = { progress = 750 technology = cathode_tube } }
 		else_if = { limit = { var:pf_slot_production = flag:chemical_bleaching } add_technology_progress = { progress = 750 technology = chemical_bleaching } }
-		else_if = { limit = { var:pf_slot_production = flag:civil_drones } add_technology_progress = { progress = 750 technology = civil_drones } }
-		else_if = { limit = { var:pf_slot_production = flag:cnc_control } add_technology_progress = { progress = 750 technology = cnc_control } }
-		else_if = { limit = { var:pf_slot_production = flag:coal_gasification } add_technology_progress = { progress = 750 technology = coal_gasification } }
-		else_if = { limit = { var:pf_slot_production = flag:cobots } add_technology_progress = { progress = 750 technology = cobots } }
 		else_if = { limit = { var:pf_slot_production = flag:combustion_engine } add_technology_progress = { progress = 750 technology = combustion_engine } }
 		else_if = { limit = { var:pf_slot_production = flag:compression_ignition } add_technology_progress = { progress = 750 technology = compression_ignition } }
-		else_if = { limit = { var:pf_slot_production = flag:computer } add_technology_progress = { progress = 750 technology = computer } }
-		else_if = { limit = { var:pf_slot_production = flag:continuous_casting } add_technology_progress = { progress = 750 technology = continuous_casting } }
-		else_if = { limit = { var:pf_slot_production = flag:controlled_environment_agriculture } add_technology_progress = { progress = 750 technology = controlled_environment_agriculture } }
 		else_if = { limit = { var:pf_slot_production = flag:conveyors } add_technology_progress = { progress = 750 technology = conveyors } }
 		else_if = { limit = { var:pf_slot_production = flag:cotton_gin } add_technology_progress = { progress = 750 technology = cotton_gin } }
 		else_if = { limit = { var:pf_slot_production = flag:crystal_glass } add_technology_progress = { progress = 750 technology = crystal_glass } }
-		else_if = { limit = { var:pf_slot_production = flag:direct_reduced_iron } add_technology_progress = { progress = 750 technology = direct_reduced_iron } }
 		else_if = { limit = { var:pf_slot_production = flag:distillation } add_technology_progress = { progress = 750 technology = distillation } }
 		else_if = { limit = { var:pf_slot_production = flag:dough_rollers } add_technology_progress = { progress = 750 technology = dough_rollers } }
 		else_if = { limit = { var:pf_slot_production = flag:dynamite } add_technology_progress = { progress = 750 technology = dynamite } }
-		else_if = { limit = { var:pf_slot_production = flag:elastomers } add_technology_progress = { progress = 750 technology = elastomers } }
 		else_if = { limit = { var:pf_slot_production = flag:electric_arc_process } add_technology_progress = { progress = 750 technology = electric_arc_process } }
 		else_if = { limit = { var:pf_slot_production = flag:electric_railway } add_technology_progress = { progress = 750 technology = electric_railway } }
-		else_if = { limit = { var:pf_slot_production = flag:electric_vehicles } add_technology_progress = { progress = 750 technology = electric_vehicles } }
 		else_if = { limit = { var:pf_slot_production = flag:electrical_capacitors } add_technology_progress = { progress = 750 technology = electrical_capacitors } }
 		else_if = { limit = { var:pf_slot_production = flag:electrical_generation } add_technology_progress = { progress = 750 technology = electrical_generation } }
-		else_if = { limit = { var:pf_slot_production = flag:embedded_control_systems } add_technology_progress = { progress = 750 technology = embedded_control_systems } }
 		else_if = { limit = { var:pf_slot_production = flag:enclosure } add_technology_progress = { progress = 750 technology = enclosure } }
-		else_if = { limit = { var:pf_slot_production = flag:enhanced_cracking_distillation } add_technology_progress = { progress = 750 technology = enhanced_cracking_distillation } }
-		else_if = { limit = { var:pf_slot_production = flag:euv_photolithography } add_technology_progress = { progress = 750 technology = euv_photolithography } }
-		else_if = { limit = { var:pf_slot_production = flag:fast_food } add_technology_progress = { progress = 750 technology = fast_food } }
-		else_if = { limit = { var:pf_slot_production = flag:fast_modular_furniture } add_technology_progress = { progress = 750 technology = fast_modular_furniture } }
 		else_if = { limit = { var:pf_slot_production = flag:flash_freezing } add_technology_progress = { progress = 750 technology = flash_freezing } }
 		else_if = { limit = { var:pf_slot_production = flag:fractional_distillation } add_technology_progress = { progress = 750 technology = fractional_distillation } }
-		else_if = { limit = { var:pf_slot_production = flag:fuel_cell_tech } add_technology_progress = { progress = 750 technology = fuel_cell_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:gas_liquefaction } add_technology_progress = { progress = 750 technology = gas_liquefaction } }
-		else_if = { limit = { var:pf_slot_production = flag:gas_turbine } add_technology_progress = { progress = 750 technology = gas_turbine } }
-		else_if = { limit = { var:pf_slot_production = flag:geothermal_energy } add_technology_progress = { progress = 750 technology = geothermal_energy } }
-		else_if = { limit = { var:pf_slot_production = flag:green_hydrogen_steelmaking } add_technology_progress = { progress = 750 technology = green_hydrogen_steelmaking } }
-		else_if = { limit = { var:pf_slot_production = flag:green_revolution } add_technology_progress = { progress = 750 technology = green_revolution } }
-		else_if = { limit = { var:pf_slot_production = flag:hdpe } add_technology_progress = { progress = 750 technology = hdpe } }
-		else_if = { limit = { var:pf_slot_production = flag:heavy_machinery } add_technology_progress = { progress = 750 technology = heavy_machinery } }
-		else_if = { limit = { var:pf_slot_production = flag:high_definition_television } add_technology_progress = { progress = 750 technology = high_definition_television } }
-		else_if = { limit = { var:pf_slot_production = flag:high_pressure_grinding_rolls } add_technology_progress = { progress = 750 technology = high_pressure_grinding_rolls } }
-		else_if = { limit = { var:pf_slot_production = flag:high_voltage_transmission } add_technology_progress = { progress = 750 technology = high_voltage_transmission } }
-		else_if = { limit = { var:pf_slot_production = flag:home_delivery_networks } add_technology_progress = { progress = 750 technology = home_delivery_networks } }
-		else_if = { limit = { var:pf_slot_production = flag:horizontal_drilling } add_technology_progress = { progress = 750 technology = horizontal_drilling } }
-		else_if = { limit = { var:pf_slot_production = flag:hybrid_vehicles } add_technology_progress = { progress = 750 technology = hybrid_vehicles } }
-		else_if = { limit = { var:pf_slot_production = flag:hydraulic_fracturing } add_technology_progress = { progress = 750 technology = hydraulic_fracturing } }
-		else_if = { limit = { var:pf_slot_production = flag:hydroponic_farming } add_technology_progress = { progress = 750 technology = hydroponic_farming } }
 		else_if = { limit = { var:pf_slot_production = flag:improved_fertilizer } add_technology_progress = { progress = 750 technology = improved_fertilizer } }
-		else_if = { limit = { var:pf_slot_production = flag:integrated_circuits } add_technology_progress = { progress = 750 technology = integrated_circuits } }
 		else_if = { limit = { var:pf_slot_production = flag:intensive_agriculture } add_technology_progress = { progress = 750 technology = intensive_agriculture } }
-		else_if = { limit = { var:pf_slot_production = flag:iot_driven_manufacturing } add_technology_progress = { progress = 750 technology = iot_driven_manufacturing } }
-		else_if = { limit = { var:pf_slot_production = flag:kraft_recovery_process } add_technology_progress = { progress = 750 technology = kraft_recovery_process } }
-		else_if = { limit = { var:pf_slot_production = flag:laser } add_technology_progress = { progress = 750 technology = laser } }
 		else_if = { limit = { var:pf_slot_production = flag:lathe } add_technology_progress = { progress = 750 technology = lathe } }
-		else_if = { limit = { var:pf_slot_production = flag:lithium_battery } add_technology_progress = { progress = 750 technology = lithium_battery } }
 		else_if = { limit = { var:pf_slot_production = flag:manufacturies } add_technology_progress = { progress = 750 technology = manufacturies } }
-		else_if = { limit = { var:pf_slot_production = flag:manzoni_linotype_tech } add_technology_progress = { progress = 750 technology = manzoni_linotype_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:manzoni_rotary_press_tech } add_technology_progress = { progress = 750 technology = manzoni_rotary_press_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:mechanical_arms } add_technology_progress = { progress = 750 technology = mechanical_arms } }
 		else_if = { limit = { var:pf_slot_production = flag:mechanical_tools } add_technology_progress = { progress = 750 technology = mechanical_tools } }
 		else_if = { limit = { var:pf_slot_production = flag:mechanized_farming } add_technology_progress = { progress = 750 technology = mechanized_farming } }
 		else_if = { limit = { var:pf_slot_production = flag:mechanized_workshops } add_technology_progress = { progress = 750 technology = mechanized_workshops } }
-		else_if = { limit = { var:pf_slot_production = flag:mechatronics } add_technology_progress = { progress = 750 technology = mechatronics } }
-		else_if = { limit = { var:pf_slot_production = flag:mendelejew_synthetic_fuel_tech } add_technology_progress = { progress = 750 technology = mendelejew_synthetic_fuel_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:mendelejew_synthetic_rubber_tech } add_technology_progress = { progress = 750 technology = mendelejew_synthetic_rubber_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:micro_processors } add_technology_progress = { progress = 750 technology = micro_processors } }
-		else_if = { limit = { var:pf_slot_production = flag:mine_precision_blasting } add_technology_progress = { progress = 750 technology = mine_precision_blasting } }
-		else_if = { limit = { var:pf_slot_production = flag:mobile_devices } add_technology_progress = { progress = 750 technology = mobile_devices } }
-		else_if = { limit = { var:pf_slot_production = flag:mobile_phone } add_technology_progress = { progress = 750 technology = mobile_phone } }
-		else_if = { limit = { var:pf_slot_production = flag:modern_cosmetics } add_technology_progress = { progress = 750 technology = modern_cosmetics } }
-		else_if = { limit = { var:pf_slot_production = flag:modern_tools } add_technology_progress = { progress = 750 technology = modern_tools } }
-		else_if = { limit = { var:pf_slot_production = flag:modern_transport } add_technology_progress = { progress = 750 technology = modern_transport } }
-		else_if = { limit = { var:pf_slot_production = flag:national_power_grid } add_technology_progress = { progress = 750 technology = national_power_grid } }
-		else_if = { limit = { var:pf_slot_production = flag:natural_gas_extraction } add_technology_progress = { progress = 750 technology = natural_gas_extraction } }
 		else_if = { limit = { var:pf_slot_production = flag:nitrogen_fixation } add_technology_progress = { progress = 750 technology = nitrogen_fixation } }
 		else_if = { limit = { var:pf_slot_production = flag:nitroglycerin } add_technology_progress = { progress = 750 technology = nitroglycerin } }
-		else_if = { limit = { var:pf_slot_production = flag:offset_printing } add_technology_progress = { progress = 750 technology = offset_printing } }
-		else_if = { limit = { var:pf_slot_production = flag:oil_distillation } add_technology_progress = { progress = 750 technology = oil_distillation } }
 		else_if = { limit = { var:pf_slot_production = flag:oil_turbine } add_technology_progress = { progress = 750 technology = oil_turbine } }
-		else_if = { limit = { var:pf_slot_production = flag:on_demand_delivery } add_technology_progress = { progress = 750 technology = on_demand_delivery } }
 		else_if = { limit = { var:pf_slot_production = flag:open_hearth_process } add_technology_progress = { progress = 750 technology = open_hearth_process } }
-		else_if = { limit = { var:pf_slot_production = flag:optic_fibers } add_technology_progress = { progress = 750 technology = optic_fibers } }
-		else_if = { limit = { var:pf_slot_production = flag:oxygen_steelmaking_process } add_technology_progress = { progress = 750 technology = oxygen_steelmaking_process } }
-		else_if = { limit = { var:pf_slot_production = flag:paper_recycling } add_technology_progress = { progress = 750 technology = paper_recycling } }
-		else_if = { limit = { var:pf_slot_production = flag:parallel_computing_architecture } add_technology_progress = { progress = 750 technology = parallel_computing_architecture } }
 		else_if = { limit = { var:pf_slot_production = flag:pasteurization } add_technology_progress = { progress = 750 technology = pasteurization } }
-		else_if = { limit = { var:pf_slot_production = flag:personal_computer } add_technology_progress = { progress = 750 technology = personal_computer } }
-		else_if = { limit = { var:pf_slot_production = flag:photovoltaic_effect } add_technology_progress = { progress = 750 technology = photovoltaic_effect } }
-		else_if = { limit = { var:pf_slot_production = flag:plastic_recovery } add_technology_progress = { progress = 750 technology = plastic_recovery } }
 		else_if = { limit = { var:pf_slot_production = flag:plastics } add_technology_progress = { progress = 750 technology = plastics } }
 		else_if = { limit = { var:pf_slot_production = flag:pneumatic_tools } add_technology_progress = { progress = 750 technology = pneumatic_tools } }
-		else_if = { limit = { var:pf_slot_production = flag:polyester_synthesis } add_technology_progress = { progress = 750 technology = polyester_synthesis } }
-		else_if = { limit = { var:pf_slot_production = flag:polyethylene } add_technology_progress = { progress = 750 technology = polyethylene } }
-		else_if = { limit = { var:pf_slot_production = flag:precision_agriculture } add_technology_progress = { progress = 750 technology = precision_agriculture } }
 		else_if = { limit = { var:pf_slot_production = flag:prospecting } add_technology_progress = { progress = 750 technology = prospecting } }
-		else_if = { limit = { var:pf_slot_production = flag:proto_digital_devices } add_technology_progress = { progress = 750 technology = proto_digital_devices } }
 		else_if = { limit = { var:pf_slot_production = flag:pumpjacks } add_technology_progress = { progress = 750 technology = pumpjacks } }
-		else_if = { limit = { var:pf_slot_production = flag:quartz_glass } add_technology_progress = { progress = 750 technology = quartz_glass } }
 		else_if = { limit = { var:pf_slot_production = flag:radio } add_technology_progress = { progress = 750 technology = radio } }
 		else_if = { limit = { var:pf_slot_production = flag:railways } add_technology_progress = { progress = 750 technology = railways } }
-		else_if = { limit = { var:pf_slot_production = flag:rare_earths } add_technology_progress = { progress = 750 technology = rare_earths } }
-		else_if = { limit = { var:pf_slot_production = flag:rare_earths_advanced_purification } add_technology_progress = { progress = 750 technology = rare_earths_advanced_purification } }
 		else_if = { limit = { var:pf_slot_production = flag:reinforced_concrete } add_technology_progress = { progress = 750 technology = reinforced_concrete } }
 		else_if = { limit = { var:pf_slot_production = flag:rotary_valve_engine } add_technology_progress = { progress = 750 technology = rotary_valve_engine } }
 		else_if = { limit = { var:pf_slot_production = flag:rubber_mastication } add_technology_progress = { progress = 750 technology = rubber_mastication } }
-		else_if = { limit = { var:pf_slot_production = flag:rudimental_home_appliances } add_technology_progress = { progress = 750 technology = rudimental_home_appliances } }
-		else_if = { limit = { var:pf_slot_production = flag:sea_water_desalination } add_technology_progress = { progress = 750 technology = sea_water_desalination } }
-		else_if = { limit = { var:pf_slot_production = flag:second_nuclear_reactor } add_technology_progress = { progress = 750 technology = second_nuclear_reactor } }
-		else_if = { limit = { var:pf_slot_production = flag:selective_mineral_extraction } add_technology_progress = { progress = 750 technology = selective_mineral_extraction } }
-		else_if = { limit = { var:pf_slot_production = flag:semiconductor } add_technology_progress = { progress = 750 technology = semiconductor } }
 		else_if = { limit = { var:pf_slot_production = flag:shaft_mining } add_technology_progress = { progress = 750 technology = shaft_mining } }
 		else_if = { limit = { var:pf_slot_production = flag:shift_work } add_technology_progress = { progress = 750 technology = shift_work } }
-		else_if = { limit = { var:pf_slot_production = flag:silicon } add_technology_progress = { progress = 750 technology = silicon } }
-		else_if = { limit = { var:pf_slot_production = flag:smart_appliances } add_technology_progress = { progress = 750 technology = smart_appliances } }
-		else_if = { limit = { var:pf_slot_production = flag:smart_energy_grid } add_technology_progress = { progress = 750 technology = smart_energy_grid } }
-		else_if = { limit = { var:pf_slot_production = flag:smart_vehicles } add_technology_progress = { progress = 750 technology = smart_vehicles } }
-		else_if = { limit = { var:pf_slot_production = flag:smartphones } add_technology_progress = { progress = 750 technology = smartphones } }
 		else_if = { limit = { var:pf_slot_production = flag:steam_donkey } add_technology_progress = { progress = 750 technology = steam_donkey } }
 		else_if = { limit = { var:pf_slot_production = flag:steam_turbine } add_technology_progress = { progress = 750 technology = steam_turbine } }
 		else_if = { limit = { var:pf_slot_production = flag:steel_railway_cars } add_technology_progress = { progress = 750 technology = steel_railway_cars } }
 		else_if = { limit = { var:pf_slot_production = flag:steelworking } add_technology_progress = { progress = 750 technology = steelworking } }
-		else_if = { limit = { var:pf_slot_production = flag:supermarket } add_technology_progress = { progress = 750 technology = supermarket } }
-		else_if = { limit = { var:pf_slot_production = flag:synthetic_cosmetics } add_technology_progress = { progress = 750 technology = synthetic_cosmetics } }
-		else_if = { limit = { var:pf_slot_production = flag:synthetic_fibres } add_technology_progress = { progress = 750 technology = synthetic_fibres } }
-		else_if = { limit = { var:pf_slot_production = flag:synthetic_pesticides } add_technology_progress = { progress = 750 technology = synthetic_pesticides } }
 		else_if = { limit = { var:pf_slot_production = flag:telephone } add_technology_progress = { progress = 750 technology = telephone } }
-		else_if = { limit = { var:pf_slot_production = flag:thermal_cracking } add_technology_progress = { progress = 750 technology = thermal_cracking } }
-		else_if = { limit = { var:pf_slot_production = flag:third_nuclear_reactor } add_technology_progress = { progress = 750 technology = third_nuclear_reactor } }
 		else_if = { limit = { var:pf_slot_production = flag:threshing_machine } add_technology_progress = { progress = 750 technology = threshing_machine } }
-		else_if = { limit = { var:pf_slot_production = flag:tv_color } add_technology_progress = { progress = 750 technology = tv_color } }
-		else_if = { limit = { var:pf_slot_production = flag:user_interface } add_technology_progress = { progress = 750 technology = user_interface } }
 		else_if = { limit = { var:pf_slot_production = flag:vacuum_canning } add_technology_progress = { progress = 750 technology = vacuum_canning } }
-		else_if = { limit = { var:pf_slot_production = flag:vacuum_distillation } add_technology_progress = { progress = 750 technology = vacuum_distillation } }
-		else_if = { limit = { var:pf_slot_production = flag:verrier_astro_physics_tech } add_technology_progress = { progress = 750 technology = verrier_astro_physics_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:verrier_astronomy_tech } add_technology_progress = { progress = 750 technology = verrier_astronomy_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:verrier_chemistry_tech } add_technology_progress = { progress = 750 technology = verrier_chemistry_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:verrier_electromagnetism_tech } add_technology_progress = { progress = 750 technology = verrier_electromagnetism_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:verrier_modern_physics_tech } add_technology_progress = { progress = 750 technology = verrier_modern_physics_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:verrier_nuclear_physics_tech } add_technology_progress = { progress = 750 technology = verrier_nuclear_physics_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:verrier_physics_tech } add_technology_progress = { progress = 750 technology = verrier_physics_tech } }
-		else_if = { limit = { var:pf_slot_production = flag:vertical_farming } add_technology_progress = { progress = 750 technology = vertical_farming } }
-		else_if = { limit = { var:pf_slot_production = flag:vikelas_streamliners_tech } add_technology_progress = { progress = 750 technology = vikelas_streamliners_tech } }
 		else_if = { limit = { var:pf_slot_production = flag:vulcanization } add_technology_progress = { progress = 750 technology = vulcanization } }
 		else_if = { limit = { var:pf_slot_production = flag:watertube_boiler } add_technology_progress = { progress = 750 technology = watertube_boiler } }
-		else_if = { limit = { var:pf_slot_production = flag:wind_turbines } add_technology_progress = { progress = 750 technology = wind_turbines } }
-		else_if = { limit = { var:pf_slot_production = flag:wireless_broadband_networks } add_technology_progress = { progress = 750 technology = wireless_broadband_networks } }
 	}
 }
 
@@ -184,123 +64,63 @@ pf_boost_military = {
 	if = {
 		limit = { pf_slot_military_active = yes }
 		if = { limit = { var:pf_slot_military = flag:admiralty } add_technology_progress = { progress = 750 technology = admiralty } }
-		else_if = { limit = { var:pf_slot_military = flag:advanced_harbor_facilities } add_technology_progress = { progress = 750 technology = advanced_harbor_facilities } }
-		else_if = { limit = { var:pf_slot_military = flag:agassiz_sounding_tech } add_technology_progress = { progress = 750 technology = agassiz_sounding_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:ai_warfare } add_technology_progress = { progress = 750 technology = ai_warfare } }
-		else_if = { limit = { var:pf_slot_military = flag:air_support } add_technology_progress = { progress = 750 technology = air_support } }
-		else_if = { limit = { var:pf_slot_military = flag:amphibious_warfare } add_technology_progress = { progress = 750 technology = amphibious_warfare } }
-		else_if = { limit = { var:pf_slot_military = flag:anti_satellite_weapons } add_technology_progress = { progress = 750 technology = anti_satellite_weapons } }
 		else_if = { limit = { var:pf_slot_military = flag:army_reserves } add_technology_progress = { progress = 750 technology = army_reserves } }
 		else_if = { limit = { var:pf_slot_military = flag:artillery } add_technology_progress = { progress = 750 technology = artillery } }
-		else_if = { limit = { var:pf_slot_military = flag:assault_rifles } add_technology_progress = { progress = 750 technology = assault_rifles } }
-		else_if = { limit = { var:pf_slot_military = flag:astronautics } add_technology_progress = { progress = 750 technology = astronautics } }
-		else_if = { limit = { var:pf_slot_military = flag:atomic_bomb } add_technology_progress = { progress = 750 technology = atomic_bomb } }
 		else_if = { limit = { var:pf_slot_military = flag:automatic_machine_guns } add_technology_progress = { progress = 750 technology = automatic_machine_guns } }
-		else_if = { limit = { var:pf_slot_military = flag:awacs } add_technology_progress = { progress = 750 technology = awacs } }
 		else_if = { limit = { var:pf_slot_military = flag:battlefleet_tactics } add_technology_progress = { progress = 750 technology = battlefleet_tactics } }
 		else_if = { limit = { var:pf_slot_military = flag:battleship_tech } add_technology_progress = { progress = 750 technology = battleship_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:blitzkrieg } add_technology_progress = { progress = 750 technology = blitzkrieg } }
 		else_if = { limit = { var:pf_slot_military = flag:bolt_action_rifles } add_technology_progress = { progress = 750 technology = bolt_action_rifles } }
-		else_if = { limit = { var:pf_slot_military = flag:bombing } add_technology_progress = { progress = 750 technology = bombing } }
 		else_if = { limit = { var:pf_slot_military = flag:breech_loading_artillery } add_technology_progress = { progress = 750 technology = breech_loading_artillery } }
-		else_if = { limit = { var:pf_slot_military = flag:cannon_launched_guided_projectiles } add_technology_progress = { progress = 750 technology = cannon_launched_guided_projectiles } }
 		else_if = { limit = { var:pf_slot_military = flag:carrier_tech } add_technology_progress = { progress = 750 technology = carrier_tech } }
 		else_if = { limit = { var:pf_slot_military = flag:chemical_warfare } add_technology_progress = { progress = 750 technology = chemical_warfare } }
-		else_if = { limit = { var:pf_slot_military = flag:composite_armor } add_technology_progress = { progress = 750 technology = composite_armor } }
 		else_if = { limit = { var:pf_slot_military = flag:concrete_dockyards } add_technology_progress = { progress = 750 technology = concrete_dockyards } }
 		else_if = { limit = { var:pf_slot_military = flag:concrete_fortifications } add_technology_progress = { progress = 750 technology = concrete_fortifications } }
-		else_if = { limit = { var:pf_slot_military = flag:curtiss_early_aviation_tech } add_technology_progress = { progress = 750 technology = curtiss_early_aviation_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:curtiss_messenger_pidgeons_tech } add_technology_progress = { progress = 750 technology = curtiss_messenger_pidgeons_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:curtiss_modern_aviation_tech } add_technology_progress = { progress = 750 technology = curtiss_modern_aviation_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:curtiss_montgolfier_balloon_tech } add_technology_progress = { progress = 750 technology = curtiss_montgolfier_balloon_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:curtiss_reconnaissance_balloon_tech } add_technology_progress = { progress = 750 technology = curtiss_reconnaissance_balloon_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:curtiss_seaplanes_tech } add_technology_progress = { progress = 750 technology = curtiss_seaplanes_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:cyber_warfare } add_technology_progress = { progress = 750 technology = cyber_warfare } }
 		else_if = { limit = { var:pf_slot_military = flag:defense_in_depth } add_technology_progress = { progress = 750 technology = defense_in_depth } }
 		else_if = { limit = { var:pf_slot_military = flag:destroyer } add_technology_progress = { progress = 750 technology = destroyer } }
-		else_if = { limit = { var:pf_slot_military = flag:directed_energy_weapons } add_technology_progress = { progress = 750 technology = directed_energy_weapons } }
 		else_if = { limit = { var:pf_slot_military = flag:dreadnought_tech } add_technology_progress = { progress = 750 technology = dreadnought_tech } }
 		else_if = { limit = { var:pf_slot_military = flag:drydocks } add_technology_progress = { progress = 750 technology = drydocks } }
 		else_if = { limit = { var:pf_slot_military = flag:electric_telegraph } add_technology_progress = { progress = 750 technology = electric_telegraph } }
-		else_if = { limit = { var:pf_slot_military = flag:electronic_countermeasures } add_technology_progress = { progress = 750 technology = electronic_countermeasures } }
-		else_if = { limit = { var:pf_slot_military = flag:electronic_warfare } add_technology_progress = { progress = 750 technology = electronic_warfare } }
 		else_if = { limit = { var:pf_slot_military = flag:enlistment_offices } add_technology_progress = { progress = 750 technology = enlistment_offices } }
-		else_if = { limit = { var:pf_slot_military = flag:exoskeleton_warfare } add_technology_progress = { progress = 750 technology = exoskeleton_warfare } }
 		else_if = { limit = { var:pf_slot_military = flag:field_works } add_technology_progress = { progress = 750 technology = field_works } }
 		else_if = { limit = { var:pf_slot_military = flag:flamethrowers } add_technology_progress = { progress = 750 technology = flamethrowers } }
 		else_if = { limit = { var:pf_slot_military = flag:floating_harbor } add_technology_progress = { progress = 750 technology = floating_harbor } }
 		else_if = { limit = { var:pf_slot_military = flag:gantry_cranes } add_technology_progress = { progress = 750 technology = gantry_cranes } }
 		else_if = { limit = { var:pf_slot_military = flag:general_staff } add_technology_progress = { progress = 750 technology = general_staff } }
-		else_if = { limit = { var:pf_slot_military = flag:guided_missiles } add_technology_progress = { progress = 750 technology = guided_missiles } }
 		else_if = { limit = { var:pf_slot_military = flag:gunsmithing } add_technology_progress = { progress = 750 technology = gunsmithing } }
 		else_if = { limit = { var:pf_slot_military = flag:handcranked_machine_gun } add_technology_progress = { progress = 750 technology = handcranked_machine_gun } }
-		else_if = { limit = { var:pf_slot_military = flag:helicopters } add_technology_progress = { progress = 750 technology = helicopters } }
-		else_if = { limit = { var:pf_slot_military = flag:high_performance_apparel } add_technology_progress = { progress = 750 technology = high_performance_apparel } }
 		else_if = { limit = { var:pf_slot_military = flag:hydraulic_cranes } add_technology_progress = { progress = 750 technology = hydraulic_cranes } }
-		else_if = { limit = { var:pf_slot_military = flag:icbms } add_technology_progress = { progress = 750 technology = icbms } }
-		else_if = { limit = { var:pf_slot_military = flag:integrated_naval_air_tactics } add_technology_progress = { progress = 750 technology = integrated_naval_air_tactics } }
 		else_if = { limit = { var:pf_slot_military = flag:ironclad_tech } add_technology_progress = { progress = 750 technology = ironclad_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:jet_aviation } add_technology_progress = { progress = 750 technology = jet_aviation } }
 		else_if = { limit = { var:pf_slot_military = flag:jeune_ecole } add_technology_progress = { progress = 750 technology = jeune_ecole } }
 		else_if = { limit = { var:pf_slot_military = flag:landing_craft } add_technology_progress = { progress = 750 technology = landing_craft } }
-		else_if = { limit = { var:pf_slot_military = flag:laser_guided_weapons } add_technology_progress = { progress = 750 technology = laser_guided_weapons } }
 		else_if = { limit = { var:pf_slot_military = flag:line_infantry } add_technology_progress = { progress = 750 technology = line_infantry } }
 		else_if = { limit = { var:pf_slot_military = flag:logistics } add_technology_progress = { progress = 750 technology = logistics } }
-		else_if = { limit = { var:pf_slot_military = flag:main_battle_tank } add_technology_progress = { progress = 750 technology = main_battle_tank } }
 		else_if = { limit = { var:pf_slot_military = flag:mandatory_service } add_technology_progress = { progress = 750 technology = mandatory_service } }
-		else_if = { limit = { var:pf_slot_military = flag:mecha_engineering } add_technology_progress = { progress = 750 technology = mecha_engineering } }
-		else_if = { limit = { var:pf_slot_military = flag:mechanized_infantry } add_technology_progress = { progress = 750 technology = mechanized_infantry } }
 		else_if = { limit = { var:pf_slot_military = flag:military_aviation } add_technology_progress = { progress = 750 technology = military_aviation } }
 		else_if = { limit = { var:pf_slot_military = flag:military_drill } add_technology_progress = { progress = 750 technology = military_drill } }
-		else_if = { limit = { var:pf_slot_military = flag:military_encryption } add_technology_progress = { progress = 750 technology = military_encryption } }
 		else_if = { limit = { var:pf_slot_military = flag:military_statistics } add_technology_progress = { progress = 750 technology = military_statistics } }
-		else_if = { limit = { var:pf_slot_military = flag:military_uav } add_technology_progress = { progress = 750 technology = military_uav } }
-		else_if = { limit = { var:pf_slot_military = flag:military_ugv } add_technology_progress = { progress = 750 technology = military_ugv } }
 		else_if = { limit = { var:pf_slot_military = flag:mobile_armor } add_technology_progress = { progress = 750 technology = mobile_armor } }
-		else_if = { limit = { var:pf_slot_military = flag:modern_battleships } add_technology_progress = { progress = 750 technology = modern_battleships } }
-		else_if = { limit = { var:pf_slot_military = flag:modern_naval_doctrine } add_technology_progress = { progress = 750 technology = modern_naval_doctrine } }
 		else_if = { limit = { var:pf_slot_military = flag:modern_nursing } add_technology_progress = { progress = 750 technology = modern_nursing } }
-		else_if = { limit = { var:pf_slot_military = flag:modern_warplanes } add_technology_progress = { progress = 750 technology = modern_warplanes } }
-		else_if = { limit = { var:pf_slot_military = flag:modular_shipbuilding } add_technology_progress = { progress = 750 technology = modular_shipbuilding } }
 		else_if = { limit = { var:pf_slot_military = flag:monitor_tech } add_technology_progress = { progress = 750 technology = monitor_tech } }
 		else_if = { limit = { var:pf_slot_military = flag:napoleonic_warfare } add_technology_progress = { progress = 750 technology = napoleonic_warfare } }
-		else_if = { limit = { var:pf_slot_military = flag:naval_logistic_automation } add_technology_progress = { progress = 750 technology = naval_logistic_automation } }
-		else_if = { limit = { var:pf_slot_military = flag:naval_oil_propulsion } add_technology_progress = { progress = 750 technology = naval_oil_propulsion } }
 		else_if = { limit = { var:pf_slot_military = flag:navigation } add_technology_progress = { progress = 750 technology = navigation } }
 		else_if = { limit = { var:pf_slot_military = flag:nco_training } add_technology_progress = { progress = 750 technology = nco_training } }
-		else_if = { limit = { var:pf_slot_military = flag:network_centric_warfare } add_technology_progress = { progress = 750 technology = network_centric_warfare } }
-		else_if = { limit = { var:pf_slot_military = flag:nuclear_submarine } add_technology_progress = { progress = 750 technology = nuclear_submarine } }
-		else_if = { limit = { var:pf_slot_military = flag:orbital_kinetic_weapons } add_technology_progress = { progress = 750 technology = orbital_kinetic_weapons } }
 		else_if = { limit = { var:pf_slot_military = flag:paddle_steamer } add_technology_progress = { progress = 750 technology = paddle_steamer } }
-		else_if = { limit = { var:pf_slot_military = flag:paratroopers } add_technology_progress = { progress = 750 technology = paratroopers } }
 		else_if = { limit = { var:pf_slot_military = flag:percussion_cap } add_technology_progress = { progress = 750 technology = percussion_cap } }
 		else_if = { limit = { var:pf_slot_military = flag:power_of_the_purse } add_technology_progress = { progress = 750 technology = power_of_the_purse } }
 		else_if = { limit = { var:pf_slot_military = flag:pre_dreadnought_tech } add_technology_progress = { progress = 750 technology = pre_dreadnought_tech } }
-		else_if = { limit = { var:pf_slot_military = flag:precision_ammunition } add_technology_progress = { progress = 750 technology = precision_ammunition } }
-		else_if = { limit = { var:pf_slot_military = flag:precision_strike_doctrine } add_technology_progress = { progress = 750 technology = precision_strike_doctrine } }
-		else_if = { limit = { var:pf_slot_military = flag:radar } add_technology_progress = { progress = 750 technology = radar } }
 		else_if = { limit = { var:pf_slot_military = flag:repeaters } add_technology_progress = { progress = 750 technology = repeaters } }
 		else_if = { limit = { var:pf_slot_military = flag:rifling } add_technology_progress = { progress = 750 technology = rifling } }
-		else_if = { limit = { var:pf_slot_military = flag:rocket_artillery } add_technology_progress = { progress = 750 technology = rocket_artillery } }
-		else_if = { limit = { var:pf_slot_military = flag:rocketery } add_technology_progress = { progress = 750 technology = rocketery } }
-		else_if = { limit = { var:pf_slot_military = flag:satellites } add_technology_progress = { progress = 750 technology = satellites } }
 		else_if = { limit = { var:pf_slot_military = flag:screw_frigate } add_technology_progress = { progress = 750 technology = screw_frigate } }
 		else_if = { limit = { var:pf_slot_military = flag:sea_lane_strategies } add_technology_progress = { progress = 750 technology = sea_lane_strategies } }
 		else_if = { limit = { var:pf_slot_military = flag:self_propelled_torpedoes } add_technology_progress = { progress = 750 technology = self_propelled_torpedoes } }
-		else_if = { limit = { var:pf_slot_military = flag:semi_automatic_rifle } add_technology_progress = { progress = 750 technology = semi_automatic_rifle } }
 		else_if = { limit = { var:pf_slot_military = flag:shell_gun } add_technology_progress = { progress = 750 technology = shell_gun } }
-		else_if = { limit = { var:pf_slot_military = flag:space_rocketery } add_technology_progress = { progress = 750 technology = space_rocketery } }
 		else_if = { limit = { var:pf_slot_military = flag:standing_army } add_technology_progress = { progress = 750 technology = standing_army } }
-		else_if = { limit = { var:pf_slot_military = flag:stealth_technology } add_technology_progress = { progress = 750 technology = stealth_technology } }
 		else_if = { limit = { var:pf_slot_military = flag:stormtroopers } add_technology_progress = { progress = 750 technology = stormtroopers } }
 		else_if = { limit = { var:pf_slot_military = flag:submarine } add_technology_progress = { progress = 750 technology = submarine } }
-		else_if = { limit = { var:pf_slot_military = flag:supersonic_aviation } add_technology_progress = { progress = 750 technology = supersonic_aviation } }
 		else_if = { limit = { var:pf_slot_military = flag:trench_works } add_technology_progress = { progress = 750 technology = trench_works } }
 		else_if = { limit = { var:pf_slot_military = flag:triage } add_technology_progress = { progress = 750 technology = triage } }
 		else_if = { limit = { var:pf_slot_military = flag:war_propaganda } add_technology_progress = { progress = 750 technology = war_propaganda } }
 		else_if = { limit = { var:pf_slot_military = flag:wargaming } add_technology_progress = { progress = 750 technology = wargaming } }
-		else_if = { limit = { var:pf_slot_military = flag:wide_body_airliners } add_technology_progress = { progress = 750 technology = wide_body_airliners } }
-		else_if = { limit = { var:pf_slot_military = flag:zeppelins } add_technology_progress = { progress = 750 technology = zeppelins } }
 	}
 }
 
@@ -308,151 +128,69 @@ pf_boost_society = {
 	if = {
 		limit = { pf_slot_society_active = yes }
 		if = { limit = { var:pf_slot_society = flag:academia } add_technology_progress = { progress = 750 technology = academia } }
-		else_if = { limit = { var:pf_slot_society = flag:advanced_medical_imaging } add_technology_progress = { progress = 750 technology = advanced_medical_imaging } }
-		else_if = { limit = { var:pf_slot_society = flag:agentic_ai } add_technology_progress = { progress = 750 technology = agentic_ai } }
-		else_if = { limit = { var:pf_slot_society = flag:algorithmic_dispatch } add_technology_progress = { progress = 750 technology = algorithmic_dispatch } }
-		else_if = { limit = { var:pf_slot_society = flag:ambientalism } add_technology_progress = { progress = 750 technology = ambientalism } }
 		else_if = { limit = { var:pf_slot_society = flag:analytical_philosophy } add_technology_progress = { progress = 750 technology = analytical_philosophy } }
 		else_if = { limit = { var:pf_slot_society = flag:anarchism } add_technology_progress = { progress = 750 technology = anarchism } }
 		else_if = { limit = { var:pf_slot_society = flag:antibiotics } add_technology_progress = { progress = 750 technology = antibiotics } }
-		else_if = { limit = { var:pf_slot_society = flag:app_economy } add_technology_progress = { progress = 750 technology = app_economy } }
-		else_if = { limit = { var:pf_slot_society = flag:artificial_general_intelligence } add_technology_progress = { progress = 750 technology = artificial_general_intelligence } }
-		else_if = { limit = { var:pf_slot_society = flag:artificial_intelligence } add_technology_progress = { progress = 750 technology = artificial_intelligence } }
 		else_if = { limit = { var:pf_slot_society = flag:banking } add_technology_progress = { progress = 750 technology = banking } }
 		else_if = { limit = { var:pf_slot_society = flag:behaviorism } add_technology_progress = { progress = 750 technology = behaviorism } }
-		else_if = { limit = { var:pf_slot_society = flag:big_data_analytics } add_technology_progress = { progress = 750 technology = big_data_analytics } }
 		else_if = { limit = { var:pf_slot_society = flag:camera } add_technology_progress = { progress = 750 technology = camera } }
 		else_if = { limit = { var:pf_slot_society = flag:central_archives } add_technology_progress = { progress = 750 technology = central_archives } }
 		else_if = { limit = { var:pf_slot_society = flag:central_banking } add_technology_progress = { progress = 750 technology = central_banking } }
 		else_if = { limit = { var:pf_slot_society = flag:central_planning } add_technology_progress = { progress = 750 technology = central_planning } }
 		else_if = { limit = { var:pf_slot_society = flag:centralization } add_technology_progress = { progress = 750 technology = centralization } }
-		else_if = { limit = { var:pf_slot_society = flag:circular_economy } add_technology_progress = { progress = 750 technology = circular_economy } }
 		else_if = { limit = { var:pf_slot_society = flag:civilizing_mission } add_technology_progress = { progress = 750 technology = civilizing_mission } }
-		else_if = { limit = { var:pf_slot_society = flag:cloud_computing } add_technology_progress = { progress = 750 technology = cloud_computing } }
-		else_if = { limit = { var:pf_slot_society = flag:cognitive_sciences } add_technology_progress = { progress = 750 technology = cognitive_sciences } }
 		else_if = { limit = { var:pf_slot_society = flag:colonization } add_technology_progress = { progress = 750 technology = colonization } }
-		else_if = { limit = { var:pf_slot_society = flag:computability_theory } add_technology_progress = { progress = 750 technology = computability_theory } }
 		else_if = { limit = { var:pf_slot_society = flag:corporate_charters } add_technology_progress = { progress = 750 technology = corporate_charters } }
 		else_if = { limit = { var:pf_slot_society = flag:corporate_management } add_technology_progress = { progress = 750 technology = corporate_management } }
 		else_if = { limit = { var:pf_slot_society = flag:corporatism } add_technology_progress = { progress = 750 technology = corporatism } }
-		else_if = { limit = { var:pf_slot_society = flag:counterculture } add_technology_progress = { progress = 750 technology = counterculture } }
-		else_if = { limit = { var:pf_slot_society = flag:crispr_gene_editing } add_technology_progress = { progress = 750 technology = crispr_gene_editing } }
-		else_if = { limit = { var:pf_slot_society = flag:cryptographic_communication } add_technology_progress = { progress = 750 technology = cryptographic_communication } }
 		else_if = { limit = { var:pf_slot_society = flag:currency_standards } add_technology_progress = { progress = 750 technology = currency_standards } }
-		else_if = { limit = { var:pf_slot_society = flag:data_processing } add_technology_progress = { progress = 750 technology = data_processing } }
-		else_if = { limit = { var:pf_slot_society = flag:decolonization } add_technology_progress = { progress = 750 technology = decolonization } }
 		else_if = { limit = { var:pf_slot_society = flag:democracy } add_technology_progress = { progress = 750 technology = democracy } }
 		else_if = { limit = { var:pf_slot_society = flag:dialectics } add_technology_progress = { progress = 750 technology = dialectics } }
-		else_if = { limit = { var:pf_slot_society = flag:digital_governance } add_technology_progress = { progress = 750 technology = digital_governance } }
-		else_if = { limit = { var:pf_slot_society = flag:digital_infrastructure } add_technology_progress = { progress = 750 technology = digital_infrastructure } }
-		else_if = { limit = { var:pf_slot_society = flag:dubois_genetics_tech } add_technology_progress = { progress = 750 technology = dubois_genetics_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:dubois_nature_protection_tech } add_technology_progress = { progress = 750 technology = dubois_nature_protection_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:dubois_theory_of_evolution_tech } add_technology_progress = { progress = 750 technology = dubois_theory_of_evolution_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:e_commerce } add_technology_progress = { progress = 750 technology = e_commerce } }
-		else_if = { limit = { var:pf_slot_society = flag:e_government } add_technology_progress = { progress = 750 technology = e_government } }
 		else_if = { limit = { var:pf_slot_society = flag:egalitarianism } add_technology_progress = { progress = 750 technology = egalitarianism } }
-		else_if = { limit = { var:pf_slot_society = flag:electronic_payment_systems } add_technology_progress = { progress = 750 technology = electronic_payment_systems } }
 		else_if = { limit = { var:pf_slot_society = flag:elevator } add_technology_progress = { progress = 750 technology = elevator } }
-		else_if = { limit = { var:pf_slot_society = flag:elgar_classicism_tech } add_technology_progress = { progress = 750 technology = elgar_classicism_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:elgar_irrationalism_tech } add_technology_progress = { progress = 750 technology = elgar_irrationalism_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:elgar_mass_culture_tech } add_technology_progress = { progress = 750 technology = elgar_mass_culture_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:elgar_modern_art_tech } add_technology_progress = { progress = 750 technology = elgar_modern_art_tech } }
 		else_if = { limit = { var:pf_slot_society = flag:empiricism } add_technology_progress = { progress = 750 technology = empiricism } }
 		else_if = { limit = { var:pf_slot_society = flag:feminism } add_technology_progress = { progress = 750 technology = feminism } }
 		else_if = { limit = { var:pf_slot_society = flag:film } add_technology_progress = { progress = 750 technology = film } }
-		else_if = { limit = { var:pf_slot_society = flag:freight_village } add_technology_progress = { progress = 750 technology = freight_village } }
-		else_if = { limit = { var:pf_slot_society = flag:funded_research_projects } add_technology_progress = { progress = 750 technology = funded_research_projects } }
-		else_if = { limit = { var:pf_slot_society = flag:genetic_disease_screening } add_technology_progress = { progress = 750 technology = genetic_disease_screening } }
-		else_if = { limit = { var:pf_slot_society = flag:genetic_engineering } add_technology_progress = { progress = 750 technology = genetic_engineering } }
-		else_if = { limit = { var:pf_slot_society = flag:genomic_sequencing } add_technology_progress = { progress = 750 technology = genomic_sequencing } }
-		else_if = { limit = { var:pf_slot_society = flag:global_music } add_technology_progress = { progress = 750 technology = global_music } }
-		else_if = { limit = { var:pf_slot_society = flag:global_stock_market } add_technology_progress = { progress = 750 technology = global_stock_market } }
-		else_if = { limit = { var:pf_slot_society = flag:globalization } add_technology_progress = { progress = 750 technology = globalization } }
-		else_if = { limit = { var:pf_slot_society = flag:government_broadcasting } add_technology_progress = { progress = 750 technology = government_broadcasting } }
-		else_if = { limit = { var:pf_slot_society = flag:highway_systems } add_technology_progress = { progress = 750 technology = highway_systems } }
 		else_if = { limit = { var:pf_slot_society = flag:human_rights } add_technology_progress = { progress = 750 technology = human_rights } }
 		else_if = { limit = { var:pf_slot_society = flag:identification_documents } add_technology_progress = { progress = 750 technology = identification_documents } }
-		else_if = { limit = { var:pf_slot_society = flag:interactive_media } add_technology_progress = { progress = 750 technology = interactive_media } }
 		else_if = { limit = { var:pf_slot_society = flag:international_exchange_standards } add_technology_progress = { progress = 750 technology = international_exchange_standards } }
-		else_if = { limit = { var:pf_slot_society = flag:international_organizations } add_technology_progress = { progress = 750 technology = international_organizations } }
 		else_if = { limit = { var:pf_slot_society = flag:international_relations } add_technology_progress = { progress = 750 technology = international_relations } }
 		else_if = { limit = { var:pf_slot_society = flag:international_trade } add_technology_progress = { progress = 750 technology = international_trade } }
-		else_if = { limit = { var:pf_slot_society = flag:international_travel } add_technology_progress = { progress = 750 technology = international_travel } }
-		else_if = { limit = { var:pf_slot_society = flag:internet } add_technology_progress = { progress = 750 technology = internet } }
 		else_if = { limit = { var:pf_slot_society = flag:investment_banks } add_technology_progress = { progress = 750 technology = investment_banks } }
-		else_if = { limit = { var:pf_slot_society = flag:jazz_blues } add_technology_progress = { progress = 750 technology = jazz_blues } }
 		else_if = { limit = { var:pf_slot_society = flag:joint_stock_companies } add_technology_progress = { progress = 750 technology = joint_stock_companies } }
-		else_if = { limit = { var:pf_slot_society = flag:keynesian_economics } add_technology_progress = { progress = 750 technology = keynesian_economics } }
 		else_if = { limit = { var:pf_slot_society = flag:labor_movement } add_technology_progress = { progress = 750 technology = labor_movement } }
 		else_if = { limit = { var:pf_slot_society = flag:law_enforcement } add_technology_progress = { progress = 750 technology = law_enforcement } }
-		else_if = { limit = { var:pf_slot_society = flag:machine_learning } add_technology_progress = { progress = 750 technology = machine_learning } }
 		else_if = { limit = { var:pf_slot_society = flag:macroeconomics } add_technology_progress = { progress = 750 technology = macroeconomics } }
 		else_if = { limit = { var:pf_slot_society = flag:malaria_prevention } add_technology_progress = { progress = 750 technology = malaria_prevention } }
-		else_if = { limit = { var:pf_slot_society = flag:market_studies } add_technology_progress = { progress = 750 technology = market_studies } }
 		else_if = { limit = { var:pf_slot_society = flag:mass_communication } add_technology_progress = { progress = 750 technology = mass_communication } }
-		else_if = { limit = { var:pf_slot_society = flag:mass_entertainment } add_technology_progress = { progress = 750 technology = mass_entertainment } }
 		else_if = { limit = { var:pf_slot_society = flag:mass_propaganda } add_technology_progress = { progress = 750 technology = mass_propaganda } }
 		else_if = { limit = { var:pf_slot_society = flag:mass_surveillance } add_technology_progress = { progress = 750 technology = mass_surveillance } }
-		else_if = { limit = { var:pf_slot_society = flag:math_finance } add_technology_progress = { progress = 750 technology = math_finance } }
 		else_if = { limit = { var:pf_slot_society = flag:medical_degrees } add_technology_progress = { progress = 750 technology = medical_degrees } }
-		else_if = { limit = { var:pf_slot_society = flag:modern_city_transport } add_technology_progress = { progress = 750 technology = modern_city_transport } }
 		else_if = { limit = { var:pf_slot_society = flag:modern_financial_instruments } add_technology_progress = { progress = 750 technology = modern_financial_instruments } }
 		else_if = { limit = { var:pf_slot_society = flag:modern_sewerage } add_technology_progress = { progress = 750 technology = modern_sewerage } }
-		else_if = { limit = { var:pf_slot_society = flag:modern_statistics } add_technology_progress = { progress = 750 technology = modern_statistics } }
-		else_if = { limit = { var:pf_slot_society = flag:modern_urban_planning } add_technology_progress = { progress = 750 technology = modern_urban_planning } }
-		else_if = { limit = { var:pf_slot_society = flag:molecular_biology } add_technology_progress = { progress = 750 technology = molecular_biology } }
-		else_if = { limit = { var:pf_slot_society = flag:mri_development } add_technology_progress = { progress = 750 technology = mri_development } }
 		else_if = { limit = { var:pf_slot_society = flag:multilateral_alliances } add_technology_progress = { progress = 750 technology = multilateral_alliances } }
-		else_if = { limit = { var:pf_slot_society = flag:multinational_corporations } add_technology_progress = { progress = 750 technology = multinational_corporations } }
 		else_if = { limit = { var:pf_slot_society = flag:mutual_funds } add_technology_progress = { progress = 750 technology = mutual_funds } }
 		else_if = { limit = { var:pf_slot_society = flag:nationalism } add_technology_progress = { progress = 750 technology = nationalism } }
-		else_if = { limit = { var:pf_slot_society = flag:neo_feminism } add_technology_progress = { progress = 750 technology = neo_feminism } }
-		else_if = { limit = { var:pf_slot_society = flag:neoimperialism } add_technology_progress = { progress = 750 technology = neoimperialism } }
-		else_if = { limit = { var:pf_slot_society = flag:neoliberism } add_technology_progress = { progress = 750 technology = neoliberism } }
-		else_if = { limit = { var:pf_slot_society = flag:networking_protocols } add_technology_progress = { progress = 750 technology = networking_protocols } }
-		else_if = { limit = { var:pf_slot_society = flag:neuroscience } add_technology_progress = { progress = 750 technology = neuroscience } }
-		else_if = { limit = { var:pf_slot_society = flag:operating_systems } add_technology_progress = { progress = 750 technology = operating_systems } }
 		else_if = { limit = { var:pf_slot_society = flag:organized_sports } add_technology_progress = { progress = 750 technology = organized_sports } }
 		else_if = { limit = { var:pf_slot_society = flag:pan-nationalism } add_technology_progress = { progress = 750 technology = pan-nationalism } }
-		else_if = { limit = { var:pf_slot_society = flag:panum_antitoxins_tech } add_technology_progress = { progress = 750 technology = panum_antitoxins_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:panum_vaccination_tech } add_technology_progress = { progress = 750 technology = panum_vaccination_tech } }
 		else_if = { limit = { var:pf_slot_society = flag:paved_roads } add_technology_progress = { progress = 750 technology = paved_roads } }
-		else_if = { limit = { var:pf_slot_society = flag:penicillin } add_technology_progress = { progress = 750 technology = penicillin } }
 		else_if = { limit = { var:pf_slot_society = flag:pharmaceuticals } add_technology_progress = { progress = 750 technology = pharmaceuticals } }
 		else_if = { limit = { var:pf_slot_society = flag:philosophical_pragmatism } add_technology_progress = { progress = 750 technology = philosophical_pragmatism } }
 		else_if = { limit = { var:pf_slot_society = flag:political_agitation } add_technology_progress = { progress = 750 technology = political_agitation } }
-		else_if = { limit = { var:pf_slot_society = flag:pop_art } add_technology_progress = { progress = 750 technology = pop_art } }
 		else_if = { limit = { var:pf_slot_society = flag:postal_savings } add_technology_progress = { progress = 750 technology = postal_savings } }
-		else_if = { limit = { var:pf_slot_society = flag:prefabricated_concrete_buildings } add_technology_progress = { progress = 750 technology = prefabricated_concrete_buildings } }
 		else_if = { limit = { var:pf_slot_society = flag:psychiatry } add_technology_progress = { progress = 750 technology = psychiatry } }
 		else_if = { limit = { var:pf_slot_society = flag:psychoanalysis } add_technology_progress = { progress = 750 technology = psychoanalysis } }
 		else_if = { limit = { var:pf_slot_society = flag:quinine } add_technology_progress = { progress = 750 technology = quinine } }
 		else_if = { limit = { var:pf_slot_society = flag:rationalism } add_technology_progress = { progress = 750 technology = rationalism } }
 		else_if = { limit = { var:pf_slot_society = flag:realism } add_technology_progress = { progress = 750 technology = realism } }
-		else_if = { limit = { var:pf_slot_society = flag:right_wing_populism } add_technology_progress = { progress = 750 technology = right_wing_populism } }
-		else_if = { limit = { var:pf_slot_society = flag:rock_and_roll } add_technology_progress = { progress = 750 technology = rock_and_roll } }
 		else_if = { limit = { var:pf_slot_society = flag:romanticism } add_technology_progress = { progress = 750 technology = romanticism } }
-		else_if = { limit = { var:pf_slot_society = flag:secure_market_transactions } add_technology_progress = { progress = 750 technology = secure_market_transactions } }
-		else_if = { limit = { var:pf_slot_society = flag:silent_cinema } add_technology_progress = { progress = 750 technology = silent_cinema } }
-		else_if = { limit = { var:pf_slot_society = flag:social_media } add_technology_progress = { progress = 750 technology = social_media } }
-		else_if = { limit = { var:pf_slot_society = flag:socialdemocracy } add_technology_progress = { progress = 750 technology = socialdemocracy } }
 		else_if = { limit = { var:pf_slot_society = flag:socialism } add_technology_progress = { progress = 750 technology = socialism } }
-		else_if = { limit = { var:pf_slot_society = flag:software_development_paradigms } add_technology_progress = { progress = 750 technology = software_development_paradigms } }
-		else_if = { limit = { var:pf_slot_society = flag:software_tech } add_technology_progress = { progress = 750 technology = software_tech } }
 		else_if = { limit = { var:pf_slot_society = flag:steel_frame_buildings } add_technology_progress = { progress = 750 technology = steel_frame_buildings } }
 		else_if = { limit = { var:pf_slot_society = flag:stock_exchange } add_technology_progress = { progress = 750 technology = stock_exchange } }
-		else_if = { limit = { var:pf_slot_society = flag:targeted_immunotherapy } add_technology_progress = { progress = 750 technology = targeted_immunotherapy } }
 		else_if = { limit = { var:pf_slot_society = flag:tech_bureaucracy } add_technology_progress = { progress = 750 technology = tech_bureaucracy } }
-		else_if = { limit = { var:pf_slot_society = flag:telecommunications } add_technology_progress = { progress = 750 technology = telecommunications } }
-		else_if = { limit = { var:pf_slot_society = flag:theiler_microbiology_tech } add_technology_progress = { progress = 750 technology = theiler_microbiology_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:transnational_activism } add_technology_progress = { progress = 750 technology = transnational_activism } }
 		else_if = { limit = { var:pf_slot_society = flag:urban_planning } add_technology_progress = { progress = 750 technology = urban_planning } }
-		else_if = { limit = { var:pf_slot_society = flag:urban_sustainability } add_technology_progress = { progress = 750 technology = urban_sustainability } }
 		else_if = { limit = { var:pf_slot_society = flag:urbanization } add_technology_progress = { progress = 750 technology = urbanization } }
-		else_if = { limit = { var:pf_slot_society = flag:vaccination_campaigns } add_technology_progress = { progress = 750 technology = vaccination_campaigns } }
-		else_if = { limit = { var:pf_slot_society = flag:videogames } add_technology_progress = { progress = 750 technology = videogames } }
-		else_if = { limit = { var:pf_slot_society = flag:vikelas_international_sports_tech } add_technology_progress = { progress = 750 technology = vikelas_international_sports_tech } }
-		else_if = { limit = { var:pf_slot_society = flag:virtual_reality } add_technology_progress = { progress = 750 technology = virtual_reality } }
+		else_if = { limit = { var:pf_slot_society = flag:zeppelins } add_technology_progress = { progress = 750 technology = zeppelins } }
 	}
 }
 

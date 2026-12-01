@@ -1,0 +1,42 @@
+﻿# Erste Einstufung eines Landes
+pf_dev_init = {
+	if = {
+		limit = { NOT = { has_variable = pf_dev_level } }
+		if = { limit = { pf_gdp_per_head < 0.6 } set_variable = { name = pf_dev_level value = 0 } }
+		else_if = { limit = { pf_gdp_per_head < 1.1 } set_variable = { name = pf_dev_level value = 1 } }
+		else_if = { limit = { pf_gdp_per_head < 2.2 } set_variable = { name = pf_dev_level value = 2 } }
+		else_if = { limit = { pf_gdp_per_head < 4.4 } set_variable = { name = pf_dev_level value = 3 } }
+		else_if = { limit = { pf_gdp_per_head < 6.6 } set_variable = { name = pf_dev_level value = 4 } }
+		else_if = { limit = { pf_gdp_per_head < 11 } set_variable = { name = pf_dev_level value = 5 } }
+		else_if = { limit = { pf_gdp_per_head < 19 } set_variable = { name = pf_dev_level value = 6 } }
+		else_if = { limit = { pf_gdp_per_head < 29 } set_variable = { name = pf_dev_level value = 7 } }
+		else = { set_variable = { name = pf_dev_level value = 8 } }
+		pf_dev_apply = yes
+	}
+}
+
+# Hoechstens eine Stufe pro Jahr
+pf_dev_step = {
+	if = {
+		limit = { NOT = { has_variable = pf_dev_level } }
+		pf_dev_init = yes
+	}
+	else_if = {
+		limit = { pf_gdp_per_head > pf_dev_up }
+		change_variable = { name = pf_dev_level add = 1 }
+		pf_dev_apply = yes
+	}
+	else_if = {
+		limit = { pf_gdp_per_head < pf_dev_down }
+		change_variable = { name = pf_dev_level subtract = 1 }
+		pf_dev_apply = yes
+	}
+}
+
+pf_dev_apply = {
+	if = { limit = { has_modifier = pf_development } remove_modifier = pf_development }
+	if = {
+		limit = { var:pf_dev_level > 0 }
+		add_modifier = { name = pf_development multiplier = var:pf_dev_level }
+	}
+}

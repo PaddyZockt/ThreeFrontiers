@@ -14,10 +14,18 @@ import shutil
 import sys
 
 RELEASE = "--release" in sys.argv
+# "--basis" baut die Fassung ohne Tech & Res; "--out=ORDNER" lenkt die Ausgabe um (siehe build_variants.py)
+VANILLA = "--basis" in sys.argv
+CUSTOM_OUT = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), None)
+EVENT_ICON = "gfx/interface/icons/event_icons/event_newspaper.dds"  # aus dem Grundspiel, in beiden Fassungen
 VERSION = "1.0.2"  # Patchnotes: release/patchnotes_<Version>.txt
 OUT = os.path.expanduser(r"~\Documents\Paradox Interactive\Victoria 3\mod" + "\\"
                          + ("ThreeFrontiers" if RELEASE else "Parallelforschung"))
-if RELEASE:
+if CUSTOM_OUT:
+    OUT = CUSTOM_OUT
+elif RELEASE:
+    sys.exit("Upload-Ordner nur noch ueber tools/build_variants.py --release bauen")
+if RELEASE and not CUSTOM_OUT:
     # Nur im Upload-Ordner: alte erzeugte Dateien vollstaendig ersetzen
     assert os.path.basename(OUT) == "ThreeFrontiers"
     for folder in (".metadata", "common", "events", "gui", "localization"):
@@ -25,6 +33,8 @@ if RELEASE:
 
 # Reihenfolge wie im Playset
 SOURCES = [GAME, WORKSHOP + r"\3385002128", WORKSHOP + r"\3472248460", WORKSHOP + r"\3227982912"]
+if VANILLA:
+    SOURCES = [GAME, WORKSHOP + r"\3385002128"]
 CATEGORIES = ["production", "military", "society"]
 
 SIDE_SHARE = 0.25          # Anteil der Innovation je Nebenslot
@@ -75,6 +85,7 @@ def load_techs():
 
 
 def write(relative, content):
+    content = content.replace("@EVENT_ICON@", EVENT_ICON)
     if relative.endswith((".txt", ".gui", ".yml")):
         code = strip_comments(content) if not relative.endswith(".yml") else ""
         code = re.sub(r'"[^"\n]*"', '""', code)
@@ -263,7 +274,7 @@ write("common/alert_types/pf_alerts.txt", """pf_free_slot_alert = {
 }
 """)
 
-effects.append("pf_month = {\n\tpf_set_main = yes\n\tpf_cleanup_all = yes\n" +
+effects.append("pf_month = {\n\tpf_dev_init = yes\n\tpf_set_main = yes\n\tpf_cleanup_all = yes\n" +
                "\tif = { limit = { has_variable = pf_budget } pf_budget_apply = yes }\n" +
                "\tif = {\n\t\tlimit = { is_ai = yes is_researching_technology = any }\n" +
                "".join(f"\t\tpf_ai_pick_{c} = yes\n" for c in CATEGORIES) +
@@ -796,10 +807,70 @@ write("common/laws/zz_pf_education.txt", "\n".join(
     f"INJECT:{law} = {{\n\tinstitution_modifier = {{\n\t\tcountry_pf_side_slot_add = {value}\n\t}}\n}}\n"
     for law, value in SCHOOL_BONUS.items()))
 
-# Entwicklungsstufe aus Tech & Res: +0,5 Punkte je Stufe
-write("common/static_modifiers/zz_pf_development.txt", "\n".join(
-    f"INJECT:dev_{level}_country = {{\n\tcountry_pf_side_slot_add = {level * 0.005:.3f}\n}}\n"
-    for level in range(1, 9)))
+# Eigener Entwicklungsbonus nach BIP pro Kopf, Stufe 0 bis 8 (+0,5 Punkte je Stufe).
+# Schwellen und Regeln wie das Entwicklungssystem von Tech & Res, aber unabhaengig davon berechnet.
+DEV_UP = [0.7, 1.3, 2.5, 4.8, 7, 11.8, 19.8, 29.8]    # Aufstieg aus Stufe 0..7: BIP pro Kopf darueber
+DEV_DOWN = [0.6, 1.1, 2.2, 4.4, 6.6, 11, 19, 29]      # Abstieg aus Stufe 1..8: darunter; auch Startstufe
+
+
+def dev_chain(values):
+    out = [f"\tvalue = {values[0][1]}"]
+    for index, (level, value) in enumerate(values[1:]):
+        word = "if" if index == 0 else "else_if"
+        out.append(f"\t{word} = {{ limit = {{ var:pf_dev_level = {level} }} value = {value} }}")
+    return "\n".join(out)
+
+
+write("common/script_values/pf_development_values.txt",
+      "pf_gdp_per_head = {\n\tvalue = gdp\n\tdivide = { value = total_population min = 1 }\n}\n\n"
+      # Stufe 8 kann nicht steigen, Stufe 0 nicht fallen
+      + "pf_dev_up = {\n" + dev_chain([(8, 1000000)] + list(enumerate(DEV_UP))) + "\n}\n\n"
+      + "pf_dev_down = {\n" + dev_chain([(0, -1)] + [(n + 1, v) for n, v in enumerate(DEV_DOWN)]) + "\n}\n")
+start = "\n".join(
+    f"\t\t{'if' if n == 0 else 'else_if'} = {{ limit = {{ pf_gdp_per_head < {v} }} "
+    f"set_variable = {{ name = pf_dev_level value = {n} }} }}" for n, v in enumerate(DEV_DOWN))
+write("common/scripted_effects/pf_development_effects.txt", f"""# Erste Einstufung eines Landes
+pf_dev_init = {{
+	if = {{
+		limit = {{ NOT = {{ has_variable = pf_dev_level }} }}
+{start}
+		else = {{ set_variable = {{ name = pf_dev_level value = 8 }} }}
+		pf_dev_apply = yes
+	}}
+}}
+
+# Hoechstens eine Stufe pro Jahr
+pf_dev_step = {{
+	if = {{
+		limit = {{ NOT = {{ has_variable = pf_dev_level }} }}
+		pf_dev_init = yes
+	}}
+	else_if = {{
+		limit = {{ pf_gdp_per_head > pf_dev_up }}
+		change_variable = {{ name = pf_dev_level add = 1 }}
+		pf_dev_apply = yes
+	}}
+	else_if = {{
+		limit = {{ pf_gdp_per_head < pf_dev_down }}
+		change_variable = {{ name = pf_dev_level subtract = 1 }}
+		pf_dev_apply = yes
+	}}
+}}
+
+pf_dev_apply = {{
+	if = {{ limit = {{ has_modifier = pf_development }} remove_modifier = pf_development }}
+	if = {{
+		limit = {{ var:pf_dev_level > 0 }}
+		add_modifier = {{ name = pf_development multiplier = var:pf_dev_level }}
+	}}
+}}
+""")
+write("common/static_modifiers/pf_development_modifiers.txt",
+      "pf_development = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds\n"
+      "\tcountry_pf_side_slot_add = 0.005\n}\n")
+write("common/on_actions/pf_development_on_actions.txt",
+      "on_yearly_pulse_country = {\n\ton_actions = { pf_development_yearly }\n}\n\n"
+      "pf_development_yearly = {\n\teffect = { pf_dev_step = yes }\n}\n")
 
 # Forschungsetat: Stufe -> (Bonus, Anteil am BIP pro Jahr)
 BUDGET = {1: (0.01, 0.001), 2: (0.02, 0.0025), 3: (0.03, 0.0045), 4: (0.05, 0.007)}
@@ -1110,7 +1181,7 @@ pf_welcome.1 = {
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
-	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+	icon = "@EVENT_ICON@"
 
 	title = pf_welcome.1.t
 	desc = pf_welcome.1.d
@@ -1156,6 +1227,10 @@ for language, level_names in names.items():
         "country_pf_side_slot_add_desc": ("Zusätzlicher Anteil deiner Innovation, den jeder Nebenslot erhält."
                                           if german else "Extra share of your innovation each side slot receives."),
         "pf_budget_cost": "Forschungsetat" if german else "Research budget",
+        "pf_development": "Forschung nach Entwicklungsstand" if german else "Research by development level",
+        "pf_development_desc": ("Höheres BIP pro Kopf bringt mehr für jeden Nebenslot. Höchstens eine Stufe pro Jahr."
+                                if german else
+                                "Higher GDP per capita gives every side slot more. At most one level per year."),
         "PF_BUDGET_TITLE": "Forschungsetat" if german else "Research budget",
         "PF_BUDGET_CURRENT": "[GetPlayer.GetCustom('pf_budget_line')]",
         "PF_WINDOW_SUMMARY": (
@@ -1231,7 +1306,7 @@ pf_budget_events.1 = {
 	}
 
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
-	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+	icon = "@EVENT_ICON@"
 
 	title = pf_budget_events.1.t
 	desc = pf_budget_events.1.d
@@ -1391,9 +1466,10 @@ write("common/static_modifiers/pf_event_modifiers.txt", "\n".join(
     + "".join(f"\t{k} = {number(v)}\n" for k, v in effects.items()) + "}\n"
     for name, (good, effects, _, _) in EV_MODS.items()))
 
+# Kosten der Ereignisse: Wochen des hoechsten Etats (Stufe 4), gemessen am BIP
 write("common/script_values/pf_event_values.txt", "".join(
-    f"pf_ev_cost_{name} = {{\n\tvalue = gdp\n\tmultiply = -{share}\n}}\n\n"
-    for name, share in (("small", 0.002), ("medium", 0.005), ("large", 0.01))))
+    f"# {weeks} Wochen des hoechsten Etats\npf_ev_cost_{name} = {{\n\tvalue = gdp\n\tmultiply = -{BUDGET[4][1] / 52 * weeks:.9f}\n}}\n\n"
+    for name, weeks in (("small", 3), ("medium", 6), ("large", 12))))
 
 BOOST = 750
 boosts = []
@@ -1548,7 +1624,7 @@ for n, (_, _, video, options, _, _) in EVENTS.items():
     events += (f"\npf_research.{n} = {{\n\ttype = country_event\n\tplacement = ROOT\n\n"
                f"\tevent_image = {{\n\t\tvideo = \"{video}\"\n\t}}\n\n"
                "\ton_created_soundeffect = \"event:/SFX/UI/Alerts/event_appear\"\n"
-               "\ticon = \"gfx/interface/icons/event_icons/dlc_tech_res.dds\"\n\n"
+               f"\ticon = \"{EVENT_ICON}\"\n\n"
                f"\ttitle = pf_research.{n}.t\n\tdesc = pf_research.{n}.d\n\n\tduration = 3\n\n"
                + "".join(with_default(options)) + "}\n")
 write("events/pf_research_events.txt", events)
@@ -1650,7 +1726,7 @@ write(".metadata/metadata.json", json.dumps({
     "supported_game_version": "1.15.*",
     "short_description": "Research on the side: extra slots per tech category, a research budget and events.",
     "tags": ["Technologies", "Gameplay"],
-    "relationships": [{
+    "relationships": [r for r in [{
         "rel_type": "dependency",
         "id": "com.github.Victoria-3-Modding-Co-op.Community-Mod-Framework",
         "display_name": "Community Mod Framework",
@@ -1662,7 +1738,7 @@ write(".metadata/metadata.json", json.dumps({
         "display_name": "[1.15] Tech & Res",
         "resource_type": "mod",
         "version": "1.*",
-    }],
+    }] if not (VANILLA and r["id"] == "tech.res")],
     "game_custom_data": {"multiplayer_synchronized": True},
 }, indent=2))
 
