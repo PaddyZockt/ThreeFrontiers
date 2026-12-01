@@ -7,7 +7,7 @@ A Victoria 3 mod: research on more than one front. While your main research runs
 **[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809)**  
 **[Add-on for Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867)** (needed only if you play with Tech & Res)
 
-Made for Victoria 3 1.15. Requires [Community Mod Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128). [Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460) is optional and supported by the add-on "Three Frontiers - Tech & Res" (load order: CMF, Tech & Res, Three Frontiers, add-on). Multiplayer testing is still ongoing.
+Made for Victoria 3 1.15. Requires [Community Mod Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128). [Tech & Res](https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460) is optional and supported by the add-on "Three Frontiers - Tech & Res" (load order: CMF, Tech & Res, Three Frontiers, add-on). Tested in multiplayer by two players; see the Workshop page for notes on desyncs.
 
 ## Repository layout
 

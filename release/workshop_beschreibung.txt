@@ -38,7 +38,7 @@ Made for Victoria 3 1.15.
 [*]Mods that change the technology cards in the tech tree or the tooltip of the Technology button may conflict.
 [*]Mods that fully replace the three school laws can remove the related bonus.
 [*]The technology list is generated from the game. Technologies added by other mods do not appear in the side slots (Tech & Res is covered by the add-on).
-[*]Designed with multiplayer in mind. [b]Multiplayer testing is still ongoing.[/b] All players need the same mod versions and load order.
+[*]Designed with multiplayer in mind and tested by two players over several sessions. Desyncs did occur, but none could be traced to this mod, and the mod itself reported no errors. All players need the same mod versions and load order.
 [*]Thousands of extra calculations for the AI cost a little game speed.
 [/list]
 
@@ -93,7 +93,7 @@ Für Victoria 3 1.15.
 [*]Mods, die die Forschungskarten oder den Tooltip der Schaltfläche „Technik“ ändern, können kollidieren.
 [*]Mods, die die drei Schulgesetze komplett ersetzen, können den zugehörigen Bonus entfernen.
 [*]Die Technologieliste wird aus dem Spiel erzeugt. Technologien aus anderen Mods erscheinen nicht in den Nebenslots (Tech & Res deckt der Zusatz ab).
-[*]Für Multiplayer entworfen. [b]Die Multiplayer-Tests laufen noch.[/b] Alle brauchen dieselben Versionen und dieselbe Ladereihenfolge.
+[*]Für Multiplayer entworfen und von zwei Spielern über mehrere Runden getestet. Es gab Desyncs, doch keiner ließ sich auf diese Mod zurückführen, und die Mod selbst meldete keine Fehler. Alle brauchen dieselben Versionen und dieselbe Ladereihenfolge.
 [*]Die zusätzlichen Berechnungen für die KI kosten etwas Spielgeschwindigkeit.
 [/list]
 
