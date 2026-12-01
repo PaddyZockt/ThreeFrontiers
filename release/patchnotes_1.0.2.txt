@@ -1,0 +1,11 @@
+[b]1.0.2[/b]
+[list]
+[*]The mod is now listed as "[1.15] Three Frontiers", so you can see which game version it is made for.
+[*]No changes to gameplay.
+[/list]
+
+[b]1.0.2 (Deutsch)[/b]
+[list]
+[*]Die Mod heißt jetzt „[1.15] Three Frontiers“. So sieht man, für welche Spielversion sie gemacht ist.
+[*]Am Spiel selbst ändert sich nichts.
+[/list]

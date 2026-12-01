@@ -1,0 +1,12 @@
+﻿pf_budget_costs = {
+	default = pf_budget_costs_full
+
+	pf_budget_costs_full = {
+	}
+
+	pf_budget_costs_ai_half = {
+	}
+
+	pf_budget_costs_all_half = {
+	}
+}

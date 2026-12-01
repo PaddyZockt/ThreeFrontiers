@@ -1,0 +1,5 @@
+﻿GLOBAL = {
+	every_country = {
+		set_variable = pf_welcomed trigger_event = { id = pf_welcome.1 }
+	}
+}

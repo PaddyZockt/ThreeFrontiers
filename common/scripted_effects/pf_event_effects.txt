@@ -1,0 +1,65 @@
+﻿pf_pick_research_event = {
+	random_list = {
+		10 = {
+			trigger = { pf_event_1_possible = yes }
+			set_variable = pf_event_done_1
+			trigger_event = { id = pf_research.1 }
+		}
+		10 = {
+			trigger = { pf_event_2_possible = yes }
+			set_variable = pf_event_done_2
+			trigger_event = { id = pf_research.2 }
+		}
+		10 = {
+			trigger = { pf_event_3_possible = yes }
+			set_variable = pf_event_done_3
+			trigger_event = { id = pf_research.3 }
+		}
+		10 = {
+			trigger = { pf_event_4_possible = yes }
+			set_variable = pf_event_done_4
+			trigger_event = { id = pf_research.4 }
+		}
+		10 = {
+			trigger = { pf_event_5_possible = yes }
+			set_variable = pf_event_done_5
+			trigger_event = { id = pf_research.5 }
+		}
+		10 = {
+			trigger = { pf_event_6_possible = yes }
+			set_variable = pf_event_done_6
+			trigger_event = { id = pf_research.6 }
+		}
+		3 = {
+			trigger = { pf_event_7_possible = yes }
+			set_variable = pf_event_done_7
+			trigger_event = { id = pf_research.7 }
+		}
+	}
+}
+
+pf_research_event_year = {
+	if = {
+		limit = { NOT = { has_variable = pf_event_started } }
+		set_variable = pf_event_started
+		random_list = {
+				1 = { set_variable = { name = pf_event_pause days = 730 } }
+				1 = { set_variable = { name = pf_event_pause days = 1095 } }
+				1 = { set_variable = { name = pf_event_pause days = 1460 } }
+			}
+	}
+	else_if = {
+		limit = { NOT = { has_variable = pf_event_pause } pf_any_event_possible = yes }
+		random_list = {
+			60 = {
+				pf_pick_research_event = yes
+				random_list = {
+				1 = { set_variable = { name = pf_event_pause days = 1825 } }
+				1 = { set_variable = { name = pf_event_pause days = 2190 } }
+				1 = { set_variable = { name = pf_event_pause days = 2555 } }
+			}
+			}
+			40 = { }
+		}
+	}
+}

@@ -1,0 +1,8 @@
+﻿on_monthly_pulse_country = {
+	on_actions = { pf_show_welcome }
+}
+
+pf_show_welcome = {
+	trigger = { is_ai = no NOT = { has_variable = pf_welcomed } }
+	effect = { set_variable = pf_welcomed trigger_event = { id = pf_welcome.1 } }
+}

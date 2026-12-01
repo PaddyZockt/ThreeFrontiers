@@ -1,0 +1,306 @@
+﻿namespace = pf_research
+
+pf_research.1 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "unspecific_politicians_arguing"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+
+	title = pf_research.1.t
+	desc = pf_research.1.d
+
+	duration = 3
+
+	option = {
+		name = pf_research.1.a
+		trigger = { NOT = { has_law_or_variant = law_type:law_state_religion } }
+		add_modifier = { name = pf_ev_curriculum_reform days = 1460 }
+		ai_chance = {
+			base = 50
+		}
+	}
+	option = {
+		name = pf_research.1.b
+		trigger = { has_law_or_variant = law_type:law_state_religion }
+		add_modifier = { name = pf_ev_curriculum_reform_church days = 1460 }
+		ai_chance = {
+			base = 25
+		}
+	}
+	option = {
+		name = pf_research.1.c
+		default_option = yes
+		add_modifier = { name = pf_ev_curriculum_old days = 1095 }
+		ai_chance = {
+			base = 30
+		}
+	}
+	option = {
+		name = pf_research.1.e
+		trigger = { has_law_or_variant = law_type:law_public_schools }
+		add_treasury = pf_ev_cost_medium
+		add_modifier = { name = pf_ev_curriculum_state days = 1825 }
+		ai_chance = {
+			base = 30
+			modifier = { trigger = { OR = { taking_loans = yes in_default = yes } } add = -30 }
+		}
+	}
+}
+
+pf_research.2 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "europenorthamerica_political_extremism"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+
+	title = pf_research.2.t
+	desc = pf_research.2.d
+
+	duration = 3
+
+	option = {
+		name = pf_research.2.a
+		trigger = { NOT = { OR = { has_law_or_variant = law_type:law_censorship has_law_or_variant = law_type:law_outlawed_dissent } } }
+		add_modifier = { name = pf_ev_free_lab days = 1460 }
+		ai_chance = {
+			base = 40
+		}
+	}
+	option = {
+		name = pf_research.2.b
+		trigger = { OR = { has_law_or_variant = law_type:law_censorship has_law_or_variant = law_type:law_outlawed_dissent } }
+		add_modifier = { name = pf_ev_free_lab_censored days = 1460 }
+		ai_chance = {
+			base = 20
+		}
+	}
+	option = {
+		name = pf_research.2.c
+		default_option = yes
+		add_modifier = { name = pf_ev_controlled_lab days = 1095 }
+		ai_chance = {
+			base = 35
+		}
+	}
+	option = {
+		name = pf_research.2.e
+		trigger = { has_law_or_variant = law_type:law_protected_speech }
+		add_modifier = { name = pf_ev_open_debate days = 1460 }
+		ai_chance = {
+			base = 40
+		}
+	}
+}
+
+pf_research.3 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "unspecific_signed_contract"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+
+	title = pf_research.3.t
+	desc = pf_research.3.d
+
+	duration = 3
+
+	option = {
+		name = pf_research.3.a
+		add_treasury = pf_ev_cost_medium
+		add_modifier = { name = pf_ev_scholars_stay days = 1095 }
+		ai_chance = {
+			base = 50
+			modifier = { trigger = { OR = { taking_loans = yes in_default = yes } } add = -50 }
+		}
+	}
+	option = {
+		name = pf_research.3.c
+		default_option = yes
+		add_modifier = { name = pf_ev_brain_drain days = 1095 }
+		ai_chance = {
+			base = 40
+		}
+	}
+}
+
+pf_research.4 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "votp_monarch_holding_court"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+
+	title = pf_research.4.t
+	desc = pf_research.4.d
+
+	duration = 3
+
+	option = {
+		name = pf_research.4.a
+		trigger = { OR = { has_law_or_variant = law_type:law_monarchy has_law_or_variant = law_type:law_social_monarchy } }
+		add_treasury = pf_ev_cost_large
+		add_modifier = { name = pf_ev_royal_academy days = 1825 }
+		ai_chance = {
+			base = 50
+			modifier = { trigger = { OR = { taking_loans = yes in_default = yes } } add = -50 }
+		}
+	}
+	option = {
+		name = pf_research.4.b
+		trigger = { NOT = { OR = { has_law_or_variant = law_type:law_monarchy has_law_or_variant = law_type:law_social_monarchy } } }
+		add_treasury = pf_ev_cost_large
+		add_modifier = { name = pf_ev_civic_foundation days = 1825 }
+		ai_chance = {
+			base = 50
+			modifier = { trigger = { OR = { taking_loans = yes in_default = yes } } add = -50 }
+		}
+	}
+	option = {
+		name = pf_research.4.c
+		default_option = yes
+		add_modifier = { name = pf_ev_academy_declined days = 1095 }
+		ai_chance = {
+			base = 40
+		}
+	}
+}
+
+pf_research.5 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "europenorthamerica_capitalists_meeting"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+
+	title = pf_research.5.t
+	desc = pf_research.5.d
+
+	duration = 3
+
+	option = {
+		name = pf_research.5.a
+		trigger = { NOT = { has_law_or_variant = law_type:law_command_economy } }
+		add_modifier = { name = pf_ev_sponsors days = 1460 }
+		ai_chance = {
+			base = 50
+		}
+	}
+	option = {
+		name = pf_research.5.b
+		trigger = { has_law_or_variant = law_type:law_command_economy }
+		add_treasury = pf_ev_cost_medium
+		add_modifier = { name = pf_ev_state_program days = 1460 }
+		ai_chance = {
+			base = 50
+			modifier = { trigger = { OR = { taking_loans = yes in_default = yes } } add = -50 }
+		}
+	}
+	option = {
+		name = pf_research.5.c
+		default_option = yes
+		add_modifier = { name = pf_ev_sponsors_refused days = 1095 }
+		ai_chance = {
+			base = 30
+		}
+	}
+}
+
+pf_research.6 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "unspecific_ruler_speaking_to_people"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+
+	title = pf_research.6.t
+	desc = pf_research.6.d
+
+	duration = 3
+
+	option = {
+		name = pf_research.6.a
+		add_modifier = { name = pf_ev_drafted days = 730 }
+		ai_chance = {
+			base = 40
+		}
+	}
+	option = {
+		name = pf_research.6.c
+		default_option = yes
+		add_modifier = { name = pf_ev_spared days = 730 }
+		ai_chance = {
+			base = 40
+		}
+	}
+}
+
+pf_research.7 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "europenorthamerica_gold_prospectors"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/dlc_tech_res.dds"
+
+	title = pf_research.7.t
+	desc = pf_research.7.d
+
+	duration = 3
+
+	option = {
+		name = pf_research.7.a
+		add_treasury = pf_ev_cost_small
+		custom_tooltip = PF_BOOST_TT
+		hidden_effect = { trigger_event = { on_action = pf_boost_now } }
+		ai_chance = {
+			base = 50
+			modifier = { trigger = { OR = { taking_loans = yes in_default = yes } } add = -50 }
+		}
+	}
+	option = {
+		name = pf_research.7.b
+		default_option = yes
+		add_treasury = pf_ev_cost_small
+		add_modifier = { name = pf_ev_lasting_find days = 2920 }
+		ai_chance = {
+			base = 50
+			modifier = { trigger = { OR = { taking_loans = yes in_default = yes } } add = -50 }
+		}
+	}
+	option = {
+		name = pf_research.7.c
+		trigger = { OR = { taking_loans = yes in_default = yes } }
+		ai_chance = {
+			base = 10
+		}
+	}
+}

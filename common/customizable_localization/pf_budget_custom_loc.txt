@@ -1,0 +1,23 @@
+﻿pf_budget_line = {
+	type = country
+	text = {
+		trigger = { NOT = { has_variable = pf_budget } }
+		localization_key = PF_BUDGET_LINE_0
+	}
+	text = {
+		trigger = { has_variable = pf_budget var:pf_budget = 1 }
+		localization_key = PF_BUDGET_LINE_1
+	}
+	text = {
+		trigger = { has_variable = pf_budget var:pf_budget = 2 }
+		localization_key = PF_BUDGET_LINE_2
+	}
+	text = {
+		trigger = { has_variable = pf_budget var:pf_budget = 3 }
+		localization_key = PF_BUDGET_LINE_3
+	}
+	text = {
+		trigger = { has_variable = pf_budget var:pf_budget = 4 }
+		localization_key = PF_BUDGET_LINE_4
+	}
+}

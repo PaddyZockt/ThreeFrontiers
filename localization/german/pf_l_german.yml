@@ -1,0 +1,9 @@
+﻿l_german:
+ PF_SELECT: "Nebenslot"
+ PF_SELECT_TT: "Diese Technologie nebenbei erforschen. Je Kategorie hast du einen Nebenslot.\nJede Woche bekommt sie 25 % deiner Innovation, mit Boni oder Abzügen mehr oder weniger. Jeder laufende Nebenslot bremst deine Hauptforschung um 15 % und senkt die Technologieverbreitung in seiner Kategorie."
+ PF_SELECTED_TT: "Liegt in deinem Nebenslot. Klick, um sie zu entfernen.\nDer Slot wartet, solange deine Hauptforschung in derselben Kategorie läuft oder du gar nichts erforschst."
+ pf_main_penalty_1: "Three Frontiers: ein Nebenslot"
+ pf_main_penalty_2: "Three Frontiers: zwei Nebenslots"
+ pf_spread_production: "Nebenslot Produktion"
+ pf_spread_military: "Nebenslot Militär"
+ pf_spread_society: "Nebenslot Gesellschaft"

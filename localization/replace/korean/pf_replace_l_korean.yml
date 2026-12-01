@@ -1,0 +1,3 @@
+﻿l_korean:
+ RESEARCHING: "현재 [GetPlayer.GetName](은)는 #variable [Technology.GetName] 연구 중#!\n진행도: $TECHNOLOGY_PROGRESS_WITH_GAIN_AND_TIME_LEFT$\n\n$PF_SLOT_INFO$"
+ NOT_RESEARCHING: "[GetPlayer.GetName](은)는 연구 중인 항목이 없음\n\n$PF_SLOT_INFO$"

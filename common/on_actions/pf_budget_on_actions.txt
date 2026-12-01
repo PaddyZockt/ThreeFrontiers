@@ -1,0 +1,8 @@
+﻿on_half_yearly_pulse_country = {
+	on_actions = { pf_ai_budget_pulse }
+}
+
+pf_ai_budget_pulse = {
+	trigger = { is_ai = yes is_researching_technology = any }
+	effect = { pf_ai_budget = yes }
+}

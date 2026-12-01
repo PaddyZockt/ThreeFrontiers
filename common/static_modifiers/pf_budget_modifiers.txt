@@ -1,0 +1,24 @@
+﻿pf_budget_1 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.01
+}
+
+pf_budget_2 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.02
+}
+
+pf_budget_3 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.03
+}
+
+pf_budget_4 = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.05
+}
+
+pf_budget_cost = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_negative.dds
+	country_expenses_add = 1
+}

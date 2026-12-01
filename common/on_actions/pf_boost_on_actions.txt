@@ -1,0 +1,3 @@
+﻿pf_boost_now = {
+	effect = { pf_boost_progress = yes }
+}

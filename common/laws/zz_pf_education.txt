@@ -1,0 +1,17 @@
+﻿INJECT:law_religious_schools = {
+	institution_modifier = {
+		country_pf_side_slot_add = 0.005
+	}
+}
+
+INJECT:law_private_schools = {
+	institution_modifier = {
+		country_pf_side_slot_add = 0.0075
+	}
+}
+
+INJECT:law_public_schools = {
+	institution_modifier = {
+		country_pf_side_slot_add = 0.01
+	}
+}

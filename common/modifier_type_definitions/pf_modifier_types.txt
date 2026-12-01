@@ -1,0 +1,7 @@
+﻿country_pf_side_slot_add = {
+	script_only = yes
+	decimals = 2
+	color = good
+	percent = yes
+	game_data = { ai_value = 0 }
+}

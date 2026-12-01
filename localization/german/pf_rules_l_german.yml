@@ -1,0 +1,13 @@
+﻿l_german:
+ rule_pf_budget_costs: "Kosten des Forschungsetats"
+ setting_pf_budget_costs_full: "Volle Kosten"
+ setting_pf_budget_costs_full_desc: "Alle zahlen den vollen Preis."
+ setting_pf_budget_costs_ai_half: "Günstiger für die KI"
+ setting_pf_budget_costs_ai_half_desc: "Spieler zahlen voll, KI-Länder die Hälfte."
+ setting_pf_budget_costs_all_half: "Halbe Kosten"
+ setting_pf_budget_costs_all_half_desc: "Alle zahlen nur die Hälfte."
+ pf_budget_events.1.t: "Das Forschungsgeld ist aufgebraucht"
+ pf_budget_events.1.d: "Die Rücklagen sind weg, der Staat lebt von geliehenem Geld. Das Schatzamt hat den Forschungsetat gestrichen: kein Bonus, keine Kosten.\nSobald die Kredite abbezahlt sind, kannst du ihn wieder festlegen."
+ pf_budget_events.1.a: "Dann müssen die Gelehrten eben sparen."
+ PF_BUDGET_LOCKED: "#N Gesperrt, solange das Land Schulden macht.#!"
+ PF_BLANK_LOCK: " "

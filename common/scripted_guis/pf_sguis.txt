@@ -1,0 +1,200 @@
+﻿pf_select_sgui = {
+	scope = country
+	saved_scopes = { tech }
+	is_shown = { NOT = { pf_tech_is_selected = yes } }
+	effect = { pf_toggle_slot = yes }
+}
+
+pf_selected_sgui = {
+	scope = country
+	saved_scopes = { tech }
+	is_shown = { pf_tech_is_selected = yes }
+	effect = { pf_toggle_slot = yes }
+}
+
+pf_selected_production_sgui = {
+	scope = country
+	saved_scopes = { tech }
+	is_shown = { has_variable = pf_slot_production var:pf_slot_production = scope:tech }
+}
+
+pf_selected_military_sgui = {
+	scope = country
+	saved_scopes = { tech }
+	is_shown = { has_variable = pf_slot_military var:pf_slot_military = scope:tech }
+}
+
+pf_selected_society_sgui = {
+	scope = country
+	saved_scopes = { tech }
+	is_shown = { has_variable = pf_slot_society var:pf_slot_society = scope:tech }
+}
+
+pf_research_sgui = {
+	scope = country
+	is_shown = { always = yes }
+	is_valid = { always = yes }
+	effect = { }
+}
+
+pf_clear_production_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_slot_production }
+	effect = {
+		remove_variable = pf_slot_production
+		pf_update = yes
+	}
+}
+
+pf_clear_military_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_slot_military }
+	effect = {
+		remove_variable = pf_slot_military
+		pf_update = yes
+	}
+}
+
+pf_clear_society_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_slot_society }
+	effect = {
+		remove_variable = pf_slot_society
+		pf_update = yes
+	}
+}
+
+pf_auto_production_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_auto_production }
+	effect = {
+		if = {
+			limit = { has_variable = pf_auto_production }
+			remove_variable = pf_auto_production
+		}
+		else = {
+			set_variable = pf_auto_production
+			if = {
+				limit = { is_researching_technology = any }
+				pf_set_main = yes
+				pf_ai_pick_production = yes
+			}
+			pf_update = yes
+		}
+	}
+}
+
+pf_auto_military_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_auto_military }
+	effect = {
+		if = {
+			limit = { has_variable = pf_auto_military }
+			remove_variable = pf_auto_military
+		}
+		else = {
+			set_variable = pf_auto_military
+			if = {
+				limit = { is_researching_technology = any }
+				pf_set_main = yes
+				pf_ai_pick_military = yes
+			}
+			pf_update = yes
+		}
+	}
+}
+
+pf_auto_society_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_auto_society }
+	effect = {
+		if = {
+			limit = { has_variable = pf_auto_society }
+			remove_variable = pf_auto_society
+		}
+		else = {
+			set_variable = pf_auto_society
+			if = {
+				limit = { is_researching_technology = any }
+				pf_set_main = yes
+				pf_ai_pick_society = yes
+			}
+			pf_update = yes
+		}
+	}
+}
+
+pf_budget_set_0_sgui = {
+	scope = country
+	is_valid = { always = yes }
+	effect = {
+		if = { limit = { has_variable = pf_budget } remove_variable = pf_budget }
+		pf_set_main = yes
+		pf_budget_apply = yes
+	}
+}
+
+pf_budget_is_0_sgui = {
+	scope = country
+	is_shown = { NOT = { has_variable = pf_budget } }
+}
+
+pf_budget_set_1_sgui = {
+	scope = country
+	is_valid = { NOT = { taking_loans = yes } NOT = { in_default = yes } }
+	effect = {
+		set_variable = { name = pf_budget value = 1 }
+		pf_set_main = yes
+		pf_budget_apply = yes
+	}
+}
+
+pf_budget_is_1_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_budget var:pf_budget = 1 }
+}
+
+pf_budget_set_2_sgui = {
+	scope = country
+	is_valid = { NOT = { taking_loans = yes } NOT = { in_default = yes } }
+	effect = {
+		set_variable = { name = pf_budget value = 2 }
+		pf_set_main = yes
+		pf_budget_apply = yes
+	}
+}
+
+pf_budget_is_2_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_budget var:pf_budget = 2 }
+}
+
+pf_budget_set_3_sgui = {
+	scope = country
+	is_valid = { NOT = { taking_loans = yes } NOT = { in_default = yes } }
+	effect = {
+		set_variable = { name = pf_budget value = 3 }
+		pf_set_main = yes
+		pf_budget_apply = yes
+	}
+}
+
+pf_budget_is_3_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_budget var:pf_budget = 3 }
+}
+
+pf_budget_set_4_sgui = {
+	scope = country
+	is_valid = { NOT = { taking_loans = yes } NOT = { in_default = yes } }
+	effect = {
+		set_variable = { name = pf_budget value = 4 }
+		pf_set_main = yes
+		pf_budget_apply = yes
+	}
+}
+
+pf_budget_is_4_sgui = {
+	scope = country
+	is_shown = { has_variable = pf_budget var:pf_budget = 4 }
+}

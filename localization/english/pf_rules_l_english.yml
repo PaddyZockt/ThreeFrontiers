@@ -1,0 +1,13 @@
+﻿l_english:
+ rule_pf_budget_costs: "Research budget costs"
+ setting_pf_budget_costs_full: "Full cost"
+ setting_pf_budget_costs_full_desc: "Everyone pays the full price."
+ setting_pf_budget_costs_ai_half: "Cheaper for the AI"
+ setting_pf_budget_costs_ai_half_desc: "Players pay in full. AI countries pay half."
+ setting_pf_budget_costs_all_half: "Half cost"
+ setting_pf_budget_costs_all_half_desc: "Everyone pays half."
+ pf_budget_events.1.t: "The research money has run out"
+ pf_budget_events.1.d: "The reserves are gone and the state is living on borrowed money. The treasury has struck out the research budget: no bonus, no cost.\nOnce the loans are paid off, you can set it again."
+ pf_budget_events.1.a: "Then the scholars will have to make do."
+ PF_BUDGET_LOCKED: "#N Locked while the country is in debt.#!"
+ PF_BLANK_LOCK: " "

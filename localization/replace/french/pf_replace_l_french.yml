@@ -1,0 +1,3 @@
+﻿l_french:
+ RESEARCHING: "[GetPlayer.GetAltNameNoFormatting('Le')|U][GetPlayer.GetName] recherche actuellement #variable [Technology.GetName|l]#!\nProgrès : $TECHNOLOGY_PROGRESS_WITH_GAIN_AND_TIME_LEFT$\n\n$PF_SLOT_INFO$"
+ NOT_RESEARCHING: "[GetPlayer.GetAltNameNoFormatting('Le')|U][GetPlayer.GetName] ne recherche pas quoi que ce soit.\n\n$PF_SLOT_INFO$"

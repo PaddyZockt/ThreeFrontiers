@@ -1,0 +1,3 @@
+﻿l_german:
+ RESEARCHING: "[GetPlayer.GetAltName('NOM')|U] erforscht derzeit „#variable [Technology.GetName]“#!\nFortschritt: $TECHNOLOGY_PROGRESS_WITH_GAIN_AND_TIME_LEFT$\n\n$PF_SLOT_INFO$"
+ NOT_RESEARCHING: "[GetPlayer.GetAltName('NOM')|U] erforscht derzeit nichts.\n\n$PF_SLOT_INFO$"

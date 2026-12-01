@@ -1,0 +1,12 @@
+﻿pf_budget_lock = {
+	type = country
+
+	text = {
+		trigger = { OR = { taking_loans = yes in_default = yes } }
+		localization_key = PF_BUDGET_LOCKED
+	}
+	text = {
+		trigger = { NOT = { taking_loans = yes } NOT = { in_default = yes } }
+		localization_key = PF_BLANK_LOCK
+	}
+}

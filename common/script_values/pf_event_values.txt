@@ -1,0 +1,15 @@
+﻿pf_ev_cost_small = {
+	value = gdp
+	multiply = -0.002
+}
+
+pf_ev_cost_medium = {
+	value = gdp
+	multiply = -0.005
+}
+
+pf_ev_cost_large = {
+	value = gdp
+	multiply = -0.01
+}
+

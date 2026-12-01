@@ -1,0 +1,111 @@
+﻿pf_ev_curriculum_reform = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.03
+	interest_group_ig_devout_approval_add = -2
+}
+
+pf_ev_curriculum_reform_church = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.03
+	interest_group_ig_devout_approval_add = -4
+}
+
+pf_ev_curriculum_old = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
+	country_pf_side_slot_add = -0.01
+	interest_group_ig_devout_approval_add = 1
+}
+
+pf_ev_curriculum_state = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.02
+}
+
+pf_ev_free_lab = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.03
+	interest_group_ig_intelligentsia_approval_add = 2
+	interest_group_ig_landowners_approval_add = -2
+}
+
+pf_ev_free_lab_censored = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.03
+	interest_group_ig_intelligentsia_approval_add = 2
+	interest_group_ig_landowners_approval_add = -3
+	interest_group_ig_armed_forces_approval_add = -2
+}
+
+pf_ev_controlled_lab = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
+	country_pf_side_slot_add = -0.02
+	interest_group_ig_landowners_approval_add = 1
+}
+
+pf_ev_open_debate = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.02
+	interest_group_ig_devout_approval_add = -1
+}
+
+pf_ev_scholars_stay = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.01
+}
+
+pf_ev_brain_drain = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
+	country_pf_side_slot_add = -0.03
+}
+
+pf_ev_royal_academy = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.04
+	interest_group_ig_landowners_approval_add = 1
+}
+
+pf_ev_civic_foundation = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.04
+	interest_group_ig_intelligentsia_approval_add = 1
+}
+
+pf_ev_academy_declined = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
+	interest_group_ig_intelligentsia_approval_add = -1
+}
+
+pf_ev_sponsors = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.03
+	interest_group_ig_industrialists_approval_add = 2
+	interest_group_ig_trade_unions_approval_add = -2
+}
+
+pf_ev_sponsors_refused = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
+	interest_group_ig_industrialists_approval_add = -2
+	interest_group_ig_trade_unions_approval_add = 1
+}
+
+pf_ev_state_program = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.03
+}
+
+pf_ev_drafted = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds
+	country_pf_side_slot_add = -0.03
+	interest_group_ig_armed_forces_approval_add = 2
+}
+
+pf_ev_spared = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.02
+	interest_group_ig_armed_forces_approval_add = -2
+}
+
+pf_ev_lasting_find = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_pf_side_slot_add = 0.015
+}

@@ -1,0 +1,11 @@
+[b]1.0.1[/b]
+[list]
+[*]Added the missing Workshop thumbnail.
+[*]No changes to gameplay.
+[/list]
+
+[b]1.0.1 (Deutsch)[/b]
+[list]
+[*]Das fehlende Vorschaubild im Workshop ist da.
+[*]Am Spiel selbst ändert sich nichts.
+[/list]

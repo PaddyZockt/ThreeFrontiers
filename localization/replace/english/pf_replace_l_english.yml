@@ -1,0 +1,3 @@
+﻿l_english:
+ RESEARCHING: "[GetPlayer.GetName] is currently researching #variable [Technology.GetName]#!\nProgress: $TECHNOLOGY_PROGRESS_WITH_GAIN_AND_TIME_LEFT$\n\n$PF_SLOT_INFO$"
+ NOT_RESEARCHING: "[GetPlayer.GetName] is not actively researching anything.\n\n$PF_SLOT_INFO$"

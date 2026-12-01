@@ -1,0 +1,16 @@
+﻿pf_free_slot_alert = {
+	script_context = player_country
+	texture = "gfx/interface/icons/alert_icons/has_no_research.dds"
+
+	valid = {
+		is_researching_technology = any
+		OR = {
+			pf_slot_production_free = yes
+			pf_slot_military_free = yes
+			pf_slot_society_free = yes
+		}
+	}
+
+	type = alert
+	color = green
+}

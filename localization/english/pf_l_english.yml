@@ -1,0 +1,9 @@
+﻿l_english:
+ PF_SELECT: "Side slot"
+ PF_SELECT_TT: "Work on this technology on the side. You get one side slot per category.\nEach week it receives 25% of your innovation, more or less depending on bonuses. Every running side slot slows your main research by 15% and cuts tech spread in its category."
+ PF_SELECTED_TT: "This is in your side slot. Click to remove it.\nThe slot waits while your main research is in the same category, or while you research nothing."
+ pf_main_penalty_1: "Three Frontiers: one side slot"
+ pf_main_penalty_2: "Three Frontiers: two side slots"
+ pf_spread_production: "Production side slot"
+ pf_spread_military: "Military side slot"
+ pf_spread_society: "Society side slot"

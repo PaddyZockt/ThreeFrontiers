@@ -1,0 +1,92 @@
+[h1]Three Frontiers[/h1]
+[i]Research on more than one front.[/i]
+
+While your main research runs, the other two tech categories can make progress on the side. [b]Requires Community Mod Framework and Tech & Res.[/b]
+
+[h2]Features[/h2]
+[list]
+[*][b]Side slots:[/b] one per category. A running side slot receives about 25% of your weekly innovation, and your research speed bonuses and penalties apply to it. Each running slot slows your main research by 15% and lowers tech spread in its category (-50% modifier).
+[*][b]Overview window[/b] in the sidebar, buttons directly in the tech tree, an alert for idle slots and optional automation that picks from the oldest unfinished era.
+[*][b]Research budget:[/b] four paid levels for +1 to +5 points, costing 0.1% to 0.7% of GDP per year with two running slots, half with one, nothing with none. Switched off automatically when your country takes loans.
+[*][b]Bonuses[/b] from your school law and institution level, and from your Tech & Res development stage.
+[*][b]Seven events[/b] with decisions that depend on your laws and government. Each appears at most once per country, with years in between.
+[*][b]The AI uses it too.[/b]
+[*][b]Game rule:[/b] full budget cost, AI pays half, or everyone pays half.
+[/list]
+
+[h2]Requirements and load order[/h2]
+[olist]
+[*]Community Mod Framework
+[*]Tech & Res
+[*]Three Frontiers (below both)
+[/olist]
+Made for Victoria 3 1.15.
+
+[h2]Compatibility[/h2]
+[list]
+[*]Can be added to a running save.
+[*][b]Removing it from a running save:[/b] in our test the save loaded and kept running, and the mod's bonuses, penalties and budget costs were gone. However, [b]a broken button stays in the sidebar[/b], and as long as it is there the game keeps writing errors to its error log. Keep a backup of your save before removing the mod.
+[*]Mods that change the technology cards in the tech tree or the tooltip of the Technology button may conflict.
+[*]Mods that fully replace the three school laws or the Tech & Res development modifiers can remove the related bonus.
+[*]The technology list is generated from Tech & Res. After larger Tech & Res updates this mod needs an update as well.
+[*]Designed with multiplayer in mind. [b]Multiplayer testing is still ongoing.[/b] All players need the same mod versions and load order.
+[*]Thousands of extra calculations for the AI cost a little game speed.
+[/list]
+
+[h2]Languages[/h2]
+English and German. All other languages show the English texts.
+
+[h2]Source code[/h2]
+Available on [url=https://github.com/PaddyZockt/ThreeFrontiers]GitHub[/url]. Bug reports are welcome there or in the comments.
+
+[h2]Follow me[/h2]
+[list]
+[*][url=https://www.twitch.tv/paddygametv]Twitch: PaddyGameTV[/url]
+[*][url=https://www.youtube.com/c/PaddyGameTV]YouTube: PaddyGameTV[/url]
+[/list]
+
+[hr][/hr]
+
+[h1]Three Frontiers (Deutsch)[/h1]
+[i]Forschen an mehr als einer Front.[/i]
+
+Während deine Hauptforschung läuft, kommen die beiden anderen Technologiebereiche nebenher voran. [b]Benötigt Community Mod Framework und Tech & Res.[/b]
+
+[h2]Funktionen[/h2]
+[list]
+[*][b]Nebenslots:[/b] einer je Kategorie. Ein laufender Nebenslot bekommt rund 25 % deiner wöchentlichen Innovation, und deine Boni und Abzüge auf die Forschungsgeschwindigkeit gelten auch dort. Jeder laufende Slot bremst die Hauptforschung um 15 % und senkt die Technologieverbreitung seiner Kategorie (Modifikator -50 %).
+[*][b]Übersichtsfenster[/b] in der Seitenleiste, Knöpfe direkt im Forschungsbaum, ein Hinweis bei freien Slots und eine Automatik, die aus der ältesten offenen Epoche wählt.
+[*][b]Forschungsetat:[/b] vier bezahlte Stufen für +1 bis +5 Punkte, mit zwei laufenden Slots 0,1 % bis 0,7 % des BIP pro Jahr, mit einem die Hälfte, ohne Slot nichts. Nimmt dein Land Kredite auf, wird er abgeschaltet.
+[*][b]Boni[/b] durch Schulgesetz und Institutionsstufe sowie durch die Entwicklungsstufe aus Tech & Res.
+[*][b]Sieben Ereignisse[/b] mit Entscheidungen, die von Gesetzen und Regierungsform abhängen. Jedes kommt höchstens einmal je Land, mit Jahren dazwischen.
+[*][b]Die KI nutzt alles mit.[/b]
+[*][b]Spielregel:[/b] volle Etatkosten, KI zahlt die Hälfte oder alle zahlen die Hälfte.
+[/list]
+
+[h2]Voraussetzungen und Ladereihenfolge[/h2]
+[olist]
+[*]Community Mod Framework
+[*]Tech & Res
+[*]Three Frontiers (unter beiden)
+[/olist]
+Für Victoria 3 1.15.
+
+[h2]Verträglichkeit[/h2]
+[list]
+[*]Lässt sich in einen laufenden Spielstand aufnehmen.
+[*][b]Aus einem laufenden Spielstand entfernen:[/b] In unserem Test lud der Stand und lief weiter, Boni, Abzüge und Etatkosten der Mod waren weg. [b]In der Seitenleiste bleibt aber ein kaputter Knopf[/b], und solange er da ist, schreibt das Spiel laufend Fehler ins Fehlerprotokoll. Sichere deinen Spielstand, bevor du die Mod entfernst.
+[*]Mods, die die Forschungskarten oder den Tooltip der Schaltfläche „Technik“ ändern, können kollidieren.
+[*]Mods, die die drei Schulgesetze oder die Entwicklungsmodifikatoren von Tech & Res komplett ersetzen, können den zugehörigen Bonus entfernen.
+[*]Die Technologieliste wird aus Tech & Res erzeugt. Nach größeren Updates von Tech & Res braucht auch diese Mod ein Update.
+[*]Für Multiplayer entworfen. [b]Die Multiplayer-Tests laufen noch.[/b] Alle brauchen dieselben Versionen und dieselbe Ladereihenfolge.
+[*]Die zusätzlichen Berechnungen für die KI kosten etwas Spielgeschwindigkeit.
+[/list]
+
+[h2]Quellcode[/h2]
+Liegt auf [url=https://github.com/PaddyZockt/ThreeFrontiers]GitHub[/url]. Fehlermeldungen gern dort oder in den Kommentaren.
+
+[h2]Schau vorbei[/h2]
+[list]
+[*][url=https://www.twitch.tv/paddygametv]Twitch: PaddyGameTV[/url]
+[*][url=https://www.youtube.com/c/PaddyGameTV]YouTube: PaddyGameTV[/url]
+[/list]

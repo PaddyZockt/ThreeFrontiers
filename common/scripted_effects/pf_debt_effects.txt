@@ -1,0 +1,11 @@
+﻿pf_budget_check_debt = {
+	if = {
+		limit = { has_variable = pf_budget OR = { taking_loans = yes in_default = yes } }
+		if = {
+			limit = { is_ai = no }
+			trigger_event = { id = pf_budget_events.1 }
+		}
+		remove_variable = pf_budget
+		pf_budget_apply = yes
+	}
+}

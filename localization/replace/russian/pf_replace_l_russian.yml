@@ -1,0 +1,3 @@
+﻿l_russian:
+ RESEARCHING: "В [GetPlayer.GetAltName('RU_CL_PP')] сейчас изучают технологию #variable [Technology.GetName]#!\nПрогресс: $TECHNOLOGY_PROGRESS_WITH_GAIN_AND_TIME_LEFT$\n\n$PF_SLOT_INFO$"
+ NOT_RESEARCHING: "В [GetPlayer.GetAltName('RU_CL_PP')] не ведут активных исследований.\n\n$PF_SLOT_INFO$"

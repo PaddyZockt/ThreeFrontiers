@@ -1,0 +1,58 @@
+﻿pf_weekly_progress_production = {
+	value = country_innovation
+	max = modifier:country_weekly_innovation_max_add # Obergrenze des Spiels samt aller Boni
+	multiply = pf_side_share
+	multiply = 1.0833 # vier Takte je 30 Tage
+	multiply = pf_speed_production
+}
+
+# Forschungsgeschwindigkeit wie bei der Hauptforschung, aber ohne die eigene Bremse
+pf_speed_production = {
+	value = 1
+	add = modifier:country_tech_research_speed_mult
+	add = modifier:country_production_tech_research_speed_mult
+	if = { limit = { has_modifier = pf_main_penalty_1 } add = 0.15 }
+	if = { limit = { has_modifier = pf_main_penalty_2 } add = 0.30 }
+	min = 0
+}
+
+pf_weekly_progress_military = {
+	value = country_innovation
+	max = modifier:country_weekly_innovation_max_add # Obergrenze des Spiels samt aller Boni
+	multiply = pf_side_share
+	multiply = 1.0833 # vier Takte je 30 Tage
+	multiply = pf_speed_military
+}
+
+# Forschungsgeschwindigkeit wie bei der Hauptforschung, aber ohne die eigene Bremse
+pf_speed_military = {
+	value = 1
+	add = modifier:country_tech_research_speed_mult
+	add = modifier:country_military_tech_research_speed_mult
+	if = { limit = { has_modifier = pf_main_penalty_1 } add = 0.15 }
+	if = { limit = { has_modifier = pf_main_penalty_2 } add = 0.30 }
+	min = 0
+}
+
+pf_weekly_progress_society = {
+	value = country_innovation
+	max = modifier:country_weekly_innovation_max_add # Obergrenze des Spiels samt aller Boni
+	multiply = pf_side_share
+	multiply = 1.0833 # vier Takte je 30 Tage
+	multiply = pf_speed_society
+}
+
+# Forschungsgeschwindigkeit wie bei der Hauptforschung, aber ohne die eigene Bremse
+pf_speed_society = {
+	value = 1
+	add = modifier:country_tech_research_speed_mult
+	add = modifier:country_society_tech_research_speed_mult
+	if = { limit = { has_modifier = pf_main_penalty_1 } add = 0.15 }
+	if = { limit = { has_modifier = pf_main_penalty_2 } add = 0.30 }
+	min = 0
+}
+
+pf_side_share = {
+	value = 0.25
+	add = modifier:country_pf_side_slot_add
+}

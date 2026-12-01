@@ -1,0 +1,49 @@
+﻿# Jedes Land plant monatlich vier Wochentakte fuer sich selbst.
+# Die Variable pf_planned (laeuft nach 25 Tagen ab) verhindert jede Mehrfachplanung.
+on_monthly_pulse_country = {
+	on_actions = { pf_plan_month }
+}
+
+pf_plan_month = {
+	trigger = {
+		NOT = { has_variable = pf_planned }
+		OR = { has_variable = pf_slot_production has_variable = pf_auto_production has_variable = pf_slot_military has_variable = pf_auto_military has_variable = pf_slot_society has_variable = pf_auto_society has_variable = pf_budget AND = { is_ai = yes is_researching_technology = any } }
+	}
+	effect = {
+		set_variable = { name = pf_planned days = 25 }
+		pf_month = yes
+		pf_tick = yes
+		# Nur Spieler bekommen die weiteren Wochentakte
+		if = {
+			limit = { is_ai = no }
+			trigger_event = { on_action = pf_week_tick days = 7 }
+			trigger_event = { on_action = pf_week_tick days = 14 }
+			trigger_event = { on_action = pf_week_tick days = 21 }
+		}
+	}
+}
+
+pf_week_tick = {
+	trigger = { is_ai = no OR = { has_variable = pf_slot_production has_variable = pf_auto_production has_variable = pf_slot_military has_variable = pf_auto_military has_variable = pf_slot_society has_variable = pf_auto_society has_variable = pf_budget } }
+	effect = { pf_tick = yes }
+}
+
+# Alter Name aus 0.14-0.22: bleibt leer, damit vorgemerkte Ereignisse alter Spielstaende nichts tun
+pf_weekly = {
+}
+
+on_research_technology_started = {
+	on_actions = { pf_on_change }
+}
+
+on_acquired_technology = {
+	on_actions = { pf_on_change }
+}
+
+pf_on_change = {
+	trigger = { OR = { has_variable = pf_slot_production has_variable = pf_auto_production has_variable = pf_slot_military has_variable = pf_auto_military has_variable = pf_slot_society has_variable = pf_auto_society has_variable = pf_budget } }
+	effect = {
+		pf_cleanup_all = yes
+		pf_update = yes
+	}
+}

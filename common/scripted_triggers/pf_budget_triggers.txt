@@ -1,0 +1,7 @@
+﻿pf_budget_any_slot = {
+	OR = {
+		pf_slot_production_active = yes
+		pf_slot_military_active = yes
+		pf_slot_society_active = yes
+	}
+}

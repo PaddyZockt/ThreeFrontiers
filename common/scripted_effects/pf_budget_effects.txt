@@ -1,0 +1,31 @@
+﻿pf_budget_apply = {
+	if = { limit = { has_modifier = pf_budget_cost } remove_modifier = pf_budget_cost }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 1 NOT = { has_modifier = pf_budget_1 } } add_modifier = { name = pf_budget_1 } }
+	else_if = { limit = { has_modifier = pf_budget_1 NOT = { AND = { has_variable = pf_budget var:pf_budget = 1 } } } remove_modifier = pf_budget_1 }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 1 pf_budget_any_slot = yes } add_modifier = { name = pf_budget_cost multiplier = pf_budget_now_1 } }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 2 NOT = { has_modifier = pf_budget_2 } } add_modifier = { name = pf_budget_2 } }
+	else_if = { limit = { has_modifier = pf_budget_2 NOT = { AND = { has_variable = pf_budget var:pf_budget = 2 } } } remove_modifier = pf_budget_2 }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 2 pf_budget_any_slot = yes } add_modifier = { name = pf_budget_cost multiplier = pf_budget_now_2 } }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 3 NOT = { has_modifier = pf_budget_3 } } add_modifier = { name = pf_budget_3 } }
+	else_if = { limit = { has_modifier = pf_budget_3 NOT = { AND = { has_variable = pf_budget var:pf_budget = 3 } } } remove_modifier = pf_budget_3 }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 3 pf_budget_any_slot = yes } add_modifier = { name = pf_budget_cost multiplier = pf_budget_now_3 } }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 4 NOT = { has_modifier = pf_budget_4 } } add_modifier = { name = pf_budget_4 } }
+	else_if = { limit = { has_modifier = pf_budget_4 NOT = { AND = { has_variable = pf_budget var:pf_budget = 4 } } } remove_modifier = pf_budget_4 }
+	if = { limit = { has_variable = pf_budget var:pf_budget = 4 pf_budget_any_slot = yes } add_modifier = { name = pf_budget_cost multiplier = pf_budget_now_4 } }
+}
+
+pf_ai_budget = {
+	if = {
+		limit = { OR = { taking_loans = yes scaled_debt > 0.25 } }
+		if = { limit = { has_variable = pf_budget } remove_variable = pf_budget }
+	}
+	else_if = {
+		limit = { scaled_debt < 0.1 country_rank >= rank_value:major_power }
+		set_variable = { name = pf_budget value = 2 }
+	}
+	else_if = {
+		limit = { scaled_debt < 0.1 }
+		set_variable = { name = pf_budget value = 1 }
+	}
+	pf_budget_apply = yes
+}

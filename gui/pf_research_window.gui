@@ -1,0 +1,689 @@
+﻿widget = {
+	name = "pf_research_widget"
+	size = { 100% 100% }
+	layer = layer_ingame_menu
+	visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+
+	vbox = {
+		parentanchor = top|left
+		layoutpolicy_horizontal = expanding
+		layoutpolicy_vertical = expanding
+		margin_top = 85
+
+		widget = {
+			layoutpolicy_horizontal = expanding
+			layoutpolicy_vertical = expanding
+
+			hbox = {
+				layoutpolicy_horizontal = expanding
+				layoutpolicy_vertical = expanding
+
+				pf_research_panel = {}
+
+				expand = {}
+			}
+		}
+	}
+
+	# Ueber den Hinweis geoeffnetes Fenster schliessen, sobald eine Ansicht des Spiels aufgeht
+	widget = {
+		state = {
+			trigger_when = "[Or(InformationPanelBar.IsAnyPanelOpen, MapListPanelManager.IsVisible)]"
+			on_finish = "[GetVariableSystem.Clear('com_alert_action')]"
+		}
+	}
+}
+
+types pf_research_types
+{
+	type pf_research_panel = default_block_window_two_lines {
+		name = "pf_research_panel"
+		visible = "[Or(GetVariableSystem.HasValue('com_open_window', 'pf_research_sgui'), GetVariableSystem.HasValue('com_alert_action', Localize('alert_pf_free_slot_alert_action')))]"
+
+		blockoverride "animation_state_block" {
+			state = {
+				name = _show
+				on_start = "[InformationPanelBar.ClosePanel]"
+				on_start = "[MapListPanelManager.CloseCurrentPanel]"
+				start_sound = {
+					soundeffect = "event:/SFX/UI/SideBar/technology"
+				}
+			}
+		}
+
+		blockoverride "window_header_name" {
+			text = "PF_WINDOW_TITLE"
+		}
+
+		blockoverride "window_header_name_line_two" {
+			text = "PF_WINDOW_SUBTITLE"
+		}
+
+		blockoverride "header_back_button" {
+			onclick = "[GetVariableSystem.Clear('com_open_window')]"
+			onclick = "[GetVariableSystem.Clear('com_alert_action')]"
+		}
+
+		blockoverride "header_close_button" {
+			onclick = "[GetVariableSystem.Clear('com_open_window')]"
+			onclick = "[GetVariableSystem.Clear('com_alert_action')]"
+		}
+
+		blockoverride "scrollarea_content" {
+			flowcontainer = {
+				direction = vertical
+				parentanchor = hcenter
+				spacing = 6
+				margin = { 0 6 }
+
+				widget = {
+					size = { 504 76 }
+					background = {
+						using = paper_bg
+					}
+
+					textbox = {
+						size = { 100% 100% }
+						margin = { 10 4 }
+						multiline = yes
+						align = center|nobaseline
+						text = "PF_WINDOW_SUMMARY"
+					}
+				}
+
+				widget = {
+					size = { 504 104 }
+					background = {
+						using = entry_bg_simple
+					}
+
+					widget = {
+						size = { 504 30 }
+						background = {
+							using = entry_fancy_header_colored
+							using = dark_area
+						}
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							default_format = "#header"
+							text = "PF_BUDGET_TITLE"
+						}
+					}
+
+					widget = {
+						position = { 0 31 }
+						size = { 504 44 }
+
+						set_level_bar = {
+							parentanchor = center
+							blockoverride "texture_1" {
+								texture = "gfx/interface/budget/budget_set_very_low.dds"
+							}
+							blockoverride "button_1_click" {
+								onclick = "[GetScriptedGui('pf_budget_set_0_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								enabled = "[GetScriptedGui('pf_budget_set_0_sgui').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "tooltip_1" {
+								tooltip = "PF_BUDGET_TT_0"
+							}
+							blockoverride "is_selected_visibility_1" {
+								visible = "[GetScriptedGui('pf_budget_is_0_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "texture_2" {
+								texture = "gfx/interface/budget/budget_set_low.dds"
+							}
+							blockoverride "button_2_click" {
+								onclick = "[GetScriptedGui('pf_budget_set_1_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								enabled = "[GetScriptedGui('pf_budget_set_1_sgui').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "tooltip_2" {
+								tooltip = "PF_BUDGET_TT_1"
+							}
+							blockoverride "is_selected_visibility_2" {
+								visible = "[GetScriptedGui('pf_budget_is_1_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "texture_3" {
+								texture = "gfx/interface/budget/budget_set_medium.dds"
+							}
+							blockoverride "button_3_click" {
+								onclick = "[GetScriptedGui('pf_budget_set_2_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								enabled = "[GetScriptedGui('pf_budget_set_2_sgui').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "tooltip_3" {
+								tooltip = "PF_BUDGET_TT_2"
+							}
+							blockoverride "is_selected_visibility_3" {
+								visible = "[GetScriptedGui('pf_budget_is_2_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "texture_4" {
+								texture = "gfx/interface/budget/budget_set_high.dds"
+							}
+							blockoverride "button_4_click" {
+								onclick = "[GetScriptedGui('pf_budget_set_3_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								enabled = "[GetScriptedGui('pf_budget_set_3_sgui').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "tooltip_4" {
+								tooltip = "PF_BUDGET_TT_3"
+							}
+							blockoverride "is_selected_visibility_4" {
+								visible = "[GetScriptedGui('pf_budget_is_3_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "texture_5" {
+								texture = "gfx/interface/budget/budget_set_very_high.dds"
+							}
+							blockoverride "button_5_click" {
+								onclick = "[GetScriptedGui('pf_budget_set_4_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								enabled = "[GetScriptedGui('pf_budget_set_4_sgui').IsValid(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+							blockoverride "tooltip_5" {
+								tooltip = "PF_BUDGET_TT_4"
+							}
+							blockoverride "is_selected_visibility_5" {
+								visible = "[GetScriptedGui('pf_budget_is_4_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+							}
+						}
+					}
+
+					textbox = {
+						position = { 12 76 }
+						size = { 480 26 }
+						align = center|nobaseline
+						text = "PF_BUDGET_CURRENT"
+					}
+				}
+
+				widget = {
+					size = { 504 154 }
+					background = {
+						using = entry_bg_simple
+					}
+
+					### Kopfzeile
+					widget = {
+						size = { 504 30 }
+						background = {
+							using = entry_fancy_header_colored
+							using = dark_area
+						}
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							default_format = "#header"
+							text = "PF_WINDOW_production"
+						}
+					}
+
+					### Belegter Slot
+					widget = {
+						visible = "[GetPlayer.MakeScope.Var('pf_slot_production').IsSet]"
+						position = { 0 32 }
+						size = { 504 82 }
+
+						widget = {
+							datacontext = "[GetTechnology(GetPlayer.GetCustom('pf_slot_production_key'))]"
+							position = { 10 2 }
+							size = { 78 78 }
+
+							icon = {
+								size = { 78 78 }
+								texture = "gfx/interface/backgrounds/round_frame_dec.dds"
+							}
+
+							icon = {
+								parentanchor = center
+								size = { 62 62 }
+								texture = "[Technology.GetTexture]"
+								tooltipwidget = {
+									FancyTooltip_Technology_Tech_Tree = {}
+								}
+							}
+						}
+
+						textbox = {
+							position = { 100 0 }
+							size = { 394 28 }
+							align = left|nobaseline
+							elide = right
+							using = fontsize_large
+							text = "PF_WINDOW_NAME_production"
+						}
+
+						widget = {
+							datacontext = "[GetTechnology(GetPlayer.GetCustom('pf_slot_production_key'))]"
+							position = { 100 30 }
+							size = { 394 24 }
+
+							default_progressbar_horizontal = {
+								size = { 394 24 }
+								blockoverride "values" {
+									max = "[FixedPointToFloat(Technology.GetCost(GetPlayer.Self))]"
+									value = "[FixedPointToFloat(Technology.GetProgress(GetPlayer.Self))]"
+								}
+							}
+
+							textbox = {
+								size = { 100% 100% }
+								align = center|nobaseline
+								text = "PF_WINDOW_PROGRESS_production"
+							}
+						}
+
+						textbox = {
+							position = { 100 56 }
+							size = { 394 24 }
+							align = left|nobaseline
+							text = "PF_CARD_STATE_production"
+						}
+					}
+
+					### Freier Slot
+					widget = {
+						visible = "[Not(GetPlayer.MakeScope.Var('pf_slot_production').IsSet)]"
+						position = { 0 32 }
+						size = { 504 82 }
+
+						textbox = {
+							position = { 12 0 }
+							size = { 480 82 }
+							align = center|nobaseline
+							text = "PF_WINDOW_EMPTY_production"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 10 116 }
+						size = { 238 30 }
+						visible = "[Not(GetScriptedGui('pf_auto_production_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End))]"
+						onclick = "[GetScriptedGui('pf_auto_production_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						tooltip = "PF_AUTO_TT"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_AUTO_OFF"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 10 116 }
+						size = { 238 30 }
+						visible = "[GetScriptedGui('pf_auto_production_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						onclick = "[GetScriptedGui('pf_auto_production_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						tooltip = "PF_AUTO_TT"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_AUTO_ON"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 256 116 }
+						size = { 238 30 }
+						visible = "[GetPlayer.MakeScope.Var('pf_slot_production').IsSet]"
+						onclick = "[GetScriptedGui('pf_clear_production_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_WINDOW_REMOVE"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 256 116 }
+						size = { 238 30 }
+						visible = "[Not(GetPlayer.MakeScope.Var('pf_slot_production').IsSet)]"
+						onclick = "[InformationPanelBar.OpenPanelTab('tech_tree', 'production')]"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_WINDOW_PICK"
+						}
+					}
+
+				}
+
+				widget = {
+					size = { 504 154 }
+					background = {
+						using = entry_bg_simple
+					}
+
+					### Kopfzeile
+					widget = {
+						size = { 504 30 }
+						background = {
+							using = entry_fancy_header_colored
+							using = dark_area
+						}
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							default_format = "#header"
+							text = "PF_WINDOW_military"
+						}
+					}
+
+					### Belegter Slot
+					widget = {
+						visible = "[GetPlayer.MakeScope.Var('pf_slot_military').IsSet]"
+						position = { 0 32 }
+						size = { 504 82 }
+
+						widget = {
+							datacontext = "[GetTechnology(GetPlayer.GetCustom('pf_slot_military_key'))]"
+							position = { 10 2 }
+							size = { 78 78 }
+
+							icon = {
+								size = { 78 78 }
+								texture = "gfx/interface/backgrounds/round_frame_dec.dds"
+							}
+
+							icon = {
+								parentanchor = center
+								size = { 62 62 }
+								texture = "[Technology.GetTexture]"
+								tooltipwidget = {
+									FancyTooltip_Technology_Tech_Tree = {}
+								}
+							}
+						}
+
+						textbox = {
+							position = { 100 0 }
+							size = { 394 28 }
+							align = left|nobaseline
+							elide = right
+							using = fontsize_large
+							text = "PF_WINDOW_NAME_military"
+						}
+
+						widget = {
+							datacontext = "[GetTechnology(GetPlayer.GetCustom('pf_slot_military_key'))]"
+							position = { 100 30 }
+							size = { 394 24 }
+
+							default_progressbar_horizontal = {
+								size = { 394 24 }
+								blockoverride "values" {
+									max = "[FixedPointToFloat(Technology.GetCost(GetPlayer.Self))]"
+									value = "[FixedPointToFloat(Technology.GetProgress(GetPlayer.Self))]"
+								}
+							}
+
+							textbox = {
+								size = { 100% 100% }
+								align = center|nobaseline
+								text = "PF_WINDOW_PROGRESS_military"
+							}
+						}
+
+						textbox = {
+							position = { 100 56 }
+							size = { 394 24 }
+							align = left|nobaseline
+							text = "PF_CARD_STATE_military"
+						}
+					}
+
+					### Freier Slot
+					widget = {
+						visible = "[Not(GetPlayer.MakeScope.Var('pf_slot_military').IsSet)]"
+						position = { 0 32 }
+						size = { 504 82 }
+
+						textbox = {
+							position = { 12 0 }
+							size = { 480 82 }
+							align = center|nobaseline
+							text = "PF_WINDOW_EMPTY_military"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 10 116 }
+						size = { 238 30 }
+						visible = "[Not(GetScriptedGui('pf_auto_military_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End))]"
+						onclick = "[GetScriptedGui('pf_auto_military_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						tooltip = "PF_AUTO_TT"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_AUTO_OFF"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 10 116 }
+						size = { 238 30 }
+						visible = "[GetScriptedGui('pf_auto_military_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						onclick = "[GetScriptedGui('pf_auto_military_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						tooltip = "PF_AUTO_TT"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_AUTO_ON"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 256 116 }
+						size = { 238 30 }
+						visible = "[GetPlayer.MakeScope.Var('pf_slot_military').IsSet]"
+						onclick = "[GetScriptedGui('pf_clear_military_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_WINDOW_REMOVE"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 256 116 }
+						size = { 238 30 }
+						visible = "[Not(GetPlayer.MakeScope.Var('pf_slot_military').IsSet)]"
+						onclick = "[InformationPanelBar.OpenPanelTab('tech_tree', 'military')]"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_WINDOW_PICK"
+						}
+					}
+
+				}
+
+				widget = {
+					size = { 504 154 }
+					background = {
+						using = entry_bg_simple
+					}
+
+					### Kopfzeile
+					widget = {
+						size = { 504 30 }
+						background = {
+							using = entry_fancy_header_colored
+							using = dark_area
+						}
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							default_format = "#header"
+							text = "PF_WINDOW_society"
+						}
+					}
+
+					### Belegter Slot
+					widget = {
+						visible = "[GetPlayer.MakeScope.Var('pf_slot_society').IsSet]"
+						position = { 0 32 }
+						size = { 504 82 }
+
+						widget = {
+							datacontext = "[GetTechnology(GetPlayer.GetCustom('pf_slot_society_key'))]"
+							position = { 10 2 }
+							size = { 78 78 }
+
+							icon = {
+								size = { 78 78 }
+								texture = "gfx/interface/backgrounds/round_frame_dec.dds"
+							}
+
+							icon = {
+								parentanchor = center
+								size = { 62 62 }
+								texture = "[Technology.GetTexture]"
+								tooltipwidget = {
+									FancyTooltip_Technology_Tech_Tree = {}
+								}
+							}
+						}
+
+						textbox = {
+							position = { 100 0 }
+							size = { 394 28 }
+							align = left|nobaseline
+							elide = right
+							using = fontsize_large
+							text = "PF_WINDOW_NAME_society"
+						}
+
+						widget = {
+							datacontext = "[GetTechnology(GetPlayer.GetCustom('pf_slot_society_key'))]"
+							position = { 100 30 }
+							size = { 394 24 }
+
+							default_progressbar_horizontal = {
+								size = { 394 24 }
+								blockoverride "values" {
+									max = "[FixedPointToFloat(Technology.GetCost(GetPlayer.Self))]"
+									value = "[FixedPointToFloat(Technology.GetProgress(GetPlayer.Self))]"
+								}
+							}
+
+							textbox = {
+								size = { 100% 100% }
+								align = center|nobaseline
+								text = "PF_WINDOW_PROGRESS_society"
+							}
+						}
+
+						textbox = {
+							position = { 100 56 }
+							size = { 394 24 }
+							align = left|nobaseline
+							text = "PF_CARD_STATE_society"
+						}
+					}
+
+					### Freier Slot
+					widget = {
+						visible = "[Not(GetPlayer.MakeScope.Var('pf_slot_society').IsSet)]"
+						position = { 0 32 }
+						size = { 504 82 }
+
+						textbox = {
+							position = { 12 0 }
+							size = { 480 82 }
+							align = center|nobaseline
+							text = "PF_WINDOW_EMPTY_society"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 10 116 }
+						size = { 238 30 }
+						visible = "[Not(GetScriptedGui('pf_auto_society_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End))]"
+						onclick = "[GetScriptedGui('pf_auto_society_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						tooltip = "PF_AUTO_TT"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_AUTO_OFF"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 10 116 }
+						size = { 238 30 }
+						visible = "[GetScriptedGui('pf_auto_society_sgui').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						onclick = "[GetScriptedGui('pf_auto_society_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+						tooltip = "PF_AUTO_TT"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_AUTO_ON"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 256 116 }
+						size = { 238 30 }
+						visible = "[GetPlayer.MakeScope.Var('pf_slot_society').IsSet]"
+						onclick = "[GetScriptedGui('pf_clear_society_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_WINDOW_REMOVE"
+						}
+					}
+
+					button = {
+						using = default_button
+						position = { 256 116 }
+						size = { 238 30 }
+						visible = "[Not(GetPlayer.MakeScope.Var('pf_slot_society').IsSet)]"
+						onclick = "[InformationPanelBar.OpenPanelTab('tech_tree', 'society')]"
+
+						textbox = {
+							size = { 100% 100% }
+							align = center|nobaseline
+							text = "PF_WINDOW_PICK"
+						}
+					}
+
+				}
+
+				button = {
+					using = default_button
+					size = { 320 32 }
+					parentanchor = hcenter
+					onclick = "[InformationPanelBar.OpenPanelCycleTabs('tech_tree', 'production|military|society')]"
+
+					textbox = {
+						size = { 100% 100% }
+						align = center|nobaseline
+						text = "PF_WINDOW_TREE"
+					}
+				}
+			}
+		}
+	}
+}

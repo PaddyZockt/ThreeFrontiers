@@ -1,0 +1,60 @@
+﻿pf_budget_cost_1 = {
+	value = gdp
+	multiply = 0.001
+	divide = 52
+	multiply = pf_budget_rule_factor
+}
+
+pf_budget_cost_2 = {
+	value = gdp
+	multiply = 0.0025
+	divide = 52
+	multiply = pf_budget_rule_factor
+}
+
+pf_budget_cost_3 = {
+	value = gdp
+	multiply = 0.0045
+	divide = 52
+	multiply = pf_budget_rule_factor
+}
+
+pf_budget_cost_4 = {
+	value = gdp
+	multiply = 0.007
+	divide = 52
+	multiply = pf_budget_rule_factor
+}
+
+pf_budget_rule_factor = {
+	value = 1
+	if = { limit = { OR = { has_game_rule = pf_budget_costs_all_half AND = { has_game_rule = pf_budget_costs_ai_half is_ai = yes } } } multiply = 0.5 }
+}
+
+pf_budget_factor = {
+	value = 0
+	if = { limit = { pf_slot_production_active = yes } add = 0.5 }
+	if = { limit = { pf_slot_military_active = yes } add = 0.5 }
+	if = { limit = { pf_slot_society_active = yes } add = 0.5 }
+	max = 1
+}
+
+pf_budget_now_1 = {
+	value = pf_budget_cost_1
+	multiply = pf_budget_factor
+}
+
+pf_budget_now_2 = {
+	value = pf_budget_cost_2
+	multiply = pf_budget_factor
+}
+
+pf_budget_now_3 = {
+	value = pf_budget_cost_3
+	multiply = pf_budget_factor
+}
+
+pf_budget_now_4 = {
+	value = pf_budget_cost_4
+	multiply = pf_budget_factor
+}

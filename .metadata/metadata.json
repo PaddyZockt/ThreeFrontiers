@@ -1,0 +1,32 @@
+{
+  "name": "[1.15] Three Frontiers",
+  "id": "three_frontiers",
+  "version": "1.0.2",
+  "picture": "thumbnail.png",
+  "game_id": "victoria3",
+  "supported_game_version": "1.15.*",
+  "short_description": "Research on the side: extra slots per tech category, a research budget and events.",
+  "tags": [
+    "Technologies",
+    "Gameplay"
+  ],
+  "relationships": [
+    {
+      "rel_type": "dependency",
+      "id": "com.github.Victoria-3-Modding-Co-op.Community-Mod-Framework",
+      "display_name": "Community Mod Framework",
+      "resource_type": "mod",
+      "version": "1.*"
+    },
+    {
+      "rel_type": "dependency",
+      "id": "tech.res",
+      "display_name": "[1.15] Tech & Res",
+      "resource_type": "mod",
+      "version": "1.*"
+    }
+  ],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

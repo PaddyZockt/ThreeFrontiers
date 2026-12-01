@@ -1,0 +1,12 @@
+﻿on_monthly_pulse = {
+	on_actions = { pf_register_button }
+}
+
+pf_register_button = {
+	effect = {
+	if = {
+		limit = { NOT = { is_target_in_global_variable_list = { name = custom_button_list_flag target = flag:pf_research_sgui } } }
+		add_to_global_variable_list = { name = custom_button_list_flag target = flag:pf_research_sgui }
+	}
+	}
+}

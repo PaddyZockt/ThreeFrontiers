@@ -1,0 +1,54 @@
+﻿pf_two_slots_active = {
+	OR = {
+		AND = { pf_slot_production_active = yes pf_slot_military_active = yes }
+		AND = { pf_slot_production_active = yes pf_slot_society_active = yes }
+		AND = { pf_slot_military_active = yes pf_slot_society_active = yes }
+	}
+}
+
+pf_event_1_possible = {
+	NOT = { has_variable = pf_event_done_1 }
+	has_institution = institution_schools
+}
+
+pf_event_2_possible = {
+	NOT = { has_variable = pf_event_done_2 }
+	pf_slot_society_active = yes
+}
+
+pf_event_3_possible = {
+	NOT = { has_variable = pf_event_done_3 }
+	OR = { NOT = { has_variable = pf_budget } var:pf_budget < 2 }
+}
+
+pf_event_4_possible = {
+	NOT = { has_variable = pf_event_done_4 }
+	has_variable = pf_budget var:pf_budget >= 3
+}
+
+pf_event_5_possible = {
+	NOT = { has_variable = pf_event_done_5 }
+	pf_slot_production_active = yes
+}
+
+pf_event_6_possible = {
+	NOT = { has_variable = pf_event_done_6 }
+	pf_slot_military_active = yes is_at_war = yes
+}
+
+pf_event_7_possible = {
+	NOT = { has_variable = pf_event_done_7 }
+	pf_two_slots_active = yes
+}
+
+pf_any_event_possible = {
+	OR = {
+		pf_event_1_possible = yes
+		pf_event_2_possible = yes
+		pf_event_3_possible = yes
+		pf_event_4_possible = yes
+		pf_event_5_possible = yes
+		pf_event_6_possible = yes
+		pf_event_7_possible = yes
+	}
+}
