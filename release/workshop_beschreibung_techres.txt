@@ -3,9 +3,9 @@ Add-on for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=384914180
 
 [h2]Requirements and load order[/h2]
 [olist]
-[*]Community Mod Framework
-[*]Tech & Res
-[*]Three Frontiers
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809]Three Frontiers[/url]
 [*]Three Frontiers - Tech & Res (this add-on, below all three)
 [/olist]
 Made for Victoria 3 1.15. All features are described on the main mod's page.
@@ -19,9 +19,9 @@ Zusatz zu [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809
 
 [h2]Voraussetzungen und Ladereihenfolge[/h2]
 [olist]
-[*]Community Mod Framework
-[*]Tech & Res
-[*]Three Frontiers
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809]Three Frontiers[/url]
 [*]Three Frontiers - Tech & Res (dieser Zusatz, unter allen dreien)
 [/olist]
 Für Victoria 3 1.15. Alle Funktionen stehen auf der Seite der Hauptmod.

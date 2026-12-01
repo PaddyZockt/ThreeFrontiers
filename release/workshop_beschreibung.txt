@@ -1,10 +1,10 @@
-[b]Update 1.1: Tech & Res is now optional. If you play with Tech & Res, you also need the add-on "[1.15] Three Frontiers - Tech & Res".[/b]
-[b]Update 1.1: Tech & Res ist jetzt freiwillig. Wer mit Tech & Res spielt, braucht zusätzlich den Zusatz „[1.15] Three Frontiers - Tech & Res“.[/b]
+[b]Update 1.1: Tech & Res is now optional. If you play with Tech & Res, you also need the add-on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867][1.15] Three Frontiers - Tech & Res[/url].[/b]
+[b]Update 1.1: Tech & Res ist jetzt freiwillig. Wer mit Tech & Res spielt, braucht zusätzlich den Zusatz [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867][1.15] Three Frontiers - Tech & Res[/url].[/b]
 
 [h1]Three Frontiers[/h1]
 [i]Research on more than one front.[/i]
 
-While your main research runs, the other two tech categories can make progress on the side. [b]Requires Community Mod Framework.[/b] Tech & Res is supported through a separate add-on.
+While your main research runs, the other two tech categories can make progress on the side. [b]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url].[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url] is supported through a [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]separate add-on[/url].
 
 [h2]Features[/h2]
 [list]
@@ -19,15 +19,15 @@ While your main research runs, the other two tech categories can make progress o
 
 [h2]Requirements and load order[/h2]
 [olist]
-[*]Community Mod Framework
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
 [*]Three Frontiers (below it)
 [/olist]
 [b]With Tech & Res:[/b]
 [olist]
-[*]Community Mod Framework
-[*]Tech & Res
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url]
 [*]Three Frontiers
-[*]Three Frontiers - Tech & Res
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]Three Frontiers - Tech & Res[/url]
 [/olist]
 Made for Victoria 3 1.15.
 
@@ -59,7 +59,7 @@ Available on [url=https://github.com/PaddyZockt/ThreeFrontiers]GitHub[/url]. Bug
 [h1]Three Frontiers (Deutsch)[/h1]
 [i]Forschen an mehr als einer Front.[/i]
 
-Während deine Hauptforschung läuft, kommen die beiden anderen Technologiebereiche nebenher voran. [b]Benötigt Community Mod Framework.[/b] Tech & Res wird über einen eigenen Zusatz unterstützt.
+Während deine Hauptforschung läuft, kommen die beiden anderen Technologiebereiche nebenher voran. [b]Benötigt [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url].[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url] wird über [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]einen eigenen Zusatz[/url] unterstützt.
 
 [h2]Funktionen[/h2]
 [list]
@@ -74,15 +74,15 @@ Während deine Hauptforschung läuft, kommen die beiden anderen Technologieberei
 
 [h2]Voraussetzungen und Ladereihenfolge[/h2]
 [olist]
-[*]Community Mod Framework
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
 [*]Three Frontiers (darunter)
 [/olist]
 [b]Mit Tech & Res:[/b]
 [olist]
-[*]Community Mod Framework
-[*]Tech & Res
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url]
 [*]Three Frontiers
-[*]Three Frontiers - Tech & Res
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]Three Frontiers - Tech & Res[/url]
 [/olist]
 Für Victoria 3 1.15.
 
