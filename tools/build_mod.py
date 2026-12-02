@@ -1468,7 +1468,7 @@ write("common/static_modifiers/pf_event_modifiers.txt", "\n".join(
 
 # Kosten der Ereignisse: Wochen des hoechsten Etats (Stufe 4), gemessen am BIP
 write("common/script_values/pf_event_values.txt", "".join(
-    f"# {weeks} Wochen des hoechsten Etats\npf_ev_cost_{name} = {{\n\tvalue = gdp\n\tmultiply = -{BUDGET[4][1] / 52 * weeks:.9f}\n}}\n\n"
+    f"# {weeks} Wochen des hoechsten Etats\npf_ev_cost_{name} = {{\n\tvalue = gdp\n\tmultiply = {BUDGET[4][1]}\n\tmultiply = -{weeks}\n\tdivide = 52\n}}\n\n"
     for name, weeks in (("small", 3), ("medium", 6), ("large", 12))))
 
 BOOST = 750

@@ -1,0 +1,9 @@
+[b]1.1.1[/b]
+[list]
+[*]Fixed: events with a price showed £0.00 in 1.1.0.
+[/list]
+
+[b]1.1.1 (Deutsch)[/b]
+[list]
+[*]Behoben: Ereignisse mit Kosten zeigten in 1.1.0 £0,00.
+[/list]

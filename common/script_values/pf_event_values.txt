@@ -1,18 +1,24 @@
 ﻿# 3 Wochen des hoechsten Etats
 pf_ev_cost_small = {
 	value = gdp
-	multiply = -0.000403846
+	multiply = 0.007
+	multiply = -3
+	divide = 52
 }
 
 # 6 Wochen des hoechsten Etats
 pf_ev_cost_medium = {
 	value = gdp
-	multiply = -0.000807692
+	multiply = 0.007
+	multiply = -6
+	divide = 52
 }
 
 # 12 Wochen des hoechsten Etats
 pf_ev_cost_large = {
 	value = gdp
-	multiply = -0.001615385
+	multiply = 0.007
+	multiply = -12
+	divide = 52
 }
 

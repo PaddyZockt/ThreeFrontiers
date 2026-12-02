@@ -16,7 +16,7 @@ import sys
 import tempfile
 
 RELEASE = "--release" in sys.argv
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 MODS = os.path.expanduser(r"~\Documents\Paradox Interactive\Victoria 3\mod")
 GAME = r"D:\Steam\steamapps\common\Victoria 3\game"

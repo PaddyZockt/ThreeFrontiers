@@ -121,14 +121,25 @@ print("\n== 2. Hochladen (Passwort und Steam Guard fragt SteamCMD selbst ab)")
 command = [STEAMCMD, "+login", user]
 for _, _, _, vdf in jobs:
     command += ["+workshop_build_item", vdf]
+log = os.path.join(STEAMCMD_DIR, "logs", "workshop_log.txt")
+before = os.path.getsize(log) if os.path.isfile(log) else 0
 if subprocess.run(command + ["+quit"]).returncode:
     stop("SteamCMD meldet einen Fehler (Meldung oben). GitHub wurde nicht geaendert.")
 with open(name_file, "w", encoding="utf-8") as handle:
     handle.write(user)
 
-if input("\nSteht oben fuer jede Mod \"Success\"? Dann GitHub aktualisieren. (ja/nein) ").strip().lower() != "ja":
-    stop("GitHub wurde nicht geaendert.")
-print("== 3. GitHub aktualisieren")
+# Erfolg aus SteamCMDs eigenem Protokoll lesen statt nachzufragen: nach SteamCMD nimmt die Konsole
+# Eingaben nicht mehr zuverlaessig an
+new = b""
+if os.path.isfile(log):
+    with open(log, "rb") as handle:
+        handle.seek(before if os.path.getsize(log) >= before else 0)  # SteamCMD kann das Protokoll neu beginnen
+        new = handle.read()
+missing = [name for name, _, ident, _ in jobs
+           if not re.search(rf"Upload finished for workshop item {ident} : OK\b".encode(), new)]
+if missing:
+    stop("Kein Erfolg im SteamCMD-Protokoll fuer: " + ", ".join(missing) + f"\n{log}\nGitHub wurde nicht geaendert.")
+print("\n== 3. GitHub aktualisieren")
 run(sys.executable, "-I", "-B", os.path.join(TOOLS, "export_github.py"))
 run("git", "add", "-A", cwd=REPO)
 if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=REPO).returncode:
