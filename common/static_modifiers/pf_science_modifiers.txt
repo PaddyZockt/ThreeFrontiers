@@ -1,0 +1,25 @@
+﻿pf_science_prize = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_prestige_mult = 0.05
+	country_weekly_innovation_max_add = 5
+}
+
+pf_scholarship_host = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_prestige_mult = 0.01
+}
+
+pf_scholarship_production = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_production_tech_research_speed_mult = 0.1
+}
+
+pf_scholarship_military = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_military_tech_research_speed_mult = 0.1
+}
+
+pf_scholarship_society = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_society_tech_research_speed_mult = 0.1
+}

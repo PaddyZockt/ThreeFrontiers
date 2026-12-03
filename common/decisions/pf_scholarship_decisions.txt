@@ -1,0 +1,46 @@
+﻿pf_scholarship_decision = {
+	is_shown = {
+		has_technology_researched = academia
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = pf_scholarship_pause_tt
+			NOT = { has_variable = pf_scholarship_pause }
+		}
+		custom_tooltip = {
+			text = pf_scholarship_host_tt
+			any_country = {
+				NOT = { this = ROOT }
+				NOT = { is_country_type = decentralized }
+				country_innovation > ROOT.country_innovation
+				any_scope_state = { any_scope_building = { is_building_type = building_university } }
+				NOT = { has_war_with = ROOT }
+				"relations(root)" > relations_threshold:poor
+			}
+		}
+	}
+
+	when_taken = {
+		random_country = {
+			limit = {
+				NOT = { this = ROOT }
+				NOT = { is_country_type = decentralized }
+				country_innovation > ROOT.country_innovation
+				any_scope_state = { any_scope_building = { is_building_type = building_university } }
+				NOT = { has_war_with = ROOT }
+				"relations(root)" > relations_threshold:poor
+			}
+			save_scope_as = pf_host
+		}
+		trigger_event = { id = pf_science.2 }
+	}
+
+	ai_chance = {
+		value = 5
+		if = {
+			limit = { OR = { taking_loans = yes in_default = yes } }
+			multiply = 0
+		}
+	}
+}

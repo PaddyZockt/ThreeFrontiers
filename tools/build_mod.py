@@ -18,7 +18,7 @@ RELEASE = "--release" in sys.argv
 VANILLA = "--basis" in sys.argv
 CUSTOM_OUT = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), None)
 EVENT_ICON = "gfx/interface/icons/event_icons/event_newspaper.dds"  # aus dem Grundspiel, in beiden Fassungen
-VERSION = "1.0.2"  # Patchnotes: release/patchnotes_<Version>.txt
+VERSION = "1.2.0"  # Patchnotes: release/patchnotes_<Version>.txt
 OUT = os.path.expanduser(r"~\Documents\Paradox Interactive\Victoria 3\mod" + "\\"
                          + ("ThreeFrontiers" if RELEASE else "Parallelforschung"))
 if CUSTOM_OUT:
@@ -107,6 +107,11 @@ def chain(entries, indent="\t"):
 
 
 techs = load_techs()
+# Die eigene Technologie zaehlt wie jede andere: auch sie kann in einem Nebenslot erforscht werden
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+import universities
+techs[universities.TECH] = dict(universities.TECH_DATA)
 researchable = {k: v for k, v in techs.items()
                 if v.get("category") in CATEGORIES and v.get("can_research") != "no"}
 by_cat = {c: sorted(k for k, v in researchable.items() if v["category"] == c) for c in CATEGORIES}
@@ -462,6 +467,9 @@ widget = widget[:-1].rstrip() + "\n" + buttons + "\t}"
 write("gui/00_pf_technology.gui",
       "# Kopie von 'type technology' aus tech_tree.gui, ergaenzt um die Nebenslot-Knoepfe\n"
       "types pf_technology_types\n{\n\t" + widget + "\n}\n")
+
+# ---------------------------------------------------------------- Universitaets-Kompanien
+universities.build(write)
 
 # ---------------------------------------------------------------- Texte
 TEXTS = {
@@ -1396,6 +1404,12 @@ if TEST_HELP:
             f"pf_test_{law}_decision = {{\n\tis_shown = {{ is_ai = no }}\n"
             f"\twhen_taken = {{\n\t\tactivate_law = law_type:{law}{level}\n\t}}\n"
             f"\tai_chance = {{ value = 0 }}\n}}")
+    decisions.append(
+        "pf_test_university_decision = {\n\tis_shown = { is_ai = no }\n"
+        "\twhen_taken = {\n\t\tadd_technology_researched = academia\n"
+        f"\t\tadd_technology_researched = {universities.TECH}\n"
+        "\t\tcapital = { create_building = { building = building_university level = 3 } }\n\t}\n"
+        "\tai_chance = { value = 0 }\n}")
     write(test_files[0], "\n\n".join(decisions) + "\n")
     for language, path in zip(("german", "english"), test_files[1:]):
         body = "".join(
@@ -1403,6 +1417,9 @@ if TEST_HELP:
             f' pf_test_{law}_decision_desc: "Nur zum Testen der Parallelforschung. Setzt sofort: {name}'
             f'{"" if law == "law_no_schools" else ", Institutionsstufe 3"}."\n'
             for law, name in TESTS)
+        body += (' pf_test_university_decision: "TEST: Universitätsstiftung"\n'
+                 ' pf_test_university_decision_desc: "Nur zum Testen. Gibt die Technologie und eine '
+                 'Universität Stufe 3 in der Hauptstadtregion."\n')
         write(path, f"l_{language}:\n{body}")
 else:
     for path in test_files:
@@ -1662,6 +1679,13 @@ else:
     for path in event_tests:
         if os.path.exists(os.path.join(OUT, path)):
             os.remove(os.path.join(OUT, path))
+
+# ---------------------------------------------------------------- Wissenschaftspreis und Stipendien
+import science
+
+science.build(write, TEST_HELP)
+if not TEST_HELP and os.path.exists(os.path.join(OUT, "common/decisions/pf_test_science_decisions.txt")):
+    os.remove(os.path.join(OUT, "common/decisions/pf_test_science_decisions.txt"))
 
 # ---------------------------------------------------------------- Texte ueberarbeiten und Sprachen
 import sys as _sys

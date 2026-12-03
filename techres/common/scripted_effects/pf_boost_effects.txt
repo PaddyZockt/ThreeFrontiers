@@ -418,6 +418,7 @@ pf_boost_society = {
 		else_if = { limit = { var:pf_slot_society = flag:panum_vaccination_tech } add_technology_progress = { progress = 750 technology = panum_vaccination_tech } }
 		else_if = { limit = { var:pf_slot_society = flag:paved_roads } add_technology_progress = { progress = 750 technology = paved_roads } }
 		else_if = { limit = { var:pf_slot_society = flag:penicillin } add_technology_progress = { progress = 750 technology = penicillin } }
+		else_if = { limit = { var:pf_slot_society = flag:pf_university_endowments } add_technology_progress = { progress = 750 technology = pf_university_endowments } }
 		else_if = { limit = { var:pf_slot_society = flag:pharmaceuticals } add_technology_progress = { progress = 750 technology = pharmaceuticals } }
 		else_if = { limit = { var:pf_slot_society = flag:philosophical_pragmatism } add_technology_progress = { progress = 750 technology = philosophical_pragmatism } }
 		else_if = { limit = { var:pf_slot_society = flag:political_agitation } add_technology_progress = { progress = 750 technology = political_agitation } }

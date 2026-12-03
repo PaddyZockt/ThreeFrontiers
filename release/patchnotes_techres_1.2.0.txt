@@ -1,0 +1,5 @@
+[b]1.2.0 “Humboldt”[/b]
+Updated for Three Frontiers 1.2.0: the new technology University Endowments is included in the add-on's side slot lists. No other changes. Update both mods together.
+
+[b]1.2.0 „Humboldt“ (Deutsch)[/b]
+Angepasst an Three Frontiers 1.2.0: Die neue Technologie Universitätsstiftungen steht in den Nebenslot-Listen des Zusatzes. Sonst keine Änderungen. Beide Mods zusammen aktualisieren.

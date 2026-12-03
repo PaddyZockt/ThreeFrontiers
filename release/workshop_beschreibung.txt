@@ -1,107 +1,45 @@
-[b]Update 1.1: Tech & Res is now optional. If you play with Tech & Res, you also need the add-on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867][1.15] Three Frontiers - Tech & Res[/url].[/b]
-[b]Update 1.1: Tech & Res ist jetzt freiwillig. Wer mit Tech & Res spielt, braucht zusätzlich den Zusatz [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867][1.15] Three Frontiers - Tech & Res[/url].[/b]
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/header_en.png[/img]
 
-[h1]Three Frontiers[/h1]
-[i]Research on more than one front.[/i]
+[b]Playing with Tech & Res? You also need the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]add-on[/url].[/b]
 
-While your main research runs, the other two tech categories can make progress on the side. [b]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url].[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url] is supported through a [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]separate add-on[/url].
+Your main research keeps running while the other two tech categories advance on the side.
 
-[h2]Features[/h2]
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/features_en.png[/img]
 [list]
-[*][b]Side slots:[/b] one per category. A running side slot receives about 25% of your weekly innovation, and your research speed bonuses and penalties apply to it. Each running slot slows your main research by 15% and lowers tech spread in its category (-50% modifier).
-[*][b]Overview window[/b] in the sidebar, buttons directly in the tech tree, an alert for idle slots and optional automation that picks from the oldest unfinished era.
-[*][b]Research budget:[/b] four paid levels for +1 to +5 points, costing 0.1% to 0.7% of GDP per year with two running slots, half with one, nothing with none. Switched off automatically when your country takes loans.
-[*][b]Bonuses[/b] from your school law and institution level, and from your development level: eight levels based on GDP per capita, +0.5% per side slot each, moving at most one level per year.
-[*][b]Seven events[/b] with decisions that depend on your laws and government. Each appears at most once per country, with years in between.
-[*][b]The AI uses it too.[/b]
-[*][b]Game rule:[/b] full budget cost, AI pays half, or everyone pays half.
+[*][b]Side slots:[/b] research up to three categories at once
+[*][b]Research budget:[/b] invest money to speed up side research
+[*][b]Bonuses:[/b] from your schools and your level of development
+[*][b]Events:[/b] decisions that depend on your laws and government
+[*][b]University companies:[/b] famous universities or your own foundation, with a new technology
+[*][b]Science Prize:[/b] awarded to one country each year from 1901
+[*][b]Scholarships abroad:[/b] send students to countries that research more than you
+[*][b]Overview window:[/b] and buttons right in the tech tree
+[*][b]The AI uses it too:[/b] and a game rule sets the costs
 [/list]
 
-[h2]Requirements and load order[/h2]
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/roadmap_en.png[/img]
+Updates are named after great minds. Plans may change.
+[list]
+[*][b]1.0 Curie · 1.1 Lovelace · 1.2 Humboldt:[/b] released
+[*][b]1.3 Einstein:[/b] brain drain, national research projects
+[*][b]Gutenberg:[/b] knowledge transfer by treaty
+[*][b]Turing:[/b] optional industrial espionage
+[/list]
+
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/loadorder_en.png[/img]
 [olist]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
-[*]Three Frontiers (below it)
-[/olist]
-[b]With Tech & Res:[/b]
-[olist]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url] (required)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url] (optional)
 [*]Three Frontiers
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]Three Frontiers - Tech & Res[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]Three Frontiers - Tech & Res[/url] (with Tech & Res)
 [/olist]
-Made for Victoria 3 1.15.
 
-[h2]Compatibility[/h2]
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/info_en.png[/img]
 [list]
-[*]Can be added to a running save.
-[*][b]Removing it from a running save:[/b] in our test the save loaded and kept running, and the mod's bonuses, penalties and budget costs were gone. However, [b]a broken button stays in the sidebar[/b], and as long as it is there the game keeps writing errors to its error log. Keep a backup of your save before removing the mod.
-[*]Mods that change the technology cards in the tech tree or the tooltip of the Technology button may conflict.
-[*]Mods that fully replace the three school laws can remove the related bonus.
-[*]The technology list is generated from the game. Technologies added by other mods do not appear in the side slots (Tech & Res is covered by the add-on).
-[*]Designed with multiplayer in mind and tested by two players over several sessions. Desyncs did occur, but none could be traced to this mod, and the mod itself reported no errors. All players need the same mod versions and load order.
-[*]Thousands of extra calculations for the AI cost a little game speed.
+[*]Victoria 3 1.15 · English and German · can be added to a running save
+[*]Removing it from a save leaves a broken sidebar button that writes errors to the log. Back up first.
+[*]Multiplayer: everyone needs the same mods and load order.
+[*]May conflict with mods that change tech cards or school laws.
 [/list]
 
-[h2]Languages[/h2]
-English and German. All other languages show the English texts.
-
-[h2]Source code[/h2]
-Available on [url=https://github.com/PaddyZockt/ThreeFrontiers]GitHub[/url]. Bug reports are welcome there or in the comments.
-
-[h2]Follow me[/h2]
-[list]
-[*][url=https://www.twitch.tv/paddygametv]Twitch: PaddyGameTV[/url]
-[*][url=https://www.youtube.com/c/PaddyGameTV]YouTube: PaddyGameTV[/url]
-[/list]
-
-[hr][/hr]
-
-[h1]Three Frontiers (Deutsch)[/h1]
-[i]Forschen an mehr als einer Front.[/i]
-
-Während deine Hauptforschung läuft, kommen die beiden anderen Technologiebereiche nebenher voran. [b]Benötigt [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url].[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url] wird über [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]einen eigenen Zusatz[/url] unterstützt.
-
-[h2]Funktionen[/h2]
-[list]
-[*][b]Nebenslots:[/b] einer je Kategorie. Ein laufender Nebenslot bekommt rund 25 % deiner wöchentlichen Innovation, und deine Boni und Abzüge auf die Forschungsgeschwindigkeit gelten auch dort. Jeder laufende Slot bremst die Hauptforschung um 15 % und senkt die Technologieverbreitung seiner Kategorie (Modifikator -50 %).
-[*][b]Übersichtsfenster[/b] in der Seitenleiste, Knöpfe direkt im Forschungsbaum, ein Hinweis bei freien Slots und eine Automatik, die aus der ältesten offenen Epoche wählt.
-[*][b]Forschungsetat:[/b] vier bezahlte Stufen für +1 bis +5 Punkte, mit zwei laufenden Slots 0,1 % bis 0,7 % des BIP pro Jahr, mit einem die Hälfte, ohne Slot nichts. Nimmt dein Land Kredite auf, wird er abgeschaltet.
-[*][b]Boni[/b] durch Schulgesetz und Institutionsstufe sowie durch den Entwicklungsstand: acht Stufen nach BIP pro Kopf, je Stufe +0,5 % pro Nebenslot, höchstens eine Stufe pro Jahr.
-[*][b]Sieben Ereignisse[/b] mit Entscheidungen, die von Gesetzen und Regierungsform abhängen. Jedes kommt höchstens einmal je Land, mit Jahren dazwischen.
-[*][b]Die KI nutzt alles mit.[/b]
-[*][b]Spielregel:[/b] volle Etatkosten, KI zahlt die Hälfte oder alle zahlen die Hälfte.
-[/list]
-
-[h2]Voraussetzungen und Ladereihenfolge[/h2]
-[olist]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
-[*]Three Frontiers (darunter)
-[/olist]
-[b]Mit Tech & Res:[/b]
-[olist]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url]
-[*]Three Frontiers
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]Three Frontiers - Tech & Res[/url]
-[/olist]
-Für Victoria 3 1.15.
-
-[h2]Verträglichkeit[/h2]
-[list]
-[*]Lässt sich in einen laufenden Spielstand aufnehmen.
-[*][b]Aus einem laufenden Spielstand entfernen:[/b] In unserem Test lud der Stand und lief weiter, Boni, Abzüge und Etatkosten der Mod waren weg. [b]In der Seitenleiste bleibt aber ein kaputter Knopf[/b], und solange er da ist, schreibt das Spiel laufend Fehler ins Fehlerprotokoll. Sichere deinen Spielstand, bevor du die Mod entfernst.
-[*]Mods, die die Forschungskarten oder den Tooltip der Schaltfläche „Technik“ ändern, können kollidieren.
-[*]Mods, die die drei Schulgesetze komplett ersetzen, können den zugehörigen Bonus entfernen.
-[*]Die Technologieliste wird aus dem Spiel erzeugt. Technologien aus anderen Mods erscheinen nicht in den Nebenslots (Tech & Res deckt der Zusatz ab).
-[*]Für Multiplayer entworfen und von zwei Spielern über mehrere Runden getestet. Es gab Desyncs, doch keiner ließ sich auf diese Mod zurückführen, und die Mod selbst meldete keine Fehler. Alle brauchen dieselben Versionen und dieselbe Ladereihenfolge.
-[*]Die zusätzlichen Berechnungen für die KI kosten etwas Spielgeschwindigkeit.
-[/list]
-
-[h2]Quellcode[/h2]
-Liegt auf [url=https://github.com/PaddyZockt/ThreeFrontiers]GitHub[/url]. Fehlermeldungen gern dort oder in den Kommentaren.
-
-[h2]Schau vorbei[/h2]
-[list]
-[*][url=https://www.twitch.tv/paddygametv]Twitch: PaddyGameTV[/url]
-[*][url=https://www.youtube.com/c/PaddyGameTV]YouTube: PaddyGameTV[/url]
-[/list]
+[url=https://github.com/PaddyZockt/ThreeFrontiers][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_github.png[/img][/url] [url=https://www.twitch.tv/paddygametv][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_twitch.png[/img][/url] [url=https://www.youtube.com/c/PaddyGameTV][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_youtube.png[/img][/url]

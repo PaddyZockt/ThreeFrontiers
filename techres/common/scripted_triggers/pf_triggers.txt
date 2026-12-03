@@ -431,6 +431,7 @@ pf_main_is_society = {
 		is_researching_technology = panum_vaccination_tech
 		is_researching_technology = paved_roads
 		is_researching_technology = penicillin
+		is_researching_technology = pf_university_endowments
 		is_researching_technology = pharmaceuticals
 		is_researching_technology = philosophical_pragmatism
 		is_researching_technology = political_agitation

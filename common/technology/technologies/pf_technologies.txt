@@ -1,0 +1,18 @@
+﻿# Automatisch erzeugt von universities.py
+pf_university_endowments = {
+	era = era_2
+	texture = "gfx/interface/icons/invention_icons/academia.dds"
+	category = society
+
+	modifier = {
+		country_max_companies_add = 1
+	}
+
+	unlocking_technologies = {
+		academia
+	}
+
+	ai_weight = {
+		value = 2
+	}
+}

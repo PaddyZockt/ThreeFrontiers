@@ -1,0 +1,45 @@
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/header_de.png[/img]
+
+[b]Du spielst mit Tech & Res? Dann brauchst du auch den [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]Zusatz[/url].[/b]
+
+Deine Hauptforschung läuft weiter, während die beiden anderen Bereiche nebenher vorankommen.
+
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/features_de.png[/img]
+[list]
+[*][b]Nebenslots:[/b] bis zu drei Bereiche gleichzeitig erforschen
+[*][b]Forschungsetat:[/b] Geld investieren, um die Nebenforschung zu beschleunigen
+[*][b]Boni:[/b] durch deine Schulen und deinen Entwicklungsstand
+[*][b]Ereignisse:[/b] Entscheidungen je nach Gesetzen und Regierungsform
+[*][b]Uni-Kompanien:[/b] berühmte Universitäten oder eine eigene Stiftung, mit neuer Technologie
+[*][b]Wissenschaftspreis:[/b] ab 1901 jedes Jahr an ein Land
+[*][b]Auslandsstipendien:[/b] Studenten in Länder schicken, die mehr forschen als du
+[*][b]Übersichtsfenster:[/b] und Knöpfe direkt im Forschungsbaum
+[*][b]Die KI nutzt alles mit:[/b] und eine Spielregel bestimmt die Kosten
+[/list]
+
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/roadmap_de.png[/img]
+Updates tragen Namen großer Köpfe. Änderungen vorbehalten.
+[list]
+[*][b]1.0 Curie · 1.1 Lovelace · 1.2 Humboldt:[/b] erschienen
+[*][b]1.3 Einstein:[/b] Gelehrtenflucht, nationale Forschungsprojekte
+[*][b]Gutenberg:[/b] Wissenstransfer per Vertrag
+[*][b]Turing:[/b] Industriespionage, abschaltbar
+[/list]
+
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/loadorder_de.png[/img]
+[olist]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url] (benötigt)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url] (freiwillig)
+[*]Three Frontiers
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849335867]Three Frontiers - Tech & Res[/url] (mit Tech & Res)
+[/olist]
+
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/info_de.png[/img]
+[list]
+[*]Victoria 3 1.15 · Deutsch und Englisch · in laufende Spielstände aufnehmbar
+[*]Entfernst du die Mod aus einem Stand, bleibt ein kaputter Knopf, der Fehler ins Protokoll schreibt. Vorher sichern.
+[*]Multiplayer: Alle brauchen dieselben Mods und dieselbe Ladereihenfolge.
+[*]Kann mit Mods kollidieren, die Forschungskarten oder Schulgesetze ändern.
+[/list]
+
+[url=https://github.com/PaddyZockt/ThreeFrontiers][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_github.png[/img][/url] [url=https://www.twitch.tv/paddygametv][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_twitch.png[/img][/url] [url=https://www.youtube.com/c/PaddyGameTV][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_youtube.png[/img][/url]

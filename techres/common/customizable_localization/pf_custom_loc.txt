@@ -1707,6 +1707,10 @@ pf_slot_society_line = {
 		localization_key = pf_line_penicillin
 	}
 	text = {
+		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pf_university_endowments }
+		localization_key = pf_line_pf_university_endowments
+	}
+	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pharmaceuticals }
 		localization_key = pf_line_pharmaceuticals
 	}

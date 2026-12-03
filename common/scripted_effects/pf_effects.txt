@@ -193,6 +193,7 @@ pf_toggle_slot = {
 	else_if = { limit = { scope:tech = flag:organized_sports } pf_toggle = { TECH = organized_sports CAT = society } }
 	else_if = { limit = { scope:tech = flag:pan-nationalism } pf_toggle = { TECH = pan-nationalism CAT = society } }
 	else_if = { limit = { scope:tech = flag:paved_roads } pf_toggle = { TECH = paved_roads CAT = society } }
+	else_if = { limit = { scope:tech = flag:pf_university_endowments } pf_toggle = { TECH = pf_university_endowments CAT = society } }
 	else_if = { limit = { scope:tech = flag:pharmaceuticals } pf_toggle = { TECH = pharmaceuticals CAT = society } }
 	else_if = { limit = { scope:tech = flag:philosophical_pragmatism } pf_toggle = { TECH = philosophical_pragmatism CAT = society } }
 	else_if = { limit = { scope:tech = flag:political_agitation } pf_toggle = { TECH = political_agitation CAT = society } }
@@ -389,6 +390,7 @@ pf_cleanup_society = {
 		else_if = { limit = { var:pf_slot_society = flag:organized_sports has_technology_researched = organized_sports } remove_variable = pf_slot_society }
 		else_if = { limit = { var:pf_slot_society = flag:pan-nationalism has_technology_researched = pan-nationalism } remove_variable = pf_slot_society }
 		else_if = { limit = { var:pf_slot_society = flag:paved_roads has_technology_researched = paved_roads } remove_variable = pf_slot_society }
+		else_if = { limit = { var:pf_slot_society = flag:pf_university_endowments has_technology_researched = pf_university_endowments } remove_variable = pf_slot_society }
 		else_if = { limit = { var:pf_slot_society = flag:pharmaceuticals has_technology_researched = pharmaceuticals } remove_variable = pf_slot_society }
 		else_if = { limit = { var:pf_slot_society = flag:philosophical_pragmatism has_technology_researched = philosophical_pragmatism } remove_variable = pf_slot_society }
 		else_if = { limit = { var:pf_slot_society = flag:political_agitation has_technology_researched = political_agitation } remove_variable = pf_slot_society }
@@ -708,6 +710,7 @@ pf_grant_society = {
 		else_if = { limit = { var:pf_slot_society = flag:organized_sports } pf_add_progress = { TECH = organized_sports } }
 		else_if = { limit = { var:pf_slot_society = flag:pan-nationalism } pf_add_progress = { TECH = pan-nationalism } }
 		else_if = { limit = { var:pf_slot_society = flag:paved_roads } pf_add_progress = { TECH = paved_roads } }
+		else_if = { limit = { var:pf_slot_society = flag:pf_university_endowments } pf_add_progress = { TECH = pf_university_endowments } }
 		else_if = { limit = { var:pf_slot_society = flag:pharmaceuticals } pf_add_progress = { TECH = pharmaceuticals } }
 		else_if = { limit = { var:pf_slot_society = flag:philosophical_pragmatism } pf_add_progress = { TECH = philosophical_pragmatism } }
 		else_if = { limit = { var:pf_slot_society = flag:political_agitation } pf_add_progress = { TECH = political_agitation } }
@@ -1087,6 +1090,7 @@ pf_ai_pick_society = {
 				AND = { NOT = { has_technology_researched = modern_sewerage } has_technology_researched = urban_planning }
 				AND = { NOT = { has_technology_researched = nationalism } has_technology_researched = mass_communication has_technology_researched = international_relations }
 				AND = { NOT = { has_technology_researched = organized_sports } has_technology_researched = nationalism }
+				AND = { NOT = { has_technology_researched = pf_university_endowments } has_technology_researched = academia }
 				AND = { NOT = { has_technology_researched = pharmaceuticals } has_technology_researched = medical_degrees }
 				AND = { NOT = { has_technology_researched = postal_savings } has_technology_researched = stock_exchange }
 				AND = { NOT = { has_technology_researched = psychiatry } has_technology_researched = empiricism }
@@ -1104,6 +1108,7 @@ pf_ai_pick_society = {
 				1 = { trigger = { NOT = { has_technology_researched = modern_sewerage } has_technology_researched = urban_planning } set_variable = { name = pf_slot_society value = flag:modern_sewerage } }
 				1 = { trigger = { NOT = { has_technology_researched = nationalism } has_technology_researched = mass_communication has_technology_researched = international_relations } set_variable = { name = pf_slot_society value = flag:nationalism } }
 				1 = { trigger = { NOT = { has_technology_researched = organized_sports } has_technology_researched = nationalism } set_variable = { name = pf_slot_society value = flag:organized_sports } }
+				1 = { trigger = { NOT = { has_technology_researched = pf_university_endowments } has_technology_researched = academia } set_variable = { name = pf_slot_society value = flag:pf_university_endowments } }
 				1 = { trigger = { NOT = { has_technology_researched = pharmaceuticals } has_technology_researched = medical_degrees } set_variable = { name = pf_slot_society value = flag:pharmaceuticals } }
 				1 = { trigger = { NOT = { has_technology_researched = postal_savings } has_technology_researched = stock_exchange } set_variable = { name = pf_slot_society value = flag:postal_savings } }
 				1 = { trigger = { NOT = { has_technology_researched = psychiatry } has_technology_researched = empiricism } set_variable = { name = pf_slot_society value = flag:psychiatry } }

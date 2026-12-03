@@ -16,7 +16,7 @@ import sys
 import tempfile
 
 RELEASE = "--release" in sys.argv
-VERSION = "1.1.1"
+VERSION = "1.2.0"
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 MODS = os.path.expanduser(r"~\Documents\Paradox Interactive\Victoria 3\mod")
 GAME = r"D:\Steam\steamapps\common\Victoria 3\game"
@@ -89,6 +89,15 @@ def check(label, content, sources):
     text = code(content)
     problems = {}
     techs = database(sources, r"technology\technologies")
+    techs |= set(re.findall(r"^([\w\-]+) = \{", code(content, "common/technology/"), re.M))
+    owned = set(re.findall(r"^\t\t(building_\w+)$", code(content, "common/company_types/"), re.M))
+    problems["unbekannte Gebaeude"] = owned - database(sources, "buildings")
+    regions = set(re.findall(r"s:(STATE_\w+)", code(content, "common/company_types/")))
+    known_regions = set()
+    for path in glob.glob(os.path.join(GAME, "map_data", "state_regions", "*.txt")):
+        with open(path, encoding="utf-8-sig", errors="replace") as handle:
+            known_regions |= set(re.findall(r"^(STATE_\w+)\s*=", handle.read(), re.M))
+    problems["unbekannte Regionen"] = regions - known_regions
     used = set(re.findall(r"(?:has_technology_researched|is_researching_technology) = ([\w\-]+)", text))
     used |= set(re.findall(r"(?:\btechnology|\bTECH) = ([\w\-]+)", text))
     problems["unbekannte Technologien"] = used - techs - {"any", "$TECH$", "scope"}

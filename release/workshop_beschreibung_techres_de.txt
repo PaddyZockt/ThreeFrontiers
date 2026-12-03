@@ -1,0 +1,16 @@
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/header_techres_de.png[/img]
+
+[b]Das ist der Zusatz zu [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809]Three Frontiers[/url]. Allein funktioniert er nicht.[/b]
+
+Er bringt alle Technologien aus Tech & Res in die Nebenslots. Alle Funktionen stehen auf der Seite der Hauptmod.
+
+[img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/loadorder_de.png[/img]
+[olist]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3385002128]Community Mod Framework[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472248460]Tech & Res[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849141809]Three Frontiers[/url]
+[*]Three Frontiers - Tech & Res (dieser Zusatz)
+[/olist]
+Victoria 3 1.15. Nach größeren Updates von Tech & Res braucht auch dieser Zusatz ein Update.
+
+[url=https://github.com/PaddyZockt/ThreeFrontiers][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_github.png[/img][/url] [url=https://www.twitch.tv/paddygametv][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_twitch.png[/img][/url] [url=https://www.youtube.com/c/PaddyGameTV][img]https://raw.githubusercontent.com/PaddyZockt/ThreeFrontiers/main/images/link_youtube.png[/img][/url]

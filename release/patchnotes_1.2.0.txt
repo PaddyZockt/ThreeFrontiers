@@ -1,0 +1,55 @@
+[b]1.2.0 “Humboldt”[/b]
+
+[b]New technology: University Endowments[/b]
+[list]
+[*]Society, era II, requires Academia. +1 company slot and unlocks the university companies.
+[/list]
+
+[b]New: university companies[/b] (one per country)
+[list]
+[*]Famous universities: Harvard, Oxford, Humboldt (Berlin), TU Munich (from 1868), Sorbonne, ETH Zurich (from 1855), Vienna, Moscow, Tokyo (from 1877), Peking (from 1898). Each needs a level 3 university in its home region.
+[*]Everyone else can found the National University Foundation, with a level 3 university in any state.
+[*]Like other companies they also need 5 building levels of their industries in one state. Their bonuses apply once they are prosperous.
+[*]Famous: +5 maximum innovation investment, +0.5% education access per wealth level and one research bonus: Harvard, Oxford, Sorbonne, Vienna, Peking +5% society · TU Munich, ETH, Tokyo +5% production · Moscow +5% military · Humboldt +3% all research.
+[*]National University Foundation: +3 maximum innovation investment, +0.5% education access per wealth level.
+[/list]
+
+[b]New: the Science Prize[/b]
+[list]
+[*]From 1901, one country in the world wins it each year. It needs a university and at least 75 innovation. More innovation and a university company raise the chance.
+[*]Reward: +5% prestige and +5 maximum innovation investment for 5 years. The same country cannot win again for 10 years.
+[/list]
+
+[b]New decision: scholarships abroad[/b]
+[list]
+[*]Available with Academia, if a country with universities and more innovation than you is on reasonable terms with you and not at war with you.
+[*]Pay 6 weeks of the highest research budget for +10% research speed in one category for 5 years. Your relations with the host improve and the host gains 1% prestige. One programme at a time.
+[/list]
+
+[b]1.2.0 „Humboldt“ (Deutsch)[/b]
+
+[b]Neue Technologie: Universitätsstiftungen[/b]
+[list]
+[*]Gesellschaft, Epoche II, nach Academia. +1 Kompanieplatz und schaltet die Uni-Kompanien frei.
+[/list]
+
+[b]Neu: Uni-Kompanien[/b] (eine je Land)
+[list]
+[*]Berühmte Universitäten: Harvard, Oxford, Humboldt (Berlin), TU München (ab 1868), Sorbonne, ETH Zürich (ab 1855), Wien, Moskau, Tokio (ab 1877), Peking (ab 1898). Jede braucht eine Universität Stufe 3 in ihrer Heimatregion.
+[*]Alle anderen können die Nationale Universitätsstiftung gründen, mit einer Universität Stufe 3 in einem beliebigen Staat.
+[*]Wie andere Kompanien brauchen sie außerdem 5 Gebäudestufen ihrer Branchen in einem Staat. Die Boni gelten, sobald sie florieren.
+[*]Berühmte: +5 maximale Innovationsinvestition, +0,5 % Bildungszugang je Wohlstandsstufe und ein Forschungsbonus: Harvard, Oxford, Sorbonne, Wien, Peking +5 % Gesellschaft · TU München, ETH, Tokio +5 % Produktion · Moskau +5 % Militär · Humboldt +3 % auf alle Forschung.
+[*]Nationale Universitätsstiftung: +3 maximale Innovationsinvestition, +0,5 % Bildungszugang je Wohlstandsstufe.
+[/list]
+
+[b]Neu: der Wissenschaftspreis[/b]
+[list]
+[*]Ab 1901 gewinnt ihn jedes Jahr ein Land der Welt. Nötig sind eine Universität und mindestens 75 Innovation. Mehr Innovation und eine Uni-Kompanie erhöhen die Chance.
+[*]Belohnung: +5 % Prestige und +5 maximale Innovationsinvestition für 5 Jahre. Dasselbe Land kann erst nach 10 Jahren wieder gewinnen.
+[/list]
+
+[b]Neue Entscheidung: Auslandsstipendien[/b]
+[list]
+[*]Verfügbar mit Academia, wenn ein Land mit Universitäten und mehr Innovation dir nicht feindlich gesinnt ist und keinen Krieg mit dir führt.
+[*]Für 6 Wochen des höchsten Forschungsetats gibt es 5 Jahre lang +10 % Forschungstempo in einem Bereich. Die Beziehungen zum Gastland werden besser, das Gastland bekommt 1 % Prestige. Immer nur ein Programm.
+[/list]

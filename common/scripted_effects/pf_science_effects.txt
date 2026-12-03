@@ -1,0 +1,26 @@
+﻿# Automatisch erzeugt von science.py
+pf_science_prize_award = {
+	add_modifier = { name = pf_science_prize days = 1825 }
+	set_variable = { name = pf_prize_pause days = 3650 }
+	trigger_event = { id = pf_science.1 }
+}
+
+pf_science_prize_draw = {
+	random_country = {
+		limit = {
+			NOT = { is_country_type = decentralized }
+			NOT = { has_variable = pf_prize_pause }
+			country_innovation >= 75
+			any_scope_state = { any_scope_building = { is_building_type = building_university } }
+		}
+		weight = {
+			base = 1
+				modifier = { trigger = { country_innovation >= 125 } add = 2 }
+				modifier = { trigger = { country_innovation >= 175 } add = 3 }
+				modifier = { trigger = { country_innovation >= 250 } add = 5 }
+				modifier = { trigger = { country_innovation >= 350 } add = 5 }
+				modifier = { trigger = { OR = { has_company = company_type:company_pf_university has_company = company_type:company_pf_university_harvard has_company = company_type:company_pf_university_oxford has_company = company_type:company_pf_university_humboldt has_company = company_type:company_pf_university_tum has_company = company_type:company_pf_university_sorbonne has_company = company_type:company_pf_university_eth has_company = company_type:company_pf_university_vienna has_company = company_type:company_pf_university_moscow has_company = company_type:company_pf_university_tokyo has_company = company_type:company_pf_university_peking } } add = 5 }
+		}
+		pf_science_prize_award = yes
+	}
+}

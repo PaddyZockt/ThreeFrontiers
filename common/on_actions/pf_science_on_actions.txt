@@ -1,0 +1,8 @@
+﻿on_yearly_pulse = {
+	on_actions = { pf_science_prize_pulse }
+}
+
+pf_science_prize_pulse = {
+	trigger = { game_date >= 1901.1.1 }
+	effect = { pf_science_prize_draw = yes }
+}

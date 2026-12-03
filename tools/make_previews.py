@@ -122,7 +122,8 @@ def frame(image):
 
 
 def cut(shot, box, scale):
-    source = Image.open(os.path.join(SHOTS, f"20261201{shot}_1.jpg")).convert("RGB")
+    day = "" if len(shot) > 6 else "20261201"  # Aufnahmen spaeterer Tage mit vollem Zeitstempel angeben
+    source = Image.open(os.path.join(SHOTS, f"{day}{shot}_1.jpg")).convert("RGB")
     assert source.size == (2560, 1440), source.size
     part = source.crop(box)
     part = part.resize((round(part.width * scale), round(part.height * scale)), Image.LANCZOS)
@@ -242,3 +243,27 @@ image = canvas("Seven research events", "Some answers depend on your laws and go
 event = cut("151544", px(455, 238, 1546, 890), 0.97)
 place(image, event, center(event), middle(event.height))
 save(image, "06_events.jpg")
+
+# 7 Uni-Kompanien: beruehmte und allgemeine Karte, darunter die Technologie
+image = canvas("Universities become companies", "A new technology, famous universities and a foundation for everyone else")
+famous = cut("20261203230109", px(60, 520, 558, 816), 1.10)
+generic = cut("20261203232835", px(60, 360, 558, 637), 1.10)  # eine Bonuszeile weniger, daher niedriger
+tech = cut("20261203225811", px(1050, 640, 1580, 936), 0.95)
+y = middle(famous.height + tech.height + 50)
+gap = (W - famous.width - generic.width) / 3
+place(image, famous, gap, y)
+place(image, generic, gap * 2 + famous.width, y)
+place(image, tech, center(tech), y + famous.height + 50)
+save(image, "07_universities.jpg")
+
+# 8 Wissenschaftspreis
+image = canvas("Win the Science Prize", "From 1901, one country in the world is honoured each year")
+prize = cut("20261203232955", px(458, 238, 1545, 892), 0.97)
+place(image, prize, center(prize), middle(prize.height))
+save(image, "08_science_prize.jpg")
+
+# 9 Auslandsstipendien
+image = canvas("Scholarships abroad", "Send your students to a country that researches more than you")
+grant = cut("20261203230230", px(458, 238, 1545, 892), 0.97)
+place(image, grant, center(grant), middle(grant.height))
+save(image, "09_scholarships.jpg")

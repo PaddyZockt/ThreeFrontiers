@@ -1,0 +1,90 @@
+﻿namespace = pf_science
+
+pf_science.1 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "votp_monarch_holding_court"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	title = pf_science.1.t
+	desc = pf_science.1.d
+
+	duration = 3
+
+	option = {
+		name = pf_science.1.a
+		default_option = yes
+		show_as_tooltip = {
+			add_modifier = { name = pf_science_prize days = 1825 }
+		}
+	}
+}
+
+pf_science.2 = {
+	type = country_event
+	placement = ROOT
+
+	event_image = {
+		video = "unspecific_signed_contract"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	title = pf_science.2.t
+	desc = pf_science.2.d
+
+	duration = 3
+
+	option = {
+		name = pf_science.2.production
+		add_treasury = pf_ev_cost_medium
+		add_modifier = { name = pf_scholarship_production days = 1825 }
+		set_variable = { name = pf_scholarship_pause days = 1825 }
+		scope:pf_host ?= {
+			change_relations = { country = ROOT value = 10 }
+			add_modifier = { name = pf_scholarship_host days = 1825 }
+		}
+		ai_chance = {
+			base = 30
+		}
+	}
+	option = {
+		name = pf_science.2.military
+		add_treasury = pf_ev_cost_medium
+		add_modifier = { name = pf_scholarship_military days = 1825 }
+		set_variable = { name = pf_scholarship_pause days = 1825 }
+		scope:pf_host ?= {
+			change_relations = { country = ROOT value = 10 }
+			add_modifier = { name = pf_scholarship_host days = 1825 }
+		}
+		ai_chance = {
+			base = 30
+		}
+	}
+	option = {
+		name = pf_science.2.society
+		add_treasury = pf_ev_cost_medium
+		add_modifier = { name = pf_scholarship_society days = 1825 }
+		set_variable = { name = pf_scholarship_pause days = 1825 }
+		scope:pf_host ?= {
+			change_relations = { country = ROOT value = 10 }
+			add_modifier = { name = pf_scholarship_host days = 1825 }
+		}
+		ai_chance = {
+			base = 30
+		}
+	}
+	option = {
+		name = pf_science.2.cancel
+		default_option = yes
+		ai_chance = {
+			base = 1
+		}
+	}
+}

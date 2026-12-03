@@ -4027,6 +4027,10 @@ pf_slot_society_key = {
 		localization_key = pf_key_penicillin
 	}
 	text = {
+		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pf_university_endowments }
+		localization_key = pf_key_pf_university_endowments
+	}
+	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pharmaceuticals }
 		localization_key = pf_key_pharmaceuticals
 	}
@@ -4619,6 +4623,10 @@ pf_slot_society_name = {
 		localization_key = pf_name_penicillin
 	}
 	text = {
+		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pf_university_endowments }
+		localization_key = pf_name_pf_university_endowments
+	}
+	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pharmaceuticals }
 		localization_key = pf_name_pharmaceuticals
 	}
@@ -5209,6 +5217,10 @@ pf_slot_society_progress = {
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:penicillin }
 		localization_key = pf_progress_penicillin
+	}
+	text = {
+		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pf_university_endowments }
+		localization_key = pf_progress_pf_university_endowments
 	}
 	text = {
 		trigger = { has_variable = pf_slot_society var:pf_slot_society = flag:pharmaceuticals }

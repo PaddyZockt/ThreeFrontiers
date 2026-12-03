@@ -426,6 +426,7 @@ pf_slot_society_free = {
 		AND = { NOT = { has_technology_researched = panum_vaccination_tech } has_technology_researched = medical_degrees }
 		AND = { NOT = { has_technology_researched = paved_roads } has_technology_researched = elevator }
 		AND = { NOT = { has_technology_researched = penicillin } has_technology_researched = panum_antitoxins_tech }
+		AND = { NOT = { has_technology_researched = pf_university_endowments } has_technology_researched = academia }
 		AND = { NOT = { has_technology_researched = pharmaceuticals } has_technology_researched = panum_vaccination_tech }
 		AND = { NOT = { has_technology_researched = philosophical_pragmatism } has_technology_researched = psychiatry }
 		AND = { NOT = { has_technology_researched = political_agitation } has_technology_researched = anarchism has_technology_researched = socialism has_technology_researched = corporatism }
