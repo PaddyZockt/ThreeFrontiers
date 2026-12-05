@@ -10,7 +10,7 @@ Deine Hauptforschung läuft weiter, während die beiden anderen Bereiche nebenhe
 [*][b]Forschungsetat:[/b] Geld investieren, um die Nebenforschung zu beschleunigen
 [*][b]Boni:[/b] durch deine Schulen und deinen Entwicklungsstand
 [*][b]Ereignisse:[/b] Entscheidungen je nach Gesetzen und Regierungsform
-[*][b]Uni-Kompanien:[/b] berühmte Universitäten oder eine eigene Stiftung, mit neuer Technologie
+[*][b]Uni-Kompanien:[/b] 37 berühmte Universitäten mit eigenen Profilen oder eine eigene Stiftung, mit neuer Technologie
 [*][b]Wissenschaftspreis:[/b] ab 1901 jedes Jahr an ein Land
 [*][b]Auslandsstipendien:[/b] Studenten in Länder schicken, die mehr forschen als du
 [*][b]Übersichtsfenster:[/b] und Knöpfe direkt im Forschungsbaum

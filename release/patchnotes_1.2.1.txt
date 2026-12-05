@@ -1,0 +1,23 @@
+[b]1.2.1 “Humboldt”[/b]
+[list]
+[*]27 new university companies, 37 famous universities in total. Several countries and even single states now offer a real choice, for example Harvard or MIT, Leiden or Delft, Uppsala or KTH. Still at most one university company per country.
+[*]New: Uppsala, KTH, Copenhagen, Christiania, Leiden, Delft, Leuven, Cambridge, Edinburgh, Heidelberg, Bologna, Milan, Salamanca, Coimbra, Kraków, Saint Petersburg, MIT, Toronto, Mexico, Buenos Aires, Chile, Istanbul, Dar al-Fonun, Al-Azhar, South African College, Calcutta, Sydney.
+[*]Every famous university now has a profile: its own buildings, a research bonus and a second bonus at full prosperity (law: bureaucracy, humanities: prestige, medicine: lower mortality, technical: construction sector, mining, maritime: shipyards, agriculture, military: morale recovery, natural science: technology spread, world: influence, religion: authority).
+[*]The National University Foundation stays available until a famous university in your territory has actually been founded (relevant for universities with a later founding year).
+[*]Fixed: the scholarship decision could be taken several times before answering the event, stacking the bonus (mainly in multiplayer). If you send nobody, the decision is available again.
+[*]University companies are more rewarding when prosperous: famous universities give +15 maximum innovation investment (was +5), the National University Foundation +10 (was +3).
+[*]Every university company has its own emblem.
+[*]Scholarship bonuses already stacked in a running save stay until they expire.
+[/list]
+
+[b]1.2.1 „Humboldt“ (Deutsch)[/b]
+[list]
+[*]27 neue Uni-Kompanien, damit 37 berühmte Universitäten. Mehrere Länder und sogar einzelne Staaten bieten jetzt eine echte Wahl, zum Beispiel Harvard oder MIT, Leiden oder Delft, Uppsala oder KTH. Weiterhin höchstens eine Uni-Kompanie je Land.
+[*]Neu: Uppsala, KTH, Kopenhagen, Christiania, Leiden, Delft, Löwen, Cambridge, Edinburgh, Heidelberg, Bologna, Mailand, Salamanca, Coimbra, Krakau, Sankt Petersburg, MIT, Toronto, Mexiko, Buenos Aires, Chile, Istanbul, Dar al-Fonun, Al-Azhar, South African College, Kalkutta, Sydney.
+[*]Jede berühmte Universität hat jetzt ein Profil: eigene Gebäude, ein Forschungsbonus und ein zweiter Bonus bei voller Prosperität (Recht: Bürokratie, Geisteswissenschaft: Prestige, Medizin: geringere Sterblichkeit, Technik: Bausektor, Bergbau, Seefahrt: Werften, Landwirtschaft, Militär: Moralerholung, Naturwissenschaft: Technologieausbreitung, Weltgeltung: Einfluss, Religion: Autorität).
+[*]Die Nationale Universitätsstiftung bleibt verfügbar, bis eine berühmte Universität in eurem Gebiet tatsächlich gegründet ist (wichtig bei späteren Gründungsjahren).
+[*]Behoben: Die Stipendien-Entscheidung ließ sich vor der Antwort im Ereignis mehrfach auslösen, wodurch sich der Bonus stapelte (vor allem im Mehrspieler). Wer niemanden entsendet, kann die Entscheidung erneut nehmen.
+[*]Uni-Kompanien lohnen sich mehr, sobald sie florieren: Berühmte Universitäten geben +15 maximale Innovationsinvestition (vorher +5), die Nationale Universitätsstiftung +10 (vorher +3).
+[*]Jede Uni-Kompanie hat ihr eigenes Wappen.
+[*]Bereits gestapelte Stipendienboni in laufenden Spielständen bleiben, bis sie auslaufen.
+[/list]

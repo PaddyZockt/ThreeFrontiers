@@ -18,7 +18,7 @@ RELEASE = "--release" in sys.argv
 VANILLA = "--basis" in sys.argv
 CUSTOM_OUT = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), None)
 EVENT_ICON = "gfx/interface/icons/event_icons/event_newspaper.dds"  # aus dem Grundspiel, in beiden Fassungen
-VERSION = "1.2.0"  # Patchnotes: release/patchnotes_<Version>.txt
+VERSION = "1.2.1"  # Patchnotes: release/patchnotes_<Version>.txt
 OUT = os.path.expanduser(r"~\Documents\Paradox Interactive\Victoria 3\mod" + "\\"
                          + ("ThreeFrontiers" if RELEASE else "Parallelforschung"))
 if CUSTOM_OUT:
@@ -28,7 +28,7 @@ elif RELEASE:
 if RELEASE and not CUSTOM_OUT:
     # Nur im Upload-Ordner: alte erzeugte Dateien vollstaendig ersetzen
     assert os.path.basename(OUT) == "ThreeFrontiers"
-    for folder in (".metadata", "common", "events", "gui", "localization"):
+    for folder in (".metadata", "common", "events", "gfx", "gui", "localization"):
         shutil.rmtree(os.path.join(OUT, folder), ignore_errors=True)
 
 # Reihenfolge wie im Playset
@@ -470,6 +470,7 @@ write("gui/00_pf_technology.gui",
 
 # ---------------------------------------------------------------- Universitaets-Kompanien
 universities.build(write)
+universities.copy_icons(OUT)
 
 # ---------------------------------------------------------------- Texte
 TEXTS = {

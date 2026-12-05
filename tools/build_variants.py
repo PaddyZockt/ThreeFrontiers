@@ -16,12 +16,12 @@ import sys
 import tempfile
 
 RELEASE = "--release" in sys.argv
-VERSION = "1.2.0"
+VERSION = "1.2.1"
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 MODS = os.path.expanduser(r"~\Documents\Paradox Interactive\Victoria 3\mod")
 GAME = r"D:\Steam\steamapps\common\Victoria 3\game"
 WORKSHOP = r"D:\Steam\steamapps\workshop\content\529340"
-FOLDERS = ("common", "events", "gui", "localization")
+FOLDERS = ("common", "events", "gfx", "gui", "localization")
 TARGET_BASE = os.path.join(MODS, "ThreeFrontiers" if RELEASE else "TF_Test_Basis")
 TARGET_PATCH = os.path.join(MODS, "ThreeFrontiersTechRes" if RELEASE else "TF_Test_TechRes")
 CMF = {"rel_type": "dependency", "id": "com.github.Victoria-3-Modding-Co-op.Community-Mod-Framework",
@@ -120,7 +120,8 @@ def check(label, content, sources):
         keys = set(re.findall(r"localization_key = (\w[\w\-]*)", text))
         problems["fehlende Texte " + language] = {k for k in keys if not re.search(rf"^ {re.escape(k)}:", loc, re.M)}
     icons = set(re.findall(r'"(gfx/[^"]+\.dds)"', text))
-    problems["fehlende Grafiken"] = {i for i in icons if not any(os.path.isfile(os.path.join(r, i)) for r in sources)}
+    problems["fehlende Grafiken"] = {i for i in icons if i not in content
+                                    and not any(os.path.isfile(os.path.join(r, i)) for r in sources)}
     bad = {k: sorted(v)[:8] for k, v in problems.items() if v}
     print(f"{label}: {len(content)} Dateien, {len(used - {'any', '$TECH$', 'scope'})} Technologien, "
           f"Probleme: {bad or 'keine'}")

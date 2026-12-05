@@ -21,19 +21,25 @@
 		}
 	}
 
+	# Die Sperre greift sofort, nicht erst mit der Antwort im Ereignis. Die Abfrage faengt auch mehrfach
+	# abgeschickte Klicks ab, die im Mehrspieler vor der Aktualisierung ankommen.
 	when_taken = {
-		random_country = {
-			limit = {
-				NOT = { this = ROOT }
+		if = {
+			limit = { NOT = { has_variable = pf_scholarship_pause } }
+			set_variable = { name = pf_scholarship_pause days = 1825 }
+			random_country = {
+				limit = {
+					NOT = { this = ROOT }
 				NOT = { is_country_type = decentralized }
 				country_innovation > ROOT.country_innovation
 				any_scope_state = { any_scope_building = { is_building_type = building_university } }
 				NOT = { has_war_with = ROOT }
 				"relations(root)" > relations_threshold:poor
+				}
+				save_scope_as = pf_host
 			}
-			save_scope_as = pf_host
+			trigger_event = { id = pf_science.2 }
 		}
-		trigger_event = { id = pf_science.2 }
 	}
 
 	ai_chance = {

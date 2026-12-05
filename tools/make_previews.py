@@ -244,16 +244,31 @@ event = cut("151544", px(455, 238, 1546, 890), 0.97)
 place(image, event, center(event), middle(event.height))
 save(image, "06_events.jpg")
 
-# 7 Uni-Kompanien: beruehmte und allgemeine Karte, darunter die Technologie
-image = canvas("Universities become companies", "A new technology, famous universities and a foundation for everyone else")
-famous = cut("20261203230109", px(60, 520, 558, 816), 1.10)
-generic = cut("20261203232835", px(60, 360, 558, 637), 1.10)  # eine Bonuszeile weniger, daher niedriger
-tech = cut("20261203225811", px(1050, 640, 1580, 936), 0.95)
-y = middle(famous.height + tech.height + 50)
-gap = (W - famous.width - generic.width) / 3
-place(image, famous, gap, y)
-place(image, generic, gap * 2 + famous.width, y)
-place(image, tech, center(tech), y + famous.height + 50)
+# 7 Uni-Kompanien: alle Wappen, die allgemeine Stiftung zuletzt
+UNIVERSITIES = (
+    ("harvard", "Harvard"), ("mit", "MIT"), ("toronto", "Toronto"), ("mexico", "Mexico"), ("oxford", "Oxford"),
+    ("cambridge", "Cambridge"), ("edinburgh", "Edinburgh"), ("humboldt", "Humboldt Berlin"),
+    ("heidelberg", "Heidelberg"), ("tum", "TU Munich"), ("eth", "ETH Zurich"), ("vienna", "Vienna"),
+    ("krakow", "Kraków"), ("sorbonne", "Sorbonne"), ("leiden", "Leiden"), ("delft", "Delft"),
+    ("leuven", "Leuven"), ("bologna", "Bologna"), ("milan", "Milan"), ("salamanca", "Salamanca"),
+    ("coimbra", "Coimbra"), ("uppsala", "Uppsala"), ("kth", "KTH Stockholm"), ("copenhagen", "Copenhagen"),
+    ("christiania", "Christiania"), ("moscow", "Moscow"), ("petersburg", "St Petersburg"),
+    ("istanbul", "Istanbul"), ("tehran", "Dar al-Fonun"), ("alazhar", "Al-Azhar"), ("capetown", "Cape Town"),
+    ("calcutta", "Calcutta"), ("peking", "Peking"), ("tokyo", "Tokyo"), ("sydney", "Sydney"),
+    ("buenosaires", "Buenos Aires"), ("santiago", "Chile"), ("generic", "National Foundation"))
+image = canvas("Universities become companies", "37 famous universities and a national foundation for everyone else")
+label = font("georgia.ttf", 20)
+columns, cell_w, row_height, top = 8, 226, 166, 226
+for index, (short, name) in enumerate(UNIVERSITIES):
+    row, column = divmod(index, columns)
+    count = min(columns, len(UNIVERSITIES) - row * columns)
+    x = round((W - count * cell_w) / 2 + column * cell_w + (cell_w - 158) / 2)
+    y = top + row * row_height
+    emblem = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "wappen", f"pf_uni_{short}.dds"))
+    emblem = emblem.convert("RGBA").crop((6, 42, 250, 214)).resize((158, 111), Image.LANCZOS)
+    place(image, emblem.convert("RGB"), x, y)
+    d = ImageDraw.Draw(image)
+    d.text((x + 79 - d.textlength(name, font=label) / 2, y + 120), name, font=label, fill=IVORY)
 save(image, "07_universities.jpg")
 
 # 8 Wissenschaftspreis

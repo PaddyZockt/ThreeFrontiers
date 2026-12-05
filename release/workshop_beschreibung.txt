@@ -10,7 +10,7 @@ Your main research keeps running while the other two tech categories advance on 
 [*][b]Research budget:[/b] invest money to speed up side research
 [*][b]Bonuses:[/b] from your schools and your level of development
 [*][b]Events:[/b] decisions that depend on your laws and government
-[*][b]University companies:[/b] famous universities or your own foundation, with a new technology
+[*][b]University companies:[/b] 37 famous universities with their own profiles, or your own foundation, with a new technology
 [*][b]Science Prize:[/b] awarded to one country each year from 1901
 [*][b]Scholarships abroad:[/b] send students to countries that research more than you
 [*][b]Overview window:[/b] and buttons right in the tech tree

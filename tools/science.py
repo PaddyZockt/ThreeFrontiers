@@ -96,14 +96,20 @@ pf_science_prize_pulse = {{
 		}}
 	}}
 
+	# Die Sperre greift sofort, nicht erst mit der Antwort im Ereignis. Die Abfrage faengt auch mehrfach
+	# abgeschickte Klicks ab, die im Mehrspieler vor der Aktualisierung ankommen.
 	when_taken = {{
-		random_country = {{
-			limit = {{
-				{HOST}
+		if = {{
+			limit = {{ NOT = {{ has_variable = pf_scholarship_pause }} }}
+			set_variable = {{ name = pf_scholarship_pause days = {GRANT_YEARS * YEAR} }}
+			random_country = {{
+				limit = {{
+					{HOST}
+				}}
+				save_scope_as = pf_host
 			}}
-			save_scope_as = pf_host
+			trigger_event = {{ id = pf_science.2 }}
 		}}
-		trigger_event = {{ id = pf_science.2 }}
 	}}
 
 	ai_chance = {{
@@ -127,6 +133,7 @@ pf_science_prize_pulse = {{
                    f"\t\t\tadd_modifier = {{ name = pf_scholarship_host days = {GRANT_YEARS * YEAR} }}\n\t\t}}\n"
                    "\t\tai_chance = {\n\t\t\tbase = 30\n\t\t}\n\t}\n")
     grants += ("\toption = {\n\t\tname = pf_science.2.cancel\n\t\tdefault_option = yes\n"
+               "\t\tremove_variable = pf_scholarship_pause\n"  # abgelehnt: spaeter erneut moeglich
                "\t\tai_chance = {\n\t\t\tbase = 1\n\t\t}\n\t}\n")
     # Der Preis wird schon beim Verleihen vergeben; show_as_tooltip zeigt ihn nur an der Antwort an.
     prize = ("\toption = {\n\t\tname = pf_science.1.a\n\t\tdefault_option = yes\n"

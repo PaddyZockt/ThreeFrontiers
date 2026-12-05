@@ -83,6 +83,7 @@ pf_science.2 = {
 	option = {
 		name = pf_science.2.cancel
 		default_option = yes
+		remove_variable = pf_scholarship_pause
 		ai_chance = {
 			base = 1
 		}

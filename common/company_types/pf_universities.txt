@@ -1,7 +1,7 @@
 ﻿# Automatisch erzeugt von universities.py
 
 company_pf_university = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_generic.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -23,18 +23,116 @@ company_pf_university = {
 
 	potential = {
 		NOT = {
-			any_scope_state = {
-				OR = {
-					state_region = s:STATE_MASSACHUSETTS
-					state_region = s:STATE_HOME_COUNTIES
-					state_region = s:STATE_BRANDENBURG
-					state_region = s:STATE_BAVARIA
-					state_region = s:STATE_ILE_DE_FRANCE
-					state_region = s:STATE_EAST_SWITZERLAND
-					state_region = s:STATE_AUSTRIA
-					state_region = s:STATE_MOSCOW
-					state_region = s:STATE_KANTO
-					state_region = s:STATE_BEIJING
+			OR = {
+				AND = {
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_MASSACHUSETTS
+							state_region = s:STATE_ONTARIO
+							state_region = s:STATE_HOME_COUNTIES
+							state_region = s:STATE_EAST_ANGLIA
+							state_region = s:STATE_LOWLANDS
+							state_region = s:STATE_BRANDENBURG
+							state_region = s:STATE_BADEN
+							state_region = s:STATE_AUSTRIA
+							state_region = s:STATE_WEST_GALICIA
+							state_region = s:STATE_ILE_DE_FRANCE
+							state_region = s:STATE_HOLLAND
+							state_region = s:STATE_FLANDERS
+							state_region = s:STATE_ROMAGNA
+							state_region = s:STATE_LEON
+							state_region = s:STATE_BEIRA
+							state_region = s:STATE_SVEALAND
+							state_region = s:STATE_ZEALAND
+							state_region = s:STATE_EASTERN_NORWAY
+							state_region = s:STATE_MOSCOW
+							state_region = s:STATE_INGRIA
+							state_region = s:STATE_LOWER_EGYPT
+							state_region = s:STATE_CAPE_COLONY
+							state_region = s:STATE_BUENOS_AIRES
+						}
+					}
+				}
+				AND = {
+					game_date >= 1842.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_SANTIAGO
+						}
+					}
+				}
+				AND = {
+					game_date >= 1850.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_NEW_SOUTH_WALES
+						}
+					}
+				}
+				AND = {
+					game_date >= 1851.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_IRAKAJEMI
+						}
+					}
+				}
+				AND = {
+					game_date >= 1855.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_EAST_SWITZERLAND
+						}
+					}
+				}
+				AND = {
+					game_date >= 1857.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_WEST_BENGAL
+						}
+					}
+				}
+				AND = {
+					game_date >= 1863.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_LOMBARDY
+							state_region = s:STATE_EASTERN_THRACE
+						}
+					}
+				}
+				AND = {
+					game_date >= 1868.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_BAVARIA
+						}
+					}
+				}
+				AND = {
+					game_date >= 1877.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_KANTO
+						}
+					}
+				}
+				AND = {
+					game_date >= 1898.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_BEIJING
+						}
+					}
+				}
+				AND = {
+					game_date >= 1910.1.1
+					any_scope_state = {
+						OR = {
+							state_region = s:STATE_MEXICO
+						}
+					}
 				}
 			}
 		}
@@ -50,21 +148,48 @@ company_pf_university = {
 		}
 		NOR = {
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 3
+		country_weekly_innovation_max_add = 10
 	}
 
 	ai_will_do = {
@@ -84,7 +209,7 @@ company_pf_university = {
 }
 
 company_pf_university_harvard = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_harvard.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -122,22 +247,50 @@ company_pf_university_harvard = {
 		}
 		NOR = {
 			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_society_tech_research_speed_mult = 0.05
+		country_bureaucracy_mult = 0.05
 	}
 
 	ai_will_do = {
@@ -156,8 +309,314 @@ company_pf_university_harvard = {
 	}
 }
 
+company_pf_university_mit = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_mit.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_MASSACHUSETTS }
+
+	building_types = {
+		building_tooling_workshop
+		building_chemical_plant
+	}
+
+	extension_building_types = {
+		building_electrics_industry
+		building_motor_industry
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_MASSACHUSETTS
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1861.1.1
+		any_scope_state = {
+			state_region = s:STATE_MASSACHUSETTS
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_construction_sector_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_MASSACHUSETTS }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_toronto = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_toronto.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_ONTARIO }
+
+	building_types = {
+		building_paper_mill
+		building_food_industry
+	}
+
+	extension_building_types = {
+		building_chemical_plant
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_ONTARIO
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_ONTARIO
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		state_mortality_mult = -0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_ONTARIO }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_mexico = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_mexico.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_MEXICO }
+
+	building_types = {
+		building_paper_mill
+		building_lead_mine
+	}
+
+	extension_building_types = {
+		building_sulfur_mine
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_MEXICO
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1910.1.1
+		any_scope_state = {
+			state_region = s:STATE_MEXICO
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_group_bg_mining_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_MEXICO }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
 company_pf_university_oxford = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_oxford.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -196,21 +655,49 @@ company_pf_university_oxford = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_society_tech_research_speed_mult = 0.05
+		country_prestige_mult = 0.05
 	}
 
 	ai_will_do = {
@@ -229,8 +716,212 @@ company_pf_university_oxford = {
 	}
 }
 
+company_pf_university_cambridge = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_cambridge.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_EAST_ANGLIA }
+
+	building_types = {
+		building_paper_mill
+		building_glassworks
+		building_chemical_plant
+	}
+
+	extension_building_types = {
+		building_electrics_industry
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_EAST_ANGLIA
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_EAST_ANGLIA
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_tech_research_speed_mult = 0.03
+		country_tech_spread_mult = 0.1
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_EAST_ANGLIA }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_edinburgh = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_edinburgh.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_LOWLANDS }
+
+	building_types = {
+		building_paper_mill
+		building_chemical_plant
+		building_food_industry
+	}
+
+	extension_building_types = {
+		building_glassworks
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_LOWLANDS
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_LOWLANDS
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		state_mortality_mult = -0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_LOWLANDS }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
 company_pf_university_humboldt = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_humboldt.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -269,21 +960,49 @@ company_pf_university_humboldt = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_tech_research_speed_mult = 0.03
+		country_tech_spread_mult = 0.1
 	}
 
 	ai_will_do = {
@@ -302,8 +1021,109 @@ company_pf_university_humboldt = {
 	}
 }
 
+company_pf_university_heidelberg = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_heidelberg.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_BADEN }
+
+	building_types = {
+		building_paper_mill
+		building_chemical_plant
+	}
+
+	extension_building_types = {
+		building_vineyard
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_BADEN
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_BADEN
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		state_mortality_mult = -0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_BADEN }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
 company_pf_university_tum = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_tum.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -344,21 +1164,49 @@ company_pf_university_tum = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
-			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_production_tech_research_speed_mult = 0.05
+		building_construction_sector_throughput_add = 0.05
 	}
 
 	ai_will_do = {
@@ -377,81 +1225,8 @@ company_pf_university_tum = {
 	}
 }
 
-company_pf_university_sorbonne = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
-	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
-
-	category = academic_owned
-
-	flavored_company = yes
-
-	preferred_headquarters = { STATE_ILE_DE_FRANCE }
-
-	building_types = {
-		building_paper_mill
-		building_art_academy
-	}
-
-	extension_building_types = {
-		building_glassworks
-	}
-
-	possible_prestige_goods = {
-	}
-
-	potential = {
-		any_scope_state = {
-			state_region = s:STATE_ILE_DE_FRANCE
-		}
-	}
-
-	possible = {
-		has_technology_researched = pf_university_endowments
-		any_scope_state = {
-			state_region = s:STATE_ILE_DE_FRANCE
-			any_scope_building = {
-				is_building_type = building_university
-				level >= 3
-			}
-		}
-		NOR = {
-			has_company = company_type:company_pf_university
-			has_company = company_type:company_pf_university_harvard
-			has_company = company_type:company_pf_university_oxford
-			has_company = company_type:company_pf_university_humboldt
-			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_eth
-			has_company = company_type:company_pf_university_vienna
-			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
-			has_company = company_type:company_pf_university_peking
-		}
-	}
-
-	prosperity_modifier = {
-		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
-		country_society_tech_research_speed_mult = 0.05
-	}
-
-	ai_will_do = {
-		always = yes
-	}
-
-	ai_construction_targets = {
-		building_university = {
-			level = 3
-			state_trigger = { state_region = s:STATE_ILE_DE_FRANCE }
-		}
-	}
-
-	ai_weight = {
-		value = 3
-	}
-}
-
 company_pf_university_eth = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_eth.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -491,21 +1266,49 @@ company_pf_university_eth = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_production_tech_research_speed_mult = 0.05
+		building_construction_sector_throughput_add = 0.05
 	}
 
 	ai_will_do = {
@@ -525,7 +1328,7 @@ company_pf_university_eth = {
 }
 
 company_pf_university_vienna = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_vienna.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -564,21 +1367,49 @@ company_pf_university_vienna = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_society_tech_research_speed_mult = 0.05
+		state_mortality_mult = -0.05
 	}
 
 	ai_will_do = {
@@ -597,8 +1428,1324 @@ company_pf_university_vienna = {
 	}
 }
 
+company_pf_university_krakow = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_krakow.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_WEST_GALICIA }
+
+	building_types = {
+		building_paper_mill
+		building_lead_mine
+	}
+
+	extension_building_types = {
+		building_chemical_plant
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_WEST_GALICIA
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_WEST_GALICIA
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_tech_research_speed_mult = 0.03
+		country_tech_spread_mult = 0.1
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_WEST_GALICIA }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_sorbonne = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_sorbonne.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_ILE_DE_FRANCE }
+
+	building_types = {
+		building_paper_mill
+		building_art_academy
+	}
+
+	extension_building_types = {
+		building_glassworks
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_ILE_DE_FRANCE
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_ILE_DE_FRANCE
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_influence_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_ILE_DE_FRANCE }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_leiden = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_leiden.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_HOLLAND }
+
+	building_types = {
+		building_paper_mill
+		building_glassworks
+	}
+
+	extension_building_types = {
+		building_food_industry
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_HOLLAND
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_HOLLAND
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_bureaucracy_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_HOLLAND }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_delft = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_delft.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_HOLLAND }
+
+	building_types = {
+		building_shipyard
+		building_tooling_workshop
+	}
+
+	extension_building_types = {
+		building_glassworks
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_HOLLAND
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1842.1.1
+		any_scope_state = {
+			state_region = s:STATE_HOLLAND
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_shipyard_throughput_add = 0.1
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_HOLLAND }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_leuven = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_leuven.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_FLANDERS }
+
+	building_types = {
+		building_paper_mill
+		building_art_academy
+	}
+
+	extension_building_types = {
+		building_food_industry
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_FLANDERS
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_FLANDERS
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_prestige_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_FLANDERS }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_bologna = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_bologna.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_ROMAGNA }
+
+	building_types = {
+		building_paper_mill
+		building_food_industry
+	}
+
+	extension_building_types = {
+		building_textile_mill
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_ROMAGNA
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_ROMAGNA
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_bureaucracy_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_ROMAGNA }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_milan = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_milan.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_LOMBARDY }
+
+	building_types = {
+		building_textile_mill
+		building_tooling_workshop
+	}
+
+	extension_building_types = {
+		building_motor_industry
+		building_chemical_plant
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_LOMBARDY
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1863.1.1
+		any_scope_state = {
+			state_region = s:STATE_LOMBARDY
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_construction_sector_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_LOMBARDY }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_salamanca = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_salamanca.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_LEON }
+
+	building_types = {
+		building_paper_mill
+		building_art_academy
+	}
+
+	extension_building_types = {
+		building_vineyard
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_LEON
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_LEON
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_prestige_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_LEON }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_coimbra = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_coimbra.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_BEIRA }
+
+	building_types = {
+		building_paper_mill
+		building_vineyard
+	}
+
+	extension_building_types = {
+		building_textile_mill
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_BEIRA
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_BEIRA
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_bureaucracy_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_BEIRA }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_uppsala = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_uppsala.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_SVEALAND }
+
+	building_types = {
+		building_paper_mill
+		building_furniture_manufactory
+	}
+
+	extension_building_types = {
+		building_chemical_plant
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_SVEALAND
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_SVEALAND
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_tech_research_speed_mult = 0.03
+		country_tech_spread_mult = 0.1
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_SVEALAND }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_kth = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_kth.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_SVEALAND }
+
+	building_types = {
+		building_iron_mine
+		building_tooling_workshop
+	}
+
+	extension_building_types = {
+		building_steel_mill
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_SVEALAND
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_SVEALAND
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_group_bg_mining_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_SVEALAND }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_copenhagen = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_copenhagen.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_ZEALAND }
+
+	building_types = {
+		building_paper_mill
+		building_food_industry
+	}
+
+	extension_building_types = {
+		building_livestock_ranch
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_ZEALAND
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_ZEALAND
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_group_bg_agriculture_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_ZEALAND }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_christiania = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_christiania.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_EASTERN_NORWAY }
+
+	building_types = {
+		building_paper_mill
+		building_shipyard
+	}
+
+	extension_building_types = {
+		building_fishing_wharf
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_EASTERN_NORWAY
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_EASTERN_NORWAY
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_shipyard_throughput_add = 0.1
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_EASTERN_NORWAY }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
 company_pf_university_moscow = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_moscow.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -637,21 +2784,49 @@ company_pf_university_moscow = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
-			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_military_tech_research_speed_mult = 0.05
+		unit_morale_recovery_mult = 0.1
 	}
 
 	ai_will_do = {
@@ -670,23 +2845,23 @@ company_pf_university_moscow = {
 	}
 }
 
-company_pf_university_tokyo = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+company_pf_university_petersburg = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_petersburg.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
 
 	flavored_company = yes
 
-	preferred_headquarters = { STATE_KANTO }
+	preferred_headquarters = { STATE_INGRIA }
 
 	building_types = {
 		building_paper_mill
-		building_shipyard
+		building_chemical_plant
 	}
 
 	extension_building_types = {
-		building_electrics_industry
+		building_arms_industry
 	}
 
 	possible_prestige_goods = {
@@ -694,15 +2869,14 @@ company_pf_university_tokyo = {
 
 	potential = {
 		any_scope_state = {
-			state_region = s:STATE_KANTO
+			state_region = s:STATE_INGRIA
 		}
 	}
 
 	possible = {
 		has_technology_researched = pf_university_endowments
-		game_date >= 1877.1.1
 		any_scope_state = {
-			state_region = s:STATE_KANTO
+			state_region = s:STATE_INGRIA
 			any_scope_building = {
 				is_building_type = building_university
 				level >= 3
@@ -711,21 +2885,49 @@ company_pf_university_tokyo = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
-		country_production_tech_research_speed_mult = 0.05
+		country_weekly_innovation_max_add = 15
+		country_tech_research_speed_mult = 0.03
+		country_tech_spread_mult = 0.1
 	}
 
 	ai_will_do = {
@@ -735,7 +2937,516 @@ company_pf_university_tokyo = {
 	ai_construction_targets = {
 		building_university = {
 			level = 3
-			state_trigger = { state_region = s:STATE_KANTO }
+			state_trigger = { state_region = s:STATE_INGRIA }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_istanbul = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_istanbul.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_EASTERN_THRACE }
+
+	building_types = {
+		building_paper_mill
+		building_textile_mill
+	}
+
+	extension_building_types = {
+		building_glassworks
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_EASTERN_THRACE
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1863.1.1
+		any_scope_state = {
+			state_region = s:STATE_EASTERN_THRACE
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_bureaucracy_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_EASTERN_THRACE }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_tehran = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_tehran.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_IRAKAJEMI }
+
+	building_types = {
+		building_paper_mill
+		building_arms_industry
+	}
+
+	extension_building_types = {
+		building_artillery_foundry
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_IRAKAJEMI
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1851.1.1
+		any_scope_state = {
+			state_region = s:STATE_IRAKAJEMI
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_military_tech_research_speed_mult = 0.05
+		unit_morale_recovery_mult = 0.1
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_IRAKAJEMI }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_alazhar = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_alazhar.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_LOWER_EGYPT }
+
+	building_types = {
+		building_paper_mill
+		building_textile_mill
+	}
+
+	extension_building_types = {
+		building_furniture_manufactory
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_LOWER_EGYPT
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_LOWER_EGYPT
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_authority_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_LOWER_EGYPT }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_capetown = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_capetown.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_CAPE_COLONY }
+
+	building_types = {
+		building_paper_mill
+		building_iron_mine
+	}
+
+	extension_building_types = {
+		building_gold_mine
+		building_vineyard
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_CAPE_COLONY
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_CAPE_COLONY
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_group_bg_mining_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_CAPE_COLONY }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_calcutta = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_calcutta.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_WEST_BENGAL }
+
+	building_types = {
+		building_paper_mill
+		building_textile_mill
+	}
+
+	extension_building_types = {
+		building_tea_plantation
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_WEST_BENGAL
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1857.1.1
+		any_scope_state = {
+			state_region = s:STATE_WEST_BENGAL
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_society_tech_research_speed_mult = 0.05
+		country_bureaucracy_mult = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_WEST_BENGAL }
 		}
 	}
 
@@ -745,7 +3456,7 @@ company_pf_university_tokyo = {
 }
 
 company_pf_university_peking = {
-	icon = "gfx/interface/icons/company_icons/basic_paper.dds"
+	icon = "gfx/interface/icons/company_icons/pf_uni_peking.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	category = academic_owned
@@ -785,21 +3496,49 @@ company_pf_university_peking = {
 		NOR = {
 			has_company = company_type:company_pf_university
 			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
 			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
 			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
 			has_company = company_type:company_pf_university_tum
-			has_company = company_type:company_pf_university_sorbonne
 			has_company = company_type:company_pf_university_eth
 			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
 			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
 			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
 		}
 	}
 
 	prosperity_modifier = {
 		state_education_access_wealth_add = 0.005
-		country_weekly_innovation_max_add = 5
+		country_weekly_innovation_max_add = 15
 		country_society_tech_research_speed_mult = 0.05
+		country_prestige_mult = 0.05
 	}
 
 	ai_will_do = {
@@ -810,6 +3549,413 @@ company_pf_university_peking = {
 		building_university = {
 			level = 3
 			state_trigger = { state_region = s:STATE_BEIJING }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_tokyo = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_tokyo.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_KANTO }
+
+	building_types = {
+		building_paper_mill
+		building_shipyard
+	}
+
+	extension_building_types = {
+		building_electrics_industry
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_KANTO
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1877.1.1
+		any_scope_state = {
+			state_region = s:STATE_KANTO
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_shipyard_throughput_add = 0.1
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_KANTO }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_sydney = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_sydney.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_NEW_SOUTH_WALES }
+
+	building_types = {
+		building_paper_mill
+		building_livestock_ranch
+	}
+
+	extension_building_types = {
+		building_gold_mine
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_NEW_SOUTH_WALES
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1850.1.1
+		any_scope_state = {
+			state_region = s:STATE_NEW_SOUTH_WALES
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_buenosaires
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_group_bg_agriculture_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_NEW_SOUTH_WALES }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_buenosaires = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_buenosaires.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_BUENOS_AIRES }
+
+	building_types = {
+		building_paper_mill
+		building_livestock_ranch
+	}
+
+	extension_building_types = {
+		building_food_industry
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_BUENOS_AIRES
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		any_scope_state = {
+			state_region = s:STATE_BUENOS_AIRES
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_santiago
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_group_bg_agriculture_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_BUENOS_AIRES }
+		}
+	}
+
+	ai_weight = {
+		value = 3
+	}
+}
+
+company_pf_university_santiago = {
+	icon = "gfx/interface/icons/company_icons/pf_uni_santiago.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	category = academic_owned
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_SANTIAGO }
+
+	building_types = {
+		building_paper_mill
+		building_copper_mine
+	}
+
+	extension_building_types = {
+		building_sulfur_mine
+	}
+
+	possible_prestige_goods = {
+	}
+
+	potential = {
+		any_scope_state = {
+			state_region = s:STATE_SANTIAGO
+		}
+	}
+
+	possible = {
+		has_technology_researched = pf_university_endowments
+		game_date >= 1842.1.1
+		any_scope_state = {
+			state_region = s:STATE_SANTIAGO
+			any_scope_building = {
+				is_building_type = building_university
+				level >= 3
+			}
+		}
+		NOR = {
+			has_company = company_type:company_pf_university
+			has_company = company_type:company_pf_university_harvard
+			has_company = company_type:company_pf_university_mit
+			has_company = company_type:company_pf_university_toronto
+			has_company = company_type:company_pf_university_mexico
+			has_company = company_type:company_pf_university_oxford
+			has_company = company_type:company_pf_university_cambridge
+			has_company = company_type:company_pf_university_edinburgh
+			has_company = company_type:company_pf_university_humboldt
+			has_company = company_type:company_pf_university_heidelberg
+			has_company = company_type:company_pf_university_tum
+			has_company = company_type:company_pf_university_eth
+			has_company = company_type:company_pf_university_vienna
+			has_company = company_type:company_pf_university_krakow
+			has_company = company_type:company_pf_university_sorbonne
+			has_company = company_type:company_pf_university_leiden
+			has_company = company_type:company_pf_university_delft
+			has_company = company_type:company_pf_university_leuven
+			has_company = company_type:company_pf_university_bologna
+			has_company = company_type:company_pf_university_milan
+			has_company = company_type:company_pf_university_salamanca
+			has_company = company_type:company_pf_university_coimbra
+			has_company = company_type:company_pf_university_uppsala
+			has_company = company_type:company_pf_university_kth
+			has_company = company_type:company_pf_university_copenhagen
+			has_company = company_type:company_pf_university_christiania
+			has_company = company_type:company_pf_university_moscow
+			has_company = company_type:company_pf_university_petersburg
+			has_company = company_type:company_pf_university_istanbul
+			has_company = company_type:company_pf_university_tehran
+			has_company = company_type:company_pf_university_alazhar
+			has_company = company_type:company_pf_university_capetown
+			has_company = company_type:company_pf_university_calcutta
+			has_company = company_type:company_pf_university_peking
+			has_company = company_type:company_pf_university_tokyo
+			has_company = company_type:company_pf_university_sydney
+			has_company = company_type:company_pf_university_buenosaires
+		}
+	}
+
+	prosperity_modifier = {
+		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_max_add = 15
+		country_production_tech_research_speed_mult = 0.05
+		building_group_bg_mining_throughput_add = 0.05
+	}
+
+	ai_will_do = {
+		always = yes
+	}
+
+	ai_construction_targets = {
+		building_university = {
+			level = 3
+			state_trigger = { state_region = s:STATE_SANTIAGO }
 		}
 	}
 

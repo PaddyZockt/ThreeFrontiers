@@ -1,7 +1,7 @@
 {
   "name": "[1.15] Three Frontiers",
   "id": "three_frontiers",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "picture": "thumbnail.png",
   "game_id": "victoria3",
   "supported_game_version": "1.15.*",
